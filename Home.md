@@ -48,7 +48,7 @@ Each weekly meeting includes its completion date.
 
 1. [Team Members](Team-Members)  
 2. [Product Vision Board](Product-Vision-Board)  
-3. [Requirement priorization](Requirement-priorization)  
+3. [Requirement prioritization](Requirement-prioritization)  
 4. [Project References](Project-References)  
 5. [Functional Requirements](Functional-Requirements)  
 6. [Domain Model](Domain-Model)  
