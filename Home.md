@@ -19,7 +19,7 @@ Each weekly meeting includes its completion date.
 
 ### 1. Weekly Meetings
 
-1. [Weekly 1: 2024-01-30](Weekly-1-2024-01-30)  
+1. [Weekly 1: 2024-01-30](Weekly-1-2025-07-24)  
 2. [Weekly 2: 2024-02-07](Weekly-2-2024-02-07)  
 3. [Weekly 3: 2024-02-12](Weekly-3-2024-02-12)  
 4. [Weekly 4: 2024-02-22](Weekly-4-2024-02-22)  
