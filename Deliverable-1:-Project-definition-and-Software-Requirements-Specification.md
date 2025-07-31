@@ -14,8 +14,17 @@ The main functions of the software include:
 All of these functions look forward to keeping information organized and letting users make clear decisions in the planning phase, based on the pricing and the time that has taken to complete the last projects. 
 
 ## 1.3 Product perspective
+Quote&Build will be an independent web application. The project is going to use different technologies, starting with Django, which is going to be responsible for all the server-side logic, data processing, and communication with the database. We will use React for developing all the front-end interactions with the user. Tailwind CSS will be used for its ease at the moment of using CSS styling. Lastly, we are going to be using a relational database model, which MYSQL will be in charge of. 
+The interactions between these technologies mainly fall on Django. Django and React will act together, where the frontend, done with React, is going to be responsible for calling the APIs developed in Django. Therefore, Django will be responsible for communicating with MYSQL for all the CRUD operations related to the application. Lastly, Tailwind CSS and React will connect in a simple way, where Tailwind will help with styling our React views.  
 
-
+### System interfaces
+The application runs in the latest version of Chrome browser on Windows, Linux, and Mac.
+### User interfaces
+The application GUI provides menus, galleries, search bars, buttons, containers, filters, input fields, and tables, allowing for easy control by a keyboard and a mouse.
+### Memory
+The application might work on a low-end device at start, while having 4GB of RAM might be sufficient. While the database grows, the system needs to do more calculations for fetching information and showing calculated data; the memory usage will increase, probably to 8-12GB of RAM.
+### Operations
+The application will be deployed using Google Cloud, leveraging containerized deployment for scalability and ease of maintenance.
 
 ## 1.4 Product functions 
 ## 1.5 User characteristics
