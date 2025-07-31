@@ -7,7 +7,7 @@ Each weekly meeting includes its completion date.
 ---
 
 ## 📦 Deliverables
-1. [Deliverable 1](https://github.com/Alejoso/Quote-Build/wiki/Deliverable-1:-Project-definition-and-Software-Requirements-Specification)
+1. [Deliverable 1: Project definition and Software Requirements Specification](https://github.com/Alejoso/Quote-Build/wiki/Deliverable-1:-Project-definition-and-Software-Requirements-Specification)
 
 2. [Deliverable 2: Solution design and Functionality preview](Deliverable-2)
 3. [Deliverable 3: MVP](Deliverable-3)
