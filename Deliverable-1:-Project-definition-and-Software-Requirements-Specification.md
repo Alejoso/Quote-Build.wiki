@@ -27,7 +27,15 @@ The application might work on a low-end device at start, while having 4GB of RAM
 The application will be deployed using Google Cloud, leveraging containerized deployment for scalability and ease of maintenance.
 
 ## 1.4 Product functions 
+The Quote&Build system will include key functionalities to streamline the management of material quotes for construction projects. It will allow the users to create, save, and edit project quotes, define project phases with start and end dates, and automatically calculate the estimated time required for completion. It will store a database of materials and providers, enabling users to add new entries and filter or search by provider, material type, or project phase.  
+
+All information will be centralized in a single digital platform, accessible and persistent across sessions, with intuitive navigation through dedicated views for quotes, projects, material, graphs, and providers. These features aim to reduce manual work, optimize response time, and improve construction project planning. 
+
 ## 1.5 User characteristics
+The target demographic for Quote&Build is the construction business OCIRAGA23 SAS, which needs help when managing quotes for building materials, planning budgets, and analyzing data from previous constructions. It is expected that the user has, at a minimum, some technical knowledge regarding the business model; however, a higher-level education focused on engineering or some experience in the resource and materials management area is required to make full use of all the characteristics that the app provides.  
+
+Also, it is focused on providing the administrators with all the data related to decision making, showing prices and time, helping them plan and identify the critical phases of the planning process.
+
 ## 1.6 Limitations
 # 2. References
 # 3. Specific requirements
