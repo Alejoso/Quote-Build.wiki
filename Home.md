@@ -7,6 +7,7 @@ Each weekly meeting includes its completion date.
 ---
 
 ## 📦 Deliverables
+[Deliverable 1](Deliverable 1: Project definition and Software Requirements Specification)
 
 1. [Deliverable 1: Project definition and Software Requirements Specification](Deliverable-1:-Project-definition-and-Software-Requirements-Specification)
 2. [Deliverable 2: Solution design and Functionality preview](Deliverable-2)
