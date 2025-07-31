@@ -39,3 +39,44 @@ Also, it is focused on providing the administrators with all the data related to
 ## 1.6 Limitations
 # 2. References
 # 3. Specific requirements
+## Functional requirements
+
+- **FR01** Create data persistence between sessions when creating a new project quote.
+
+- **FR02** Be able to add a new material and insert it into the database in the corresponding provider.
+
+- **FR03** Fetch all providers.
+
+- **FR04** Be able to add a new provider and insert it into the database.
+
+- **FR05** Be able to save a project quote into the database, including all its fields, and insert it in the corresponding database places.
+
+- **FR06** Fetch one specific project's information (Phases and quotes).
+
+- **FR07** Fetch one specific phase of information (Materials).
+
+- **FR08** Fetch the prices of each material.
+
+- **FR09** Calculate the price of every phase.
+
+- **FR10** Calculate the price of every project.
+
+- **FR11** Fetch all materials from a specific provider.
+
+- **FR12** Fetch all the projects that have a current quote and are not completed, so they can be displayed in the Look projects view.
+
+- **FR13** Fetch all the completed projects.
+
+- **FR14** Be able to input a start and end date for phases so that we can insert them in the database.
+
+- **FR15** Calculate the time that a phase takes, depending on the start and end dates of a phase.
+
+- **FR16** Be able to erase a project quote in case it is not going to be used.
+
+- **FR17** Calculate the time that a project needs to be completed, depending on all the phases.
+
+- **FR18** Create filters for specific graph project view (Phases, most expensive, etc).
+
+- **FR19** Create filters for specific project info view (Phase, etc).
+
+- **FR20** Catch the object that the user is clicking (Might be a project or a quote).
