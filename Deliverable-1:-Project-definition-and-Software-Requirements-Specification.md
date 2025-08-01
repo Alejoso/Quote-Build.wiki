@@ -107,6 +107,80 @@ k) Physical/mental considerations.
 - The interface must be simple, intuitive, and require minimal training, but the work conditions of the business allow that for small projects the construction foreman can interact with the app to make parts section and support the administrative area. This can be a limitation due to the inaccessibility for these people that in some cases can be digital illiterate. 
 
 # 2. References
+The SRS should contain additional supporting information including: 
+
+ a) Sample input/output formats, descriptions of cost analysis studies, or results of user surveys;  
+
+Input  
+Project(project-name, client-name, location, client-phone, client-address) 
+
+Material (material-name, supplier, cost, type (related with the phases of the project)) 
+Supplier (supplier-name, location, phone, supplier-type, address(optional)) 
+
+ 
+
+ 
+
+Output 
+
+Quote for the final client: 
+
+This initial moment, will provide administrative staff a way to generate very close estimated quotes to the reality with the information deposited in the database in a short period of time, reducing quotes from 5 hours approximately to only 10 minutes (since is clear the materials and quantities be used) 
+
+Project Graphics (estimated direct cost separated by phases) 
+
+List of materials (Item, amount, material-name, supplier-code/material, individual-price, total-price (at the end of the format)) 
+
+Quote for the company 
+
+In this moment, the app will generate information according with the real cost of the project using the data received by the users on each phase of execution. In this ideas order, the administrative staff will be able to evaluate the performance of the project and focus on the critical points. This will be the output format:  
+
+Project Graphis (real direct cost separated with phases and period time)  
+
+Quotes realized during execution (These quotes will use the same format as list of materials)  
+
+ 
+
+b) Supporting or background information that can help the readers of the SRS;  
+
+ 
+
+Campbell, M. (2022, 7 de febrero). How construction companies can use automated quoting to scale their business. Sinapi. Recuperado de https://sinapi.io/how-construction-companies-can-use-automated-quoting-to-scale-their-business/ [reddit.com+6sinapi.io+6sinapi.io+6](https://sinapi.io/blog/?utm_source=chatgpt.com) 
+
+Without a doubt the implementation of this solution will increase productivity in terms of quotes and project management. But also, it will provide users with the option of analyzing the critical points of execution in order to scale up the business. 
+
+ 
+
+ 
+
+ 
+
+c) A description of the problems to be solved by the software;  
+
+Manual inefficiency at the time of quoting materials with multiple providers 
+
+Disorganization as every quotation is made in a non-specific format leading to data loss and no connection. 
+
+No easy way to analyze data in a way to compare providers and historic prices of materials and quotations 
+
+ 
+
+d) Special packaging instructions for the code and the media to meet security, export, initial loading, or other requirements. The SRS should explicitly state whether or not these information items are to be considered part of the requirements. 
+
+Backend: Django (Python) will serve as the main backend framework. 
+
+ https://docs.djangoproject.com/en/5.2/  
+
+Database: MySQL will be used for data storage and persistence. 
+
+https://dev.mysql.com/doc/  
+
+  
+
+Frontend: The application will be styled with Bootstrap to ensure responsive (TO BE DEFINED). 
+
+https://getbootstrap.com/docs/4.1/getting-started/introduction/
+
 # 3. Specific requirements
 ## Functional requirements
 
