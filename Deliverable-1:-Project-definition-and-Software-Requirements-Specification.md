@@ -37,6 +37,75 @@ The target demographic for Quote&Build is the construction business OCIRAGA23 SA
 Also, it is focused on providing the administrators with all the data related to decision making, showing prices and time, helping them plan and identify the critical phases of the planning process.
 
 ## 1.6 Limitations
+
+Provide a general description of any other items that will limit the supplier's options, including:  
+
+a) Regulatory policies;  
+
+The application is a guide for the accounting process, but no a document in the required format by the law, this means that must be interfered by a professional in the respective area (the accountant) 
+According to the Law 1581 of 2012 of Colombian data protection law, the system must handle data from the user and the enterprises in a secure way, this means that the sensible data shouldn't be published without permission  
+
+ 
+
+b) Hardware limitations;  
+The app can only be used with internet connection from a supported browser, considering that the projects may take place in remote locations 
+
+ 
+
+c) Interfaces to other applications;  
+
+Considering the version of the resources used to develop and test the app, the app might have some incompatibilities with different versions. 
+
+ 
+
+d) Parallel operation; (NONE) 
+
+ 
+
+e) Audit functions; 
+
+-The MVP must have a CRUD logging (when was every action done), but due to our null cybersecurity knowledge the app can be vulnerable to common attacks like social engineering, because lack of something simple like authentication factors.  
+
+- Full audit trail 
+
+f) Control functions;  
+
+-As the software is not going have role hierarchy, any authorized user can edit a quote or project 
+
+ 
+
+g) Signal handshake protocols (e.g., XON-XOFF, ACK-NACK);  
+
+-The software is going to run on HTTPS so would not involve advance data transfer protocols 
+
+ 
+
+h) Quality requirements (e.g., reliability); 
+
+The solution will provide administrative staff of the company with the possibility of redacting a quote for a final user in an approximately period of 10 minutes.  
+
+  
+
+i) Criticality of the application;  
+
+The system is important for productivity in the field but not critical for life or property. Temporary downtime will disrupt administrative efficiency but will not compromise safety or legal obligations. 
+
+ 
+
+j) Safety and security considerations;  
+
+- Sensitive provider and pricing data will be stored encrypted in the database. 
+
+  
+
+HTTPS will be mandatory for all connections. 
+
+ 
+
+k) Physical/mental considerations. 
+
+- The interface must be simple, intuitive, and require minimal training, but the work conditions of the business allow that for small projects the construction foreman can interact with the app to make parts section and support the administrative area. This can be a limitation due to the inaccessibility for these people that in some cases can be digital illiterate. 
+
 # 2. References
 # 3. Specific requirements
 ## Functional requirements
