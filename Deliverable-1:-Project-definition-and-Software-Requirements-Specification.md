@@ -43,12 +43,12 @@ Provide a general description of any other items that will limit the supplier's 
 a) Regulatory policies;  
 
 The application is a guide for the accounting process, but no a document in the required format by the law, this means that must be interfered by a professional in the respective area (the accountant) 
-According to the Law 1581 of 2012 of Colombian data protection law, the system must handle data from the user and the enterprises in a secure way, this means that the sensible data shouldn't be published without permission  
+According to Law 1581 of 2012 of Colombian data protection law, the system must handle data from the user and the enterprises in a secure way, which means that sensitive data shouldn't be published without permission  
 
  
 
 b) Hardware limitations;  
-The app can only be used with internet connection from a supported browser, considering that the projects may take place in remote locations 
+The app can only be used with an internet connection from a supported browser, considering that the projects may take place in remote locations 
 
  
 
@@ -64,31 +64,31 @@ d) Parallel operation; (NONE)
 
 e) Audit functions; 
 
--The MVP must have a CRUD logging (when was every action done), but due to our null cybersecurity knowledge the app can be vulnerable to common attacks like social engineering, because lack of something simple like authentication factors.  
+-The MVP must have a CRUD logging (when every action was done), but due to our limited cybersecurity knowledge, the app can be vulnerable to common attacks like social engineering, because lack of something simple like authentication factors.  
 
 - Full audit trail 
 
 f) Control functions;  
 
--As the software is not going have role hierarchy, any authorized user can edit a quote or project 
+-As the software is not going to have a role hierarchy, any authorized user can edit a quote or project 
 
  
 
 g) Signal handshake protocols (e.g., XON-XOFF, ACK-NACK);  
 
--The software is going to run on HTTPS so would not involve advance data transfer protocols 
+-The software is going to run on HTTPS, so it would not involve advanced data transfer protocols 
 
  
 
 h) Quality requirements (e.g., reliability); 
 
-The solution will provide administrative staff of the company with the possibility of redacting a quote for a final user in an approximately period of 10 minutes.  
+The solution will provide the administrative staff of the company with the possibility of redacting a quote for a final user in approximately period of 10 minutes.  
 
   
 
 i) Criticality of the application;  
 
-The system is important for productivity in the field but not critical for life or property. Temporary downtime will disrupt administrative efficiency but will not compromise safety or legal obligations. 
+The system is important for productivity in the field, but not critical for life or property. Temporary downtime will disrupt administrative efficiency but will not compromise safety or legal obligations. 
 
  
 
@@ -104,17 +104,17 @@ HTTPS will be mandatory for all connections.
 
 k) Physical/mental considerations. 
 
-- The interface must be simple, intuitive, and require minimal training, but the work conditions of the business allow that for small projects the construction foreman can interact with the app to make parts section and support the administrative area. This can be a limitation due to the inaccessibility for these people that in some cases can be digital illiterate. 
+- The interface must be simple, intuitive, and require minimal training, but the work conditions of the business allow that for small projects, the construction foreman can interact with the app to make parts sections and support the administrative area. This can be a limitation due to the inaccessibility for these people, who in some cases can be digitally illiterate. 
 
 # 2. References
-The SRS should contain additional supporting information including: 
+The SRS should contain additional supporting information, including: 
 
  a) Sample input/output formats, descriptions of cost analysis studies, or results of user surveys;  
 
 Input  
 Project(project-name, client-name, location, client-phone, client-address) 
 
-Material (material-name, supplier, cost, type (related with the phases of the project)) 
+Material (material-name, supplier, cost, type (related to the phases of the project)) 
 Supplier (supplier-name, location, phone, supplier-type, address(optional)) 
 
  
@@ -125,7 +125,7 @@ Output
 
 Quote for the final client: 
 
-This initial moment, will provide administrative staff a way to generate very close estimated quotes to the reality with the information deposited in the database in a short period of time, reducing quotes from 5 hours approximately to only 10 minutes (since is clear the materials and quantities be used) 
+This initial moment will provide administrative staff a way to generate very close estimated quotes to the reality with the information deposited in the database in a short period, reducing quotes from approximately 5 hours to only 10 minutes (since it is clear the materials and quantities to be used) 
 
 Project Graphics (estimated direct cost separated by phases) 
 
@@ -133,21 +133,21 @@ List of materials (Item, amount, material-name, supplier-code/material, individu
 
 Quote for the company 
 
-In this moment, the app will generate information according with the real cost of the project using the data received by the users on each phase of execution. In this ideas order, the administrative staff will be able to evaluate the performance of the project and focus on the critical points. This will be the output format:  
+In this moment, the app will generate information according to the real cost of the project using the data received by the users on each phase of execution. In this order, the administrative staff will be able to evaluate the performance of the project and focus on the critical points. This will be the output format:  
 
-Project Graphis (real direct cost separated with phases and period time)  
+Project Graphis (real direct cost separated by phases and period time)  
 
-Quotes realized during execution (These quotes will use the same format as list of materials)  
+Quotes realized during execution (These quotes will use the same format as the list of materials)  
 
  
 
-b) Supporting or background information that can help the readers of the SRS;  
+b) Supporting or background information that can help the readers of the SRS.  
 
  
 
 Campbell, M. (2022, 7 de febrero). How construction companies can use automated quoting to scale their business. Sinapi. Recuperado de https://sinapi.io/how-construction-companies-can-use-automated-quoting-to-scale-their-business/ [reddit.com+6sinapi.io+6sinapi.io+6](https://sinapi.io/blog/?utm_source=chatgpt.com) 
 
-Without a doubt the implementation of this solution will increase productivity in terms of quotes and project management. But also, it will provide users with the option of analyzing the critical points of execution in order to scale up the business. 
+Without a doubt, the implementation of this solution will increase productivity in terms of quotes and project management. But also, it will provide users with the option of analyzing the critical points of execution in order to scale up the business. 
 
  
 
@@ -159,7 +159,7 @@ c) A description of the problems to be solved by the software;
 
 Manual inefficiency at the time of quoting materials with multiple providers 
 
-Disorganization as every quotation is made in a non-specific format leading to data loss and no connection. 
+Disorganization, as every quotation is made in a non-specific format, leading to data loss and no connection. 
 
 No easy way to analyze data in a way to compare providers and historic prices of materials and quotations 
 
@@ -221,5 +221,3 @@ https://getbootstrap.com/docs/4.1/getting-started/introduction/
 - **FR18** Create filters for specific graph project view (Phases, most expensive, etc).
 
 - **FR19** Create filters for specific project info view (Phase, etc).
-
-- **FR20** Catch the object that the user is clicking (Might be a project or a quote).
