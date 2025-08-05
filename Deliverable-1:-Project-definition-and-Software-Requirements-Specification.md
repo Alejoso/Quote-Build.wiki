@@ -263,3 +263,12 @@ https://getbootstrap.com/docs/4.1/getting-started/introduction/
 - **DB05** Each material shall have a provider, price, and quantity of sale.
 
 
+### Constraints
+
+- **DC01** The application is designed as a standalone system, but it must support interoperability with internal tools used by OCIRAGA23 SAS—such as Excel-based quotes and manual records—especially to assist in the initial data migration phase.
+
+- **DC02** The system will operate exclusively in a cloud-based environment and must be accessed via modern web browsers (Chrome, Firefox, Edge, and Opera). Offline functionality is not supported, as all system features depend on cloud-hosted services including data storage, API communication, and business logic.
+
+- **DC03** The system will receive frequent updates to material pricing, which may impact performance over time. Efficient database structure and optimized queries must be implemented to handle the increasing data load without significant slowdowns.
+
+- **DC04** The system will be developed strictly using Django (Python) for the backend, React for the frontend, Tailwind CSS for styling, and MySQL for the database. Any feature or integration requiring technologies outside this stack is considered out of scope for the current project.
