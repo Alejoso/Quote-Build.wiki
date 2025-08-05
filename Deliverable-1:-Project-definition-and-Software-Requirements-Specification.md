@@ -184,43 +184,43 @@ https://getbootstrap.com/docs/4.1/getting-started/introduction/
 # 3. Specific requirements
 ## Functional requirements
 
-- **FR01** Create data persistence between sessions when creating a new project quote.
+- **FR01** After all the phases are completed, the system could calculate the required time it took to complete, depending on each phase's length within 1 second.
 
-- **FR02** Be able to add a new material and insert it into the database in the corresponding provider.
+- **FR02** If the user opens the Look project view, then the system shall fetch all the projects with a current quote that are not completed from the internal database within 2 seconds.
 
-- **FR03** Fetch all providers.
+- **FR03** If the user clicks the Materials phase in a quote, then the system shall fetch the corresponding material information of the phase from the internal database within 2 seconds.
 
-- **FR04** Be able to add a new provider and insert it into the database.
+- **FR04** The system could provide the user with the ability to add a new provider to the database within 1 second.
 
-- **FR05** Be able to save a project quote into the database, including all its fields, and insert it in the corresponding database places.
+- **FR05** If the user clicks the filter for specific project info view and it is applied then the system should provide the user with the ability to see all info related to the applied filter within 2 seconds.
 
-- **FR06** Fetch one specific project's information (Phases and quotes).
+- **FR06** After the user inputs a start/end date for phases, the system should insert the date in the database within 2 seconds
 
-- **FR07** Fetch one specific phase of information (Materials).
+- **FR07** While the user is adding new materials, the system shall calculate the total price of the project in real-time execution.
 
-- **FR08** Fetch the prices of each material.
+- **FR08** If the user creates a new quote, then the system should fetch all the providers from the internal database within 2 seconds.
 
-- **FR09** Calculate the price of every phase.
+- **FR09** If the user decides not to use a specific quote, then the system should provide the user with the ability to erase the quote within 1 second.
 
-- **FR10** Calculate the price of every project.
+- **FR10** If the user clicks on a specific project, the system shall get the phases and quotes from the respective project within 3 seconds
 
-- **FR11** Fetch all materials from a specific provider.
+- **FR11** The system could provide the user with the ability to add a new material from a specific provider within 1 second.
 
-- **FR12** Fetch all the projects that have a current quote and are not completed so that they can be displayed in the Look projects view.
+- **FR12** While the user is adding new phases and materials, the system shall calculate the total price of the project in real-time execution.
 
-- **FR13** Fetch all the completed projects.
+- **FR13** If the user clicks on the save project button, then the system shall insert all the input fields filled by the user, which are associated with the new project, into the database within 2 seconds.
 
-- **FR14** Be able to input a start and end date for phases so that we can insert them in the database.
+- **FR14** After the start and end dates of the phase are written and saved, the system should calculate the time that the phase lasted within 0.3 seconds.
 
-- **FR15** Calculate the time that a phase takes, depending on the start and end dates of a phase.
+- **FR15** If the user leaves the app while having written down information, then the saving system could save each input field that has been filled within 1 second.
 
-- **FR16** Be able to erase a project quote in case it is not going to be used.
+- **FR16** As soon as the user clicks the filter and it is applied, the system should provide the user with the ability to see all info related to the applied filter within 2 seconds.
 
-- **FR17** Calculate the time that a project needs to be completed, depending on all the phases.
+- **FR17** If the user clicks on the graphs button, then the system provides the user with the ability to see all projects with their corresponding information within 2 seconds.
 
-- **FR18** Create filters for specific graph project view (Phases, most expensive, etc).
+- **FR18** If the user clicks on a new material button, then the system shall get all the materials information from the database within 2 seconds.
 
-- **FR19** Create filters for specific project info view (Phase, etc).
+- **FR19** If the user clicks on a provider name, then the system shall get all the materials in the database associated with it within 3 seconds.
 
 ## Usability requirements
 
