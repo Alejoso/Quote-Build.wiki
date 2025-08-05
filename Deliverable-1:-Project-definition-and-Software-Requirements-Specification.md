@@ -206,7 +206,7 @@ https://getbootstrap.com/docs/4.1/getting-started/introduction/
 
 - **FR11** Fetch all materials from a specific provider.
 
-- **FR12** Fetch all the projects that have a current quote and are not completed, so they can be displayed in the Look projects view.
+- **FR12** Fetch all the projects that have a current quote and are not completed so that they can be displayed in the Look projects view.
 
 - **FR13** Fetch all the completed projects.
 
@@ -221,3 +221,19 @@ https://getbootstrap.com/docs/4.1/getting-started/introduction/
 - **FR18** Create filters for specific graph project view (Phases, most expensive, etc).
 
 - **FR19** Create filters for specific project info view (Phase, etc).
+
+## Usability requirements
+
+- **US01** After creating, deleting, or updating a quote, the system shall show a confirmation pop-up.
+- **US02** The system shall have consistent colors between action buttons, increasing the user's understanding of the buttons' functionalities. 
+- **US03** The system should have a clean UI, where action buttons are visible at a glance. 
+- **US04** The system could have animations, making the user's experience smoother. 
+- **US05** The system should have a consistent color palette. 
+
+## Performance requirements
+
+- **PR01** The system shall load each available material within 5 seconds. 
+- **PR02** After clicking complete on a new quote, the system shall insert it within 2 seconds.
+- **PR03** The system shall add a new material to the quote list within 0.5 seconds.
+- **PR04** The system shall delete a material from the quote list within 0.5 seconds.
+- **PR05** The system could apply filters to the materials table within 2 seconds. 
