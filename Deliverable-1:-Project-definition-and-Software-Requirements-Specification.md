@@ -234,6 +234,8 @@ https://getbootstrap.com/docs/4.1/getting-started/introduction/
 
 - **US05** The system should have a consistent color palette. 
 
+- **US06** The system could be responsive for any resolution scale.
+
 ## Performance requirements
 
 - **PR01** The system shall load each available material within 5 seconds. 
