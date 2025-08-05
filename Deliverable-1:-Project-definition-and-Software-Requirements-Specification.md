@@ -263,7 +263,7 @@ https://getbootstrap.com/docs/4.1/getting-started/introduction/
 - **DB05** Each material shall have a provider, price, and quantity of sale.
 
 
-### Constraints
+## Constraints
 
 - **DC01** The application is designed as a standalone system, but it must support interoperability with internal tools used by OCIRAGA23 SAS—such as Excel-based quotes and manual records—especially to assist in the initial data migration phase.
 
