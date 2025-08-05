@@ -245,3 +245,19 @@ https://getbootstrap.com/docs/4.1/getting-started/introduction/
 - **PR04** The system shall delete a material from the quote list within 0.5 seconds.
 
 - **PR05** The system could apply filters to the materials table within 2 seconds. 
+
+- **PR06** The system should load the graph's view within 5 seconds. 
+
+## Logical database requirements
+
+- **DB01** The material and provider shall have a many-to-many relation, where one material can be provided by many companies, but one company can provide many materials. 
+
+- **DB02** Each material-provider on the beak table shall have a unique identifier. 
+
+- **DB03** Every quote entity shall have a unique identifier.
+
+- **DB04** Every project entity shall have a unique identifier.
+
+- **DB05** Each material shall have a provider, price, and quantity of sale.
+
+
