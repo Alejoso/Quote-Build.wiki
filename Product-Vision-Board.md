@@ -1,3 +1,3 @@
 ## Product Vision Board 🎯
 
-<img width="1919" height="800" alt="image" src="https://github.com/user-attachments/assets/87d175c8-3ccb-473c-8177-6c8e0d25aab9" />
+![Quote Build Product Vision](https://github.com/user-attachments/assets/699c0d1a-9550-459b-859e-f54d3676bd00)
