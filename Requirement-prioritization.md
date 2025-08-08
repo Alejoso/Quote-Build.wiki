@@ -1,23 +1,38 @@
 ## Priorization of requirements 🎉
 
-| ID  | Name                                                                                                                            | Prioritization |
-| --- | ------------------------------------------------------------------------------------------------------------------------------- | -------------- |
-| 1   | Create data persistence between sessions when creating a new project quote.                                                     | C              |
-| 2   | Be able to add a new material and insert it into the database in the corresponding provider.                                    | S              |
-| 3   | Fetch all providers.                                                                                                            | C              |
-| 4   | Be able to add a new provider and insert it into the database.                                                                  | S              |
-| 5   | Be able to save a project quote into the database, including all its fields, and insert it in the corresponding database places. | M              |
-| 6   | Fetch one specific project's information (Phases and quotes).                                                                   | M              |
-| 7   | Fetch one specific phase of information (Materials).                                                                            | M              |
-| 8   | Fetch the prices of each material.                                                                                              | M              |
-| 9   | Calculate the price of every phase.                                                                                             | M              |
-| 10  | Calculate the price of every project.                                                                                           | M              |
-| 11  | Fetch all materials from a specific provider.                                                                                   | S              |
-| 12  | Fetch all the projects that have a current quote and are not completed, so they can be displayed in the Look projects view.     | M              |
-| 13  | Fetch all the completed projects.                                                                                               | S              |
-| 14  | Be able to input a start and end date for phases, so we can insert it in the database.                                          | S              |
-| 15  | Calculate the time that a phase takes, depending on the start and end dates of a phase                                          | S              |
-| 16  | Be able to erase a project quote in case it is not going to be used                                                             | S              |
-| 17  | Calculate the time that a project needs to be completed, depending on all the phases.                                           | S              |
-| 18  | Create filters for specific graph project view (Phases, most expensive, etc).                                                   | S              |
-| 19  | Create filters for specific project info view (Phase, etc).                                                                     | S              |
+| ID   | Name                                                     | Prioritization |
+| ---- | -------------------------------------------------------- | -------------- |
+| FR01 | Add a new material to a quote                            | M              |
+| FR02 | Delete a material from a quote                           | M              |
+| FR03 | Create a new quote                                       | M              |
+| FR04 | Create a new phase                                       | M              |
+| FR05 | Create a new project                                     | M              |
+| FR06 | Fetch all the current materials that are in the database | M              |
+| FR07 | Fetch all the projects                                   | M              |
+| FR08 | Fetch each project phase                                 | M              |
+| FR09 | Fetch each material in a respective quote                | M              |
+| FR10 | Calculate the total price of a quote                     | M              |
+| FR11 | Calculate the total price of a phase                     | M              |
+| FR12 | Calculate the total price of a project                   | M              |
+| FR13 | Create graphs on the phases' statistics                  | M              |
+| FR14 | Be able to look the initial quoting of the project       | M              |
+| FR15 | Be able to look the final quoting of the project         | M              |
+| FR16 | Delete a quote                                           | S              |
+| FR17 | Delete a phase                                           | S              |
+| FR18 | Fetch completed projects                                 | S              |
+| FR19 | Fetch projects in progress                               | S              |
+| FR20 | Be able to edit quotes                                   | S              |
+| FR21 | Be able to edit phases                                   | S              |
+| FR22 | Assign start and end dates to phases                     | S              |
+| FR23 | Calculate the time a phase took                          | S              |
+| FR24 | Calculate the total time a project took                  | S              |
+| FR25 | Be able to filter materials                              | S              |
+| FR26 | Be able to filter projects                               | S              |
+| FR27 | Fetch materials that correspond to the current phase     | C              |
+| FR28 | Create data persistence when creating a new project      | C              |
+| FR29 | Add a new provider                                       | C              |
+| FR30 | Add a new material                                       | C              |
+| FR31 | Edit a provider                                          | C              |
+| FR32 | Edit a material                                          | C              |
+| FR33 | Fetch all providers                                      | C              |
+| FR34 | Fetch materials related to a specific provider           | C              |
