@@ -1,0 +1,289 @@
+# Weekly 1 2025 07 24
+
+## Questions as a team
+
+<details>
+<summary>Questions that we all agree on or participated in</summary>
+
+**What work did we complete last week?**
+
+Last week, we worked on the following things in different team meetings during the week: 
+
+* Product Vision Board.
+* Visual flow of the app on the user side.
+* Requirements creation.
+* Requirements Prioritization.
+* Backlog creation.
+* Wiki setup.
+
+**Are we facing any problems or issues?**
+
+We are currently working to enhance our team communication, as we have had difficulties conveying our project ideas to others.  
+
+</details>
+
+---
+
+## Team members
+
+<details>
+<summary>Simon Sloan Garcia 💪</summary>
+
+- What have you planned for this week?
+</br>
+According to the activities assigned by the Scrum Master, I will work on correcting the requirements prioritization based on the feedback provided by the teacher and collaborate with the team on Delivery 1, especially in session 3, but also in whatever task I can support the team. 
+
+</details>
+
+---
+<details>
+
+<summary>Alejandro Tirado 🎯</summary>
+
+- What have you planned for this week?
+
+This week, as the Scrum master, I have planned to coordinate my team, focusing our efforts on the development of the first deliverable. Also, I am going to be working on the deliverable, specifically on the product overview and the specific requirements section. 
+
+</details>
+
+---
+
+<details>
+
+<summary> Juan Esteban Trujillo 🏆</summary>
+
+- What have you planned for this week?
+
+This week, as a team member, my task will be to begin working on Delivery 1, specifically focusing on the first three sections: Introduction, References, and Specific Requirements, together with other team members. This involves coordinating with them to divide the work, ensure consistency across the sections, and meet the established deadlines.
+
+</details>
+
+---
+
+<details>
+
+<summary>Jeronimo Campuzano ⚔️ </summary>
+
+
+- What have you planned for this week?
+
+I need to revise the business goal by quantifying it. Also, setting a completion date for the project and defining the scope more clearly, taking into account the recommended action verbs.
+
+</details>
+
+---
+
+<details>
+
+<summary> Andres Perez ⭐</summary>
+
+- What have you planned for this week?
+
+On this week I'm working on the first Deliverable, making some progress on the first three subjects along with some other team members, dividing work as well as working in tandem with them.
+
+</details>
+
+---
+
+
+
+
+
+# Weekly 2 2025 07 31
+## Questions as a team
+
+<details>
+<summary>Questions that we all agree on or participated in</summary>
+
+- Are we facing any problems or issues?
+
+We are currently working to enhance our team communication, and we need to have more team responsibility for delivering the assigned tasks. 
+
+</details>
+
+---
+
+## Team members
+
+<details>
+<summary>Simon Sloan Garcia 💪</summary>
+
+- What work did you complete last week? 
+
+Last week I tuned some of the functional requirements according to the suggestions given by the professor. And update them into the wiki and backlog in order to be enabled for the team when needed. 
+
+- What have you planned for this week? 
+
+This week, I have planned to work alongside Jeronimo Campuzano on delivery 1, focusing on sections 1.6 (Limitations) and 2(Reference). Additionally, I am open to collaborating on whatever task I can help my team with.  
+
+</details>
+
+---
+<details>
+
+<summary>Alejandro Tirado 🎯</summary>
+
+- What work did we complete last week?
+
+Last week, I started working on Deliverable 1, completing the purpose, scope, and product perspective. Therefore, I coordinated my team during the tasks I gave them during the first weekly. Finally, I did some minor corrections on the GitHub page regarding the teacher's comments and the wiki styling. 
+
+- What have you planned for this week?
+
+This week, I am going to make some corrections on the GitHub wiki, regarding suggestions made by the teacher. Also, I am going to be assigning 10 requirements to the first sprint, and the team members who will be responsible for developing each one. Therefore, I will define the structure that we are going to be using for the video. Finally, I will be part of the specific requirement section in the first deliverable.
+
+</details>
+
+---
+
+<details>
+
+<summary> Juan Esteban Trujillo 🏆</summary>
+
+- What work did we complete last week?
+
+Last week, I began working on Deliverable 1, completing the User Characteristics section with my team and drafting the Product Functions section, which outlines a brief description of all the app's functionalities. Always working as a team and communicating ideas to then validate them together.
+
+- What have you planned for this week?
+
+For this week, together with my team, I will begin to develop the Specific Requirements section on deliverable 1 that is related to the classification of all functionalities of the app into different categories. Always working as a team and communicating ideas to then validate them together.
+
+
+</details>
+
+---
+
+<details>
+
+<summary>Jeronimo Campuzano ⚔️ </summary>
+
+
+
+- What work did we complete last week?
+
+My job was to correct the information related to the business goals in the product vision board. I set up all the goals using the SMART method.
+
+- What have you planned for this week?
+
+For the next week, I must write down the Limitations and Reference of the derivable 1. And also start defining the architecture of the project.
+</details>
+
+---
+
+<details>
+
+<summary> Andres Perez ⭐</summary>
+
+- What work did you complete last week?
+
+Last week, while working on the first deliverable, I managed to finish some subjects and helped define some limitations while working alongside the team, while better defining some subjects about the project and the app.
+
+- What have you planned for this week?
+
+This week I’ll be working on some more filtering and creating new specific requirements of the project, as well as working on the video needed to finish the first deliverable, and also make some progress on the development end, trying to complete as many requirements as possible.
+
+</details>
+
+---
+
+# Weekly 3 2025 08 07
+
+## Questions as a team
+
+<details>
+<summary>Questions that we all agree on or participated in</summary>
+
+- Are we facing any problems or issues?
+
+This week, we faced a problem with the requirements, where we did not understand clearly what we had planned to do. 
+
+</details>
+
+---
+
+## Team members
+
+<details>
+<summary>Simon Sloan Garcia 💪</summary>
+
+- What work did we complete last week?
+
+Last week, Jeronimo and I worked on sections 1.6 and 2, where we analyzed some limitations of Quote&Build and discussed potential future improvements. We also researched similar apps and, with the team, defined the technologies we'll be using.
+<br/>
+- What have you planned for this week? 
+
+This week, according to the activities assigned by the Scrum Master, I plan to work alongside Juan Esteban on designing the database structure for the project. In addition, I will work on the functional requirements assigned and documented in the backlog. Besides, I will record my part of the video, which addresses the problem the company is facing.  I will also support my team with any other tasks where I can be helpful.
+
+</details>
+
+---
+<details>
+
+<summary>Alejandro Tirado 🎯</summary>
+
+- What work did we complete last week?
+
+Last week, I made some corrections on the wiki. I assigned nine requirements for the first sprint, along with their corresponding team members, who will be responsible for developing them. Additionally, I defined the video's structure and recorded the introduction with my team. Finally, we completed the specific requirement section for the first deliverable. 
+
+- What have you planned for this week?
+
+This week I have planned to do some corrections on the requirements. Then, I will be recording my part of the video. Lastly, I will be defining the structure of the project and starting to develop some of my requirements. 
+
+
+</details>
+
+---
+
+<details>
+
+<summary> Juan Esteban Trujillo 🏆</summary>
+
+- What work did we complete last week?
+
+Last week, I helped my team develop Section 3 of Deliverable 1, which focused on the different types of requirements. With my team, we distributed the video parts so that I could later personally plan what I would contribute to the video related to some of the 12 requirements.
+
+- What have you planned for this week?
+
+This week, along with Simón Sloan, I am responsible for defining the database structure that will support the application. Additionally, I will begin the development of the app alongside the rest of the team, and finally, I will also work on recording my part of the video presentation for Deliverable 1.
+
+</details>
+
+---
+
+<details>
+
+<summary>Jeronimo Campuzano ⚔️ </summary>
+
+
+
+- What work did you complete last week?
+
+The week before, I worked with my co-worker Sloan to complete the references and limitations sections. As a team, we also discussed key points of the project, including existing implementations in the market, and started recording the video.
+
+- What have you planned for this week?
+
+This week, my main focus is finishing Deliverable #1, specifically the part where I present the proposed solution. I will also begin work on the development side, researching how to implement the models while the rest of the team designs the database architecture, so we can start implementation as soon as they’re done.
+
+
+
+
+</details>
+
+---
+
+<details>
+
+<summary> Andres Perez ⭐</summary>
+
+- What work did you complete last week?
+
+
+Last week, I collaborated with my teammates on certain aspects of the deliverable and also divided the work for the video. I, alongside Juan Trujillo and Alejandro Tirado, handled the script explaining some of the requirements so that we could record and edit it completely.
+
+- What have you planned for this week?
+
+
+This week I will be working on the finishing touches of the first Deliverable, alongside recording my part of the video required, and finally, I will be working on the development of the app as well as my teammates.
+
+</details>
+
+---
