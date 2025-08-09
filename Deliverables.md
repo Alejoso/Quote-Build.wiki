@@ -142,7 +142,7 @@ Quotes realized during execution (These quotes will use the same format as the l
 
  
 
-b) Supporting or background information that can help the readers of the SRS.  
+### Supporting or background information that can help the readers of the SRS.  
 
  
 
@@ -156,7 +156,7 @@ Without a doubt, the implementation of this solution will increase productivity 
 
  
 
-c) A description of the problems to be solved by the software;  
+### Description of the problems to be solved by the software;  
 
 Manual inefficiency at the time of quoting materials with multiple providers 
 
@@ -166,15 +166,17 @@ No easy way to analyze data in a way to compare providers and historic prices of
 
  
 
-d) Special packaging instructions for the code and the media to meet security, export, initial loading, or other requirements. The SRS should explicitly state whether or not these information items are to be considered part of the requirements. 
-
-Backend: Django (Python) will serve as the main backend framework. 
-
- https://docs.djangoproject.com/en/5.2/  
-
-Database: MySQL will be used for data storage and persistence. 
-
-https://dev.mysql.com/doc/  
+### Special packaging instructions for the code and the media to meet security, export, initial loading, or other requirements. The SRS should explicitly state whether or not these information items are to be considered part of the requirements. 
+| #  | Source                                      | Short note                          |
+|---:|---------------------------------------------|-------------------------------------|
+| 1  | Django Generic Views – docs.djangoproject.com | Base for `ListView` / `DetailView` |
+| 2  | Bootstrap 5 Components – getbootstrap.com   | UI styling                          |
+| 3  | ISO/IEC/IEEE 29148                          | Requirements-engineering guidance   |
+| 4  | Django CSRF Protection                      | Built-in security                   |
+| 5 | GitHub Markdown / Wiki Syntax               | Documentation format                |
+| 6 | MySQL              | Database                |
+| 7 | React              | UI                |
+| 8 | Google Cloud  | Deployment   |
 
   
 
