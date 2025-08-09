@@ -230,15 +230,15 @@ https://getbootstrap.com/docs/4.1/getting-started/introduction/
 | ---- | ---- |
 |**US01** | After creating, deleting, or updating a quote, the system shall show a confirmation pop-up|
 
-- **US02** The system shall have consistent colors between action buttons, increasing the user's understanding of the buttons' functionalities.
+|**US02** | The system shall have consistent colors between action buttons, increasing the user's understanding of the buttons' functionalities|
  
-- **US03** The system should have a clean UI, where action buttons are visible at a glance. 
+|**US03** |The system should have a clean UI, where action buttons are visible at a glance| 
 
-- **US04** The system could have animations, making the user's experience smoother. 
+|**US04** |The system could have animations, making the user's experience smoother|
 
-- **US05** The system should have a consistent color palette. 
+|**US05** |The system should have a consistent color palette| 
 
-- **US06** The system could be responsive for any resolution scale.
+|**US06** |The system could be responsive for any resolution scale|
 
 ### Performance requirements
 
