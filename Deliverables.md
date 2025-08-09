@@ -196,13 +196,13 @@ https://getbootstrap.com/docs/4.1/getting-started/introduction/
 | FR06 | THE system SHALL provide the ability to fetch all current materials stored in the database.                                                              | M              |
 | FR07 | THE system SHALL provide the ability to fetch all projects stored in the database.                                                                       | M              |
 | FR08 | THE system SHALL provide the ability to fetch all phases associated with that project.                                                                   | M              |
-| FR09 | IF a user clicks on a specific quote, THEN THE system MUST fetch each material corresponding to the clicked quote.                                       | M              |
-| FR10 | IF all the materials have been added, THEN THE system MUST calculate the total price of the quote.                                                       | M              |
-| FR11 | IF all the quotes have their prices calculated, THEN THE system MUST calculate the total price of the phase.                                             | M              |
-| FR12 | IF all the phases have their total price calculated, THEN THE system MUST calculate the total price of the project.                                      | M              |
-| FR13 | THE system MUST generate graphs on phase prices.                                                                                                         | M              |
-| FR14 | THE system MUST PROVIDE the user WITH THE ABILITY TO see the initial quoting of a project.                                                               | M              |
-| FR15 | THE system MUST PROVIDE the user WITH THE ABILITY TO see the final quoting of a project.                                                                 | M              |
+| FR09 | IF a user clicks on a specific quote, THEN THE system SHALL  fetch each material corresponding to the clicked quote.                                       | M              |
+| FR10 | IF all the materials have been added, THEN THE system SHALL calculate the total price of the quote.                                                       | M              |
+| FR11 | IF all the quotes have their prices calculated, THEN THE system SHALL calculate the total price of the phase.                                             | M              |
+| FR12 | IF all the phases have their total price calculated, THEN THE system SHALL calculate the total price of the project.                                      | M              |
+| FR13 | THE system SHALL generate graphs on phase prices.                                                                                                         | M              |
+| FR14 | THE system SHALL PROVIDE the user WITH THE ABILITY TO see the initial quoting of a project.                                                               | M              |
+| FR15 | THE system SHALL PROVIDE the user WITH THE ABILITY TO see the final quoting of a project.                                                                 | M              |
 | FR16 | THE system SHOULD PROVIDE the user WITH THE ABILITY TO delete a quote from a phase.                                                                      | S              |
 | FR17 | THE system SHOULD PROVIDE the user WITH THE ABILITY TO delete a phase from a project.                                                                    | S              |
 | FR18 | THE system SHOULD fetch completed projects.                                                                                                              | S              |
