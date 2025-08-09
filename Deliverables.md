@@ -166,7 +166,7 @@ No easy way to analyze data in a way to compare providers and historic prices of
 
  
 
-### Special packaging instructions for the code and the media to meet security, export, initial loading, or other requirements. The SRS should explicitly state whether or not these information items are to be considered part of the requirements. 
+### Tecnologies 
 | #  | Source                                      | Short note                          |
 |---:|---------------------------------------------|-------------------------------------|
 | 1  | Django Generic Views – docs.djangoproject.com | Base for `ListView` / `DetailView` |
@@ -177,6 +177,7 @@ No easy way to analyze data in a way to compare providers and historic prices of
 | 6 | MySQL              | Database                |
 | 7 | React              | UI                |
 | 8 | Google Cloud  | Deployment   |
+| 8 | Tailwind  | UI |
 
   
 
