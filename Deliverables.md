@@ -247,29 +247,28 @@ https://getbootstrap.com/docs/4.1/getting-started/introduction/
 
 ### Logical database requirements
 
-| ID     | Requirement |
-|--------|-------------|
-| **DB01** | **Material** shall store: `material_id (PK)`, `name`, `description`, `category`. |
-| **DB02** | **Supplier** shall store: `nit (PK)`, `name`, `supplier_type`, `phone`, `bank_account`, `location`. |
-| **DB03** | **SupplierMaterial** (Supplier ↔ Material) shall store: `nit (FK→Supplier)`, `material_id (FK→Material)`, `unit_of_measure`, `unit_price` (quoted), `actual_price` (latest). Uniqueness: `(nit, material_id)`. |
-| **DB04** | **Project** shall store: `project_id (PK)`, `name`, `location`, `cedula (FK→Worker)` as responsible owner. |
-| **DB05** | **Client** shall store: `cedula (PK)`, `first_name`, `last_name`, `email (optional)`, `phone`. |
-| **DB06** | **ClientProject** (Project ↔ Client) shall store: `project_id (FK→Project)`, `cedula (FK→Client)`, `role`. Uniqueness: `(project_id, cedula)`. |
-| **DB07** | **Worker** shall store: `cedula (PK)`, `first_name`, `last_name`, `phone`, `email (optional)`. |
-| **DB08** | **Phase** shall store: `phase_id (PK)`, `project_id (FK→Project)`, `name`, `description`. |
-| **DB09** | **PhaseMaterial** (Phase ↔ Material, estimates) shall store: `phase_id (FK→Phase)`, `material_id (FK→Material)`, `quantity_estimate`, `unit_price_estimate`. Uniqueness: `(phase_id, material_id)`. |
-| **DB10** | **PhaseInterval** shall store: `interval_id (PK)`, `phase_id (FK→Phase)`, `start_date`, `end_date (optional)`, `reason (optional)`. |
-| **DB11** | **Quote** shall store: `quote_id (PK)`, `phase_id (FK→Phase)`, `nit (FK→Supplier)`, `date`, `description`, `is_first_quote (boolean)`, `total_price (derived)`. |
-| **DB12** | **QuoteMaterial** (line items) shall store: `quote_id (FK→Quote)`, `material_id (FK→Material)`, `quantity`, `unit_price`, `subtotal (derived)`. |
-| **DB13** | **QuoteWorker** (Quote ↔ Worker) shall store: `quote_id (FK→Quote)`, `cedula (FK→Worker)`. Uniqueness: `(quote_id, cedula)`. |
-| **DB14** | A **Project** shall have one-to-many **Phases**; each **Phase** belongs to exactly one **Project**. |
-| **DB15** | A **Phase** shall have one-to-many **Quotes**; each **Quote** belongs to exactly one **Phase** and one **Supplier**. |
-| **DB16** | A **Quote** shall have one-to-many **QuoteMaterials**; each **QuoteMaterial** references exactly one **Material**. |
-| **DB17** | A **Phase** shall use many **Materials** via **PhaseMaterial** for estimates. |
-| **DB18** | A **Supplier** shall offer many **Materials** via **SupplierMaterial** with unit and prices. |
-| **DB19** | A **Project** shall relate to many **Clients** via **ClientProject**; a **Client** may join many **Projects** with a `role`. |
-| **DB20** | A **Quote** may be prepared by one or more **Workers** via **QuoteWorker**. |
-| **Derived Fields** | `QuoteMaterial.subtotal = quantity × unit_price` <br> `Quote.total_price = SUM(QuoteMaterial.subtotal)` |
+## Logical database requirements
+
+| ID | Requirement |
+|---|---|
+| **LDR-01** | A **Material** has `material_id (PK)`, `name`, `description`, `category`. |
+| **LDR-02** | A **Supplier** has `nit (PK)`, `name`, `supplier_type`, `phone`, `bank_account`, `location`. |
+| **LDR-03** | A **SupplierMaterial** stores `nit (FK)`, `material_id (FK)`, `unit_of_measure`, `unit_price` (quoted), `actual_price` (latest). |
+| **LDR-04** | A **Project** has `project_id (PK)`, `name`, `location`, `cedula (FK→Worker)` as responsible. |
+| **LDR-05** | A **Client** has `cedula (PK)`, `first_name`, `last_name`, `email (optional)`, `phone`. |
+| **LDR-06** | A **ClientProject** stores `project_id (FK)`, `cedula (FK→Client)`, `role`. |
+| **LDR-07** | A **Worker** has `cedula (PK)`, `first_name`, `last_name`, `phone`, `email (optional)`. |
+| **LDR-08** | A **Phase** has `phase_id (PK)`, `project_id (FK)`, `name`, `description`. |
+| **LDR-09** | A **PhaseMaterial** stores `phase_id (FK)`, `material_id (FK)`, `quantity_estimate`, `unit_price_estimate`. |
+| **LDR-10** | A **PhaseInterval** has `interval_id (PK)`, `phase_id (FK)`, `start_date`, `end_date (optional)`, `reason (optional)`. |
+| **LDR-11** | A **Quote** has `quote_id (PK)`, `phase_id (FK)`, `date`, `description`, `is_first_quote (boolean)`, `total_price` (derived). |
+| **LDR-12** | A **QuoteMaterial** stores `quote_id (FK)`, `material_id (FK)`, `quantity`, `unit_price`, `subtotal` (derived). |
+| **LDR-13** | A **QuoteWorker** stores `quote_id (FK)`, `cedula (FK→Worker)` to record the preparer(s). |
+| **LDR-14** | A **Project** has many **Phases**; each **Phase** belongs to exactly one **Project**. |
+| **LDR-15** | A **Phase** has many **Quotes**; each **Quote** belongs to exactly one **Phase**, |
+| **LDR-16** | A **Quote** has many **QuoteMaterials**; each **QuoteMaterial** references exactly one **Material**. |
+| **LDR-18** | A **Supplier** offers many **Materials** through **SupplierMaterial** (price + unit). |
+| **LDR-19** | A **Project** can have many **Clients** via **ClientProject**; a **Client** can join many **Projects**. |
 
 
 
