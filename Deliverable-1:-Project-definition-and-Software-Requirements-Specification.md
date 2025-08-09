@@ -1,9 +1,10 @@
-# 1. Introduction
-## 1.1 Purpose
+# Deliverable 1: Project definition and Software Requirements Specification
+## 1. Introduction
+### 1.1 Purpose
 
 The purpose of the Quote&Build project is to resolve an inefficient process happening in the construction company named OCIRAGA23 SAS. The action of creating project quotes for a client is usually done by hand, where this information is often misplaced, difficult to organize, and quoted prices might not be correct. Quote&Bluid aims to provide a place where engineers can quote projects, keep quotes organized, prices up to date, and have better overall visibility of project expenses. 
 
-## 1.2 Scope
+### 1.2 Scope
 
 We will develop a web application named Quote&Build, which will provide engineers and financial administrators a unique place for creating, saving, and analyzing quotes. 
 The main functions of the software include:
@@ -13,30 +14,30 @@ The main functions of the software include:
 4. **Analyzing quotes:** The software will provide users with different statistics of every project, displaying price by quote, phase, and project. Also, it is going to show how much time was required to complete a phase or project. 
 All of these functions look forward to keeping information organized and letting users make clear decisions in the planning phase, based on the pricing and the time that has taken to complete the last projects. 
 
-## 1.3 Product perspective
+### 1.3 Product perspective
 Quote&Build will be an independent web application. The project is going to use different technologies, starting with Django, which is going to be responsible for all the server-side logic, data processing, and communication with the database. We will use React for developing all the front-end interactions with the user. Tailwind CSS will be used for its ease at the moment of using CSS styling. Lastly, we are going to be using a relational database model, which MYSQL will be in charge of. 
 The interactions between these technologies mainly fall on Django. Django and React will act together, where the frontend, done with React, is going to be responsible for calling the APIs developed in Django. Therefore, Django will be responsible for communicating with MYSQL for all the CRUD operations related to the application. Lastly, Tailwind CSS and React will connect in a simple way, where Tailwind will help with styling our React views.  
 
-### System interfaces
+#### System interfaces
 The application runs in the latest version of Chrome browser on Windows, Linux, and Mac.
-### User interfaces
+#### User interfaces
 The application GUI provides menus, galleries, search bars, buttons, containers, filters, input fields, and tables, allowing for easy control by a keyboard and a mouse.
-### Memory
+#### Memory
 The application might work on a low-end device at start, while having 4GB of RAM might be sufficient. While the database grows, the system needs to do more calculations for fetching information and showing calculated data; the memory usage will increase, probably to 8-12GB of RAM.
 ### Operations
 The application will be deployed using Google Cloud, leveraging containerized deployment for scalability and ease of maintenance.
 
-## 1.4 Product functions 
+### 1.4 Product functions 
 The Quote&Build system will include key functionalities to streamline the management of material quotes for construction projects. It will allow the users to create, save, and edit project quotes, define project phases with start and end dates, and automatically calculate the estimated time required for completion. It will store a database of materials and providers, enabling users to add new entries and filter or search by provider, material type, or project phase.  
 
 All information will be centralized in a single digital platform, accessible and persistent across sessions, with intuitive navigation through dedicated views for quotes, projects, material, graphs, and providers. These features aim to reduce manual work, optimize response time, and improve construction project planning. 
 
-## 1.5 User characteristics
+### 1.5 User characteristics
 The target demographic for Quote&Build is the construction business OCIRAGA23 SAS, which needs help when managing quotes for building materials, planning budgets, and analyzing data from previous constructions. It is expected that the user has, at a minimum, some technical knowledge regarding the business model; however, a higher-level education focused on engineering or some experience in the resource and materials management area is required to make full use of all the characteristics that the app provides.  
 
 Also, it is focused on providing the administrators with all the data related to decision making, showing prices and time, helping them plan and identify the critical phases of the planning process.
 
-## 1.6 Limitations
+### 1.6 Limitations
 
 Provide a general description of any other items that will limit the supplier's options, including:  
 
@@ -106,7 +107,7 @@ k) Physical/mental considerations.
 
 - The interface must be simple, intuitive, and require minimal training, but the work conditions of the business allow that for small projects, the construction foreman can interact with the app to make parts sections and support the administrative area. This can be a limitation due to the inaccessibility for these people, who in some cases can be digitally illiterate. 
 
-# 2. References
+## 2. References
 The SRS should contain additional supporting information, including: 
 
  a) Sample input/output formats, descriptions of cost analysis studies, or results of user surveys;  
@@ -181,7 +182,7 @@ Frontend: The application will be styled with Bootstrap to ensure responsive (TO
 
 https://getbootstrap.com/docs/4.1/getting-started/introduction/
 
-# 3. Specific requirements
+## 3. Specific requirements
 ## Functional requirements
 
 
@@ -224,7 +225,7 @@ https://getbootstrap.com/docs/4.1/getting-started/introduction/
 
 
 
-## Usability requirements
+### Usability requirements
 
 - **US01** After creating, deleting, or updating a quote, the system shall show a confirmation pop-up.
 
@@ -238,7 +239,7 @@ https://getbootstrap.com/docs/4.1/getting-started/introduction/
 
 - **US06** The system could be responsive for any resolution scale.
 
-## Performance requirements
+### Performance requirements
 
 - **PR01** The system shall load each available material within 5 seconds. 
 
@@ -252,7 +253,7 @@ https://getbootstrap.com/docs/4.1/getting-started/introduction/
 
 - **PR06** The system should load the graph's view within 5 seconds. 
 
-## Logical database requirements
+### Logical database requirements
 
 - **DB01** The material and provider shall have a many-to-many relation, where one material can be provided by many companies, but one company can provide many materials. 
 
@@ -265,7 +266,7 @@ https://getbootstrap.com/docs/4.1/getting-started/introduction/
 - **DB05** Each material shall have a provider, price, and quantity of sale.
 
 
-## Constraints
+### Constraints
 
 - **DC01** The application is designed as a standalone system, but it must support interoperability with internal tools used by OCIRAGA23 SAS—such as Excel-based quotes and manual records—especially to assist in the initial data migration phase.
 
