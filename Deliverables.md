@@ -228,26 +228,22 @@ https://getbootstrap.com/docs/4.1/getting-started/introduction/
 ### Usability requirements
 | ID   | Name |
 | ---- | ---- |
-|**US01** | After creating, deleting, or updating a quote, the system shall show a confirmation pop-up|
-|**US02** | The system shall have consistent colors between action buttons, increasing the user's understanding of the buttons' functionalities|
-|**US03** |The system should have a clean UI, where action buttons are visible at a glance| 
-|**US04** |The system could have animations, making the user's experience smoother|
-|**US05** |The system should have a consistent color palette| 
-|**US06** |The system could be responsive for any resolution scale|
+| **US01** | After creating, deleting, or updating a quote, the system shall show a confirmation pop-up|
+| **US02** | The system shall have consistent colors between action buttons, increasing the user's understanding of the buttons' functionalities|
+| **US03** |The system should have a clean UI, where action buttons are visible at a glance| 
+| **US04** |The system could have animations, making the user's experience smoother|
+| **US05** |The system should have a consistent color palette| 
+| **US06** |The system could be responsive for any resolution scale|
 
 ### Performance requirements
-
-- **PR01** The system shall load each available material within 5 seconds. 
-
-- **PR02** After clicking complete on a new quote, the system shall insert it within 2 seconds.
-
-- **PR03** The system shall add a new material to the quote list within 0.5 seconds.
-
-- **PR04** The system shall delete a material from the quote list within 0.5 seconds.
-
-- **PR05** The system could apply filters to the materials table within 2 seconds. 
-
-- **PR06** The system should load the graph's view within 5 seconds. 
+| ID   | Name |
+| ---- | ---- |
+| **PR01** |The system shall load each available material within 5 seconds| 
+| **PR02** |After clicking complete on a new quote, the system shall insert it within 2 seconds|
+| **PR03** |The system shall add a new material to the quote list within 0.5 seconds|
+| **PR04** |The system shall delete a material from the quote list within 0.5 seconds|
+| **PR05** |The system could apply filters to the materials table within 2 seconds| 
+| **PR06** |The system should load the graph's view within 5 seconds| 
 
 ### Logical database requirements
 
@@ -263,11 +259,9 @@ https://getbootstrap.com/docs/4.1/getting-started/introduction/
 
 
 ### Constraints
-
-- **DC01** The application is designed as a standalone system, but it must support interoperability with internal tools used by OCIRAGA23 SAS—such as Excel-based quotes and manual records—especially to assist in the initial data migration phase.
-
-- **DC02** The system will operate exclusively in a cloud-based environment and must be accessed via modern web browsers (Chrome, Firefox, Edge, and Opera). Offline functionality is not supported, as all system features depend on cloud-hosted services including data storage, API communication, and business logic.
-
-- **DC03** The system will receive frequent updates to material pricing, which may impact performance over time. Efficient database structure and optimized queries must be implemented to handle the increasing data load without significant slowdowns.
-
-- **DC04** The system will be developed strictly using Django (Python) for the backend, React for the frontend, Tailwind CSS for styling, and MySQL for the database. Any feature or integration requiring technologies outside this stack is considered out of scope for the current project.
+| ID   | Name |
+| ---- | ---- |
+| **DC01** | The application is designed as a standalone system, but it must support interoperability with internal tools used by OCIRAGA23 SAS—such as Excel-based quotes and manual records—especially to assist in the initial data migration phase|
+| **DC02** | The system will operate exclusively in a cloud-based environment and must be accessed via modern web browsers (Chrome, Firefox, Edge, and Opera). Offline functionality is not supported, as all system features depend on cloud-hosted services including data storage, API communication, and business logic|
+| **DC03** | The system will receive frequent updates to material pricing, which may impact performance over time. Efficient database structure and optimized queries must be implemented to handle the increasing data load without significant slowdowns|
+| **DC04** | The system will be developed strictly using Django (Python) for the backend, React for the frontend, Tailwind CSS for styling, and MySQL for the database. Any feature or integration requiring technologies outside this stack is considered out of scope for the current project|
