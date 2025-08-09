@@ -184,43 +184,44 @@ https://getbootstrap.com/docs/4.1/getting-started/introduction/
 # 3. Specific requirements
 ## Functional requirements
 
-- **FR01** After all the phases are completed, the system could calculate the required time it took to complete, depending on each phase's length within 1 second.
 
-- **FR02** If the user opens the Look project view, then the system shall fetch all the projects with a current quote that are not completed from the internal database within 2 seconds.
+| ID   | Name                                                                                                                                                     | Prioritization |     |
+| ---- | -------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------- | --- |
+| FR01 | THE system SHALL provide the ability to add a material to the selected quote.                                                                            | M              |     |
+| FR02 | THE system SHALL provide the ability to remove a material from that quote.                                                                               | M              |     |
+| FR03 | THE system SHALL provide the ability to create a new quote.                                                                                              | M              |     |
+| FR04 | THE system SHALL provide the ability to create a new project's phase.                                                                                    | M              |     |
+| FR05 | THE system SHALL provide the ability to create a new project.                                                                                            | M              |     |
+| FR06 | THE system SHALL provide the ability to fetch all current materials stored in the database.                                                              | M              |     |
+| FR07 | THE system SHALL provide the ability to fetch all projects stored in the database.                                                                       | M              |     |
+| FR08 | THE system SHALL provide the ability to fetch all phases associated with that project.                                                                   | M              |     |
+| FR09 | IF a user clicks on a specific quote, THEN THE system MUST fetch each material corresponding to the clicked quote.                                       | M              |     |
+| FR10 | IF all the materials have been added, THEN THE system MUST calculate the total price of the quote.                                                       | M              |     |
+| FR11 | IF all the quotes have their prices calculated, THEN THE system MUST calculate the total price of the phase.                                             | M              |     |
+| FR12 | IF all the phases have their total price calculated, THEN THE system MUST calculate the total price of the project.                                      | M              |     |
+| FR13 | THE system MUST generate graphs on phase prices.                                                                                                         | M              |     |
+| FR14 | THE system MUST PROVIDE the user WITH THE ABILITY TO see the initial quoting of a project.                                                               | M              |     |
+| FR15 | THE system MUST PROVIDE the user WITH THE ABILITY TO see the final quoting of a project.                                                                 | M              |     |
+| FR16 | THE system SHOULD PROVIDE the user WITH THE ABILITY TO delete a quote from a phase.                                                                      | S              |     |
+| FR17 | THE system SHOULD PROVIDE the user WITH THE ABILITY TO delete a phase from a project.                                                                    | S              |     |
+| FR18 | THE system SHOULD fetch completed projects.                                                                                                              | S              |     |
+| FR19 | THE system SHOULD fetch projects that are in progress.                                                                                                   | S              |     |
+| FR20 | THE system SHOULD PROVIDE the user WITH THE ABILITY TO edit quote information.                                                                           | S              |     |
+| FR21 | THE system SHOULD PROVIDE the user WITH THE ABILITY TO edit phase information.                                                                           | S              |     |
+| FR22 | THE system SHOULD PROVIDE the user WITH THE ABILITY TO write the start and end dates of a phase.                                                         | S              |     |
+| FR23 | IF the user filled in the start and end date of a phase, THEN THE system SHOULD calculate the time a phase took.                                         | S              |     |
+| FR24 | IF all the phases have their total time calculated, THEN THE system SHOULD calculate the total time a project took.                                      | S              |     |
+| FR25 | THE system SHOULD PROVIDE the user WITH THE ABILITY TO filter materials.                                                                                 | S              |     |
+| FR26 | THE system SHOULD PROVIDE the user WITH THE ABILITY TO filter projects.                                                                                  | S              |     |
+| FR27 | THE system COULD fetch the materials that correspond to the current phase.                                                                               | C              |     |
+| FR28 | IF the user leaves the application on the create new project view, THE system COULD save the current information without inserting it into the database. | C              |     |
+| FR29 | THE system COULD PROVIDE the user WITH THE ABILITY TO add a new provider.                                                                                | C              |     |
+| FR30 | THE system COULD PROVIDE the user WITH THE ABILITY TO add a new material.                                                                                | C              |     |
+| FR31 | THE system COULD PROVIDE the user WITH THE ABILITY TO edit provider information.                                                                         | C              |     |
+| FR32 | THE system COULD PROVIDE the user WITH THE ABILITY TO edit material information.                                                                         | C              |     |
+| FR33 | THE system COULD fetch EACH provider in the database.                                                                                                    | C              |     |
+| FR34 | IF the user clicks on a provider, THEN THE system COULD fetch EACH material related to the clicked provider.                                             | C              |     |
 
-- **FR03** If the user clicks the Materials phase in a quote, then the system shall fetch the corresponding material information of the phase from the internal database within 2 seconds.
-
-- **FR04** The system could provide the user with the ability to add a new provider to the database within 1 second.
-
-- **FR05** If the user clicks the filter for specific project info view and it is applied then the system should provide the user with the ability to see all info related to the applied filter within 2 seconds.
-
-- **FR06** After the user inputs a start/end date for phases, the system should insert the date in the database within 2 seconds
-
-- **FR07** While the user is adding new materials, the system shall calculate the total price of the project in real-time execution.
-
-- **FR08** If the user creates a new quote, then the system should fetch all the providers from the internal database within 2 seconds.
-
-- **FR09** If the user decides not to use a specific quote, then the system should provide the user with the ability to erase the quote within 1 second.
-
-- **FR10** If the user clicks on a specific project, the system shall get the phases and quotes from the respective project within 3 seconds
-
-- **FR11** The system could provide the user with the ability to add a new material from a specific provider within 1 second.
-
-- **FR12** While the user is adding new phases and materials, the system shall calculate the total price of the project in real-time execution.
-
-- **FR13** If the user clicks on the save project button, then the system shall insert all the input fields filled by the user, which are associated with the new project, into the database within 2 seconds.
-
-- **FR14** After the start and end dates of the phase are written and saved, the system should calculate the time that the phase lasted within 0.3 seconds.
-
-- **FR15** If the user leaves the app while having written down information, then the saving system could save each input field that has been filled within 1 second.
-
-- **FR16** As soon as the user clicks the filter and it is applied, the system should provide the user with the ability to see all info related to the applied filter within 2 seconds.
-
-- **FR17** If the user clicks on the graphs button, then the system provides the user with the ability to see all projects with their corresponding information within 2 seconds.
-
-- **FR18** If the user clicks on a new material button, then the system shall get all the materials information from the database within 2 seconds.
-
-- **FR19** If the user clicks on a provider name, then the system shall get all the materials in the database associated with it within 3 seconds.
 
 ## Usability requirements
 
