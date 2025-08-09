@@ -247,15 +247,30 @@ https://getbootstrap.com/docs/4.1/getting-started/introduction/
 
 ### Logical database requirements
 
-- **DB01** The material and provider shall have a many-to-many relation, where one material can be provided by many companies, but one company can provide many materials. 
+| ID     | Requirement |
+|--------|-------------|
+| **DB01** | **Material** shall store: `material_id (PK)`, `name`, `description`, `category`. |
+| **DB02** | **Supplier** shall store: `nit (PK)`, `name`, `supplier_type`, `phone`, `bank_account`, `location`. |
+| **DB03** | **SupplierMaterial** (Supplier ↔ Material) shall store: `nit (FK→Supplier)`, `material_id (FK→Material)`, `unit_of_measure`, `unit_price` (quoted), `actual_price` (latest). Uniqueness: `(nit, material_id)`. |
+| **DB04** | **Project** shall store: `project_id (PK)`, `name`, `location`, `cedula (FK→Worker)` as responsible owner. |
+| **DB05** | **Client** shall store: `cedula (PK)`, `first_name`, `last_name`, `email (optional)`, `phone`. |
+| **DB06** | **ClientProject** (Project ↔ Client) shall store: `project_id (FK→Project)`, `cedula (FK→Client)`, `role`. Uniqueness: `(project_id, cedula)`. |
+| **DB07** | **Worker** shall store: `cedula (PK)`, `first_name`, `last_name`, `phone`, `email (optional)`. |
+| **DB08** | **Phase** shall store: `phase_id (PK)`, `project_id (FK→Project)`, `name`, `description`. |
+| **DB09** | **PhaseMaterial** (Phase ↔ Material, estimates) shall store: `phase_id (FK→Phase)`, `material_id (FK→Material)`, `quantity_estimate`, `unit_price_estimate`. Uniqueness: `(phase_id, material_id)`. |
+| **DB10** | **PhaseInterval** shall store: `interval_id (PK)`, `phase_id (FK→Phase)`, `start_date`, `end_date (optional)`, `reason (optional)`. |
+| **DB11** | **Quote** shall store: `quote_id (PK)`, `phase_id (FK→Phase)`, `nit (FK→Supplier)`, `date`, `description`, `is_first_quote (boolean)`, `total_price (derived)`. |
+| **DB12** | **QuoteMaterial** (line items) shall store: `quote_id (FK→Quote)`, `material_id (FK→Material)`, `quantity`, `unit_price`, `subtotal (derived)`. |
+| **DB13** | **QuoteWorker** (Quote ↔ Worker) shall store: `quote_id (FK→Quote)`, `cedula (FK→Worker)`. Uniqueness: `(quote_id, cedula)`. |
+| **DB14** | A **Project** shall have one-to-many **Phases**; each **Phase** belongs to exactly one **Project**. |
+| **DB15** | A **Phase** shall have one-to-many **Quotes**; each **Quote** belongs to exactly one **Phase** and one **Supplier**. |
+| **DB16** | A **Quote** shall have one-to-many **QuoteMaterials**; each **QuoteMaterial** references exactly one **Material**. |
+| **DB17** | A **Phase** shall use many **Materials** via **PhaseMaterial** for estimates. |
+| **DB18** | A **Supplier** shall offer many **Materials** via **SupplierMaterial** with unit and prices. |
+| **DB19** | A **Project** shall relate to many **Clients** via **ClientProject**; a **Client** may join many **Projects** with a `role`. |
+| **DB20** | A **Quote** may be prepared by one or more **Workers** via **QuoteWorker**. |
+| **Derived Fields** | `QuoteMaterial.subtotal = quantity × unit_price` <br> `Quote.total_price = SUM(QuoteMaterial.subtotal)` |
 
-- **DB02** Each material-provider on the beak table shall have a unique identifier. 
-
-- **DB03** Every quote entity shall have a unique identifier.
-
-- **DB04** Every project entity shall have a unique identifier.
-
-- **DB05** Each material shall have a provider, price, and quantity of sale.
 
 
 ### Constraints
