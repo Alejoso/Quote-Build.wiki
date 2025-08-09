@@ -112,27 +112,28 @@ The interface should be simple and intuitive, requiring minimal training. For sm
 
 
 
-### Input formats
+### 2.1 Input formats
+
+When the user creates a project, he can create phases inside the project that will have quotes, which are going to contain materials
+input data:
 Project(name, ClientID, location) 
 Material (name, supplier, category, description) 
 Supplier (name, location, NIT, phones, type, account) 
 
 
-### Output formats
+### 2.2 Output formats
 
-Quote for the final client: 
+- Quote for the final client: 
 
 This initial moment will provide administrative staff a way to generate very close estimated quotes to the reality with the information deposited in the database in a short period, reducing quotes from approximately 5 hours to only 10 minutes (since it is clear the materials and quantities to be used) 
 
-Project Graphics (estimated direct cost separated by phases) 
-
 List of materials (Item, amount, material-name, supplier-code/material, individual-price, total-price (at the end of the format)) 
 
-Quote for the company 
+- Quote for the company 
 
 In this moment, the app will generate information according to the real cost of the project using the data received by the users on each phase of execution. In this order, the administrative staff will be able to evaluate the performance of the project and focus on the critical points. This will be the output format:  
 
-Project Graphis (real direct cost separated by phases and period time)  
+Project Graphics (real direct cost separated by phases and period time)  
 
 Quotes realized during execution (These quotes will use the same format as the list of materials)  
 
