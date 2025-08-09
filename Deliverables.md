@@ -226,8 +226,9 @@ https://getbootstrap.com/docs/4.1/getting-started/introduction/
 
 
 ### Usability requirements
-
-- **US01** After creating, deleting, or updating a quote, the system shall show a confirmation pop-up.
+| ID   | Name |
+| ---- | ---- |
+|**US01** | After creating, deleting, or updating a quote, the system shall show a confirmation pop-up|
 
 - **US02** The system shall have consistent colors between action buttons, increasing the user's understanding of the buttons' functionalities.
  
