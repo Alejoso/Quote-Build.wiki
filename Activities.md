@@ -52,3 +52,41 @@ https://miro.com/app/board/uXjVJbdHTbc=/
 
 
 # 4. Requirement Specification
+
+
+| ID   | Name                                                                                                                                                     | Prioritization |
+| ---- | -------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------- |
+| FR01 | THE system SHALL provide the ability to add a material to the selected quote.                                                                            | M              |
+| FR02 | THE system SHALL provide the ability to remove a material from that quote.                                                                               | M              |
+| FR03 | THE system SHALL provide the ability to create a new quote.                                                                                              | M              |
+| FR04 | THE system SHALL provide the ability to create a new project's phase.                                                                                    | M              |
+| FR05 | THE system SHALL provide the ability to create a new project.                                                                                            | M              |
+| FR06 | THE system SHALL provide the ability to fetch all current materials stored in the database.                                                              | M              |
+| FR07 | THE system SHALL provide the ability to fetch all projects stored in the database.                                                                       | M              |
+| FR08 | THE system SHALL provide the ability to fetch all phases associated with that project.                                                                   | M              |
+| FR09 | IF a user clicks on a specific quote, THEN THE system MUST fetch each material corresponding to the clicked quote.                                       | M              |
+| FR10 | IF all the materials have been added, THEN THE system MUST calculate the total price of the quote.                                                       | M              |
+| FR11 | IF all the quotes have their prices calculated, THEN THE system MUST calculate the total price of the phase.                                             | M              |
+| FR12 | IF all the phases have their total price calculated, THEN THE system MUST calculate the total price of the project.                                      | M              |
+| FR13 | THE system MUST generate graphs on phase prices.                                                                                                         | M              |
+| FR14 | THE system MUST PROVIDE the user WITH THE ABILITY TO see the initial quoting of a project.                                                               | M              |
+| FR15 | THE system MUST PROVIDE the user WITH THE ABILITY TO see the final quoting of a project.                                                                 | M              |
+| FR16 | THE system SHOULD PROVIDE the user WITH THE ABILITY TO delete a quote from a phase.                                                                      | S              |
+| FR17 | THE system SHOULD PROVIDE the user WITH THE ABILITY TO delete a phase from a project.                                                                    | S              |
+| FR18 | THE system SHOULD fetch completed projects.                                                                                                              | S              |
+| FR19 | THE system SHOULD fetch projects that are in progress.                                                                                                   | S              |
+| FR20 | THE system SHOULD PROVIDE the user WITH THE ABILITY TO edit quote information.                                                                           | S              |
+| FR21 | THE system SHOULD PROVIDE the user WITH THE ABILITY TO edit phase information.                                                                           | S              |
+| FR22 | THE system SHOULD PROVIDE the user WITH THE ABILITY TO write the start and end dates of a phase.                                                         | S              |
+| FR23 | IF the user filled in the start and end date of a phase, THEN THE system SHOULD calculate the time a phase took.                                         | S              |
+| FR24 | IF all the phases have their total time calculated, THEN THE system SHOULD calculate the total time a project took.                                      | S              |
+| FR25 | THE system SHOULD PROVIDE the user WITH THE ABILITY TO filter materials.                                                                                 | S              |
+| FR26 | THE system SHOULD PROVIDE the user WITH THE ABILITY TO filter projects.                                                                                  | S              |
+| FR27 | THE system COULD fetch the materials that correspond to the current phase.                                                                               | C              |
+| FR28 | IF the user leaves the application on the create new project view, THE system COULD save the current information without inserting it into the database. | C              |
+| FR29 | THE system COULD PROVIDE the user WITH THE ABILITY TO add a new provider.                                                                                | C              |
+| FR30 | THE system COULD PROVIDE the user WITH THE ABILITY TO add a new material.                                                                                | C              |
+| FR31 | THE system COULD PROVIDE the user WITH THE ABILITY TO edit provider information.                                                                         | C              |
+| FR32 | THE system COULD PROVIDE the user WITH THE ABILITY TO edit material information.                                                                         | C              |
+| FR33 | THE system COULD fetch EACH provider in the database.                                                                                                    | C              |
+| FR34 | IF the user clicks on a provider, THEN THE system COULD fetch EACH material related to the clicked provider.                                             | C              |
