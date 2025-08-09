@@ -245,8 +245,6 @@ https://getbootstrap.com/docs/4.1/getting-started/introduction/
 | **PR05** |The system could apply filters to the materials table within 2 seconds| 
 | **PR06** |The system should load the graph's view within 5 seconds| 
 
-### Logical database requirements
-
 ## Logical database requirements
 
 | ID | Requirement |
