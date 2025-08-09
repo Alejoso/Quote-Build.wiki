@@ -113,14 +113,10 @@ The interface should be simple and intuitive, requiring minimal training. For sm
 
 
 ### Input formats
-Project(project-name, client-name, location, client-phone, client-address) 
+Project(name, ClientID, location) 
+Material (name, supplier, category, description) 
+Supplier (name, location, NIT, phones, type, account) 
 
-Material (material-name, supplier, cost, type (related to the phases of the project)) 
-Supplier (supplier-name, location, phone, supplier-type, address(optional)) 
-
- 
-
- 
 
 ### Output formats
 
@@ -166,24 +162,19 @@ No easy way to analyze data in a way to compare providers and historic prices of
 
  
 
-### Tecnologies 
-| #  | Source                                      | Short note                          |
-|---:|---------------------------------------------|-------------------------------------|
-| 1  | Django Generic Views – docs.djangoproject.com | Base for `ListView` / `DetailView` |
-| 2  | Bootstrap 5 Components – getbootstrap.com   | UI styling                          |
-| 3  | ISO/IEC/IEEE 29148                          | Requirements-engineering guidance   |
-| 4  | Django CSRF Protection                      | Built-in security                   |
-| 5 | GitHub Markdown / Wiki Syntax               | Documentation format                |
-| 6 | MySQL              | Database                |
-| 7 | React              | UI                |
-| 8 | Google Cloud  | Deployment   |
-| 8 | Tailwind  | UI |
+### Main Technologies
+| #  | Source & Link                                                                 | Description                                                                                              |
+|---:|-------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------|
+| 1  | Django Generic Views — [docs.djangoproject.com](https://docs.djangoproject.com/en/stable/topics/class-based-views/) | Provides base classes such as `ListView` and `DetailView` for implementing common data presentation patterns with minimal code. |
+| 2  | Bootstrap 5 Components — [getbootstrap.com](https://getbootstrap.com)         | Front-end framework offering responsive layout utilities, pre-built components, and a consistent design baseline. |
+| 3  | ISO/IEC/IEEE 29148                                                             | International standard defining best practices for requirements engineering and specification structure. |
+| 4  | Django CSRF Protection — [docs.djangoproject.com](https://docs.djangoproject.com/en/stable/ref/csrf/) | Built-in middleware and utilities to protect against Cross-Site Request Forgery attacks.                  |
+| 5  | GitHub Markdown / Wiki Syntax — [docs.github.com](https://docs.github.com/en)  | Lightweight markup language for structuring project documentation in repositories and wikis.             |
+| 6  | MySQL — [dev.mysql.com/doc](https://dev.mysql.com/doc/)                        | Relational database management system for structured storage, querying, and transactional operations.    |
+| 7  | React — [react.dev](https://react.dev)                                         | JavaScript library for building interactive and reusable user interface components.                      |
+| 8  | Google Cloud — [cloud.google.com](https://cloud.google.com)                    | Cloud computing platform for hosting, deploying, and scaling containerized web applications.             |
+| 9  | Tailwind CSS — [tailwindcss.com](https://tailwindcss.com)                       | Utility-first CSS framework enabling rapid UI development with a flexible, responsive design system.     |
 
-  
-
-Frontend: The application will be styled with Bootstrap to ensure responsive (TO BE DEFINED). 
-
-https://getbootstrap.com/docs/4.1/getting-started/introduction/
 
 ## 3. Specific requirements
 ## Functional requirements
