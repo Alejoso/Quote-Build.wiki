@@ -1,4 +1,4 @@
-# 1. Working Team
+## 1. Working Team
 | Name                  | GitHub                                  | Role (Sprint 1)                |
 |-----------------------|-----------------------------------------|---------------------------------|
 | **Simon Garcia**     | `@`                         | Product Owner        |
