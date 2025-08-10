@@ -56,14 +56,14 @@ https://miro.com/app/board/uXjVJbdHTbc=/
 
 | ID   | Name                                                                                                                                                     | Prioritization |
 | ---- | -------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------- |
-| FR01 | THE system SHALL provide the ability to add a material to the selected quote.                                                                            | M              |
-| FR02 | THE system SHALL provide the ability to remove a material from that quote.                                                                               | M              |
-| FR03 | THE system SHALL provide the ability to create a new quote.                                                                                              | M              |
-| FR04 | THE system SHALL provide the ability to create a new project's phase.                                                                                    | M              |
-| FR05 | THE system SHALL provide the ability to create a new project.                                                                                            | M              |
-| FR06 | THE system SHALL provide the ability to fetch all current materials stored in the database.                                                              | M              |
-| FR07 | THE system SHALL provide the ability to fetch all projects stored in the database.                                                                       | M              |
-| FR08 | THE system SHALL provide the ability to fetch all phases associated with that project.                                                                   | M              |
+| FR01 | THE system SHALL provide the user with the ability to add a material to the selected quote.                                                                            | M              |
+| FR02 | THE system SHALL provide the user with the ability to remove a material from that quote.                                                                               | M              |
+| FR03 | THE system SHALL provide the user with the ability to create a new quote.                                                                                              | M              |
+| FR04 | THE system SHALL provide the user with the ability to create a new project's phase.                                                                                    | M              |
+| FR05 | THE system SHALL provide the user with the ability to create a new project.                                                                                            | M              |
+| FR06 | THE system SHALL provide the user with the ability to fetch all current materials stored in the database.                                                              | M              |
+| FR07 | THE system SHALL provide the user with the ability to fetch all projects stored in the database.                                                                       | M              |
+| FR08 | THE system SHALL provide the user with the ability to fetch all phases associated with that project.                                                                   | M              |
 | FR09 | IF a user clicks on a specific quote, THEN THE system SHALL fetch each material corresponding to the clicked quote.                                       | M              |
 | FR10 | IF all the materials have been added, THEN THE system SHALL  calculate the total price of the quote.                                                       | M              |
 | FR11 | IF all the quotes have their prices calculated, THEN THE system SHALL calculate the total price of the phase.                                             | M              |
