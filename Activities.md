@@ -1,7 +1,7 @@
 # 1. Working Team
 | Name                  | GitHub                                  | Role (Sprint 1)                |
 |-----------------------|-----------------------------------------|---------------------------------|
-| **Simon Garcia**     | `@`                         | Product Owner        |
+| **Simon Garcia**     | `@SSloan07`                         | Product Owner        |
 | **Alejandro Tirado** | `@`                        | Scrum Master|
 | **Jeronimo Campuzano** | `@JeronimoCampuzanoC`                        | Developer|
 | **Juan Trujillo** | `@`                        | Developer|
