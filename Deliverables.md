@@ -183,28 +183,28 @@ No easy way to analyze data in a way to compare providers and historic prices of
 
 | ID   | Name                                                                                                                                                     | Prioritization |
 | ---- | -------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------- |
-| FR01 | THE system SHALL provide the ability to add a material to the selected quote.                                                                            | M              |
-| FR02 | THE system SHALL provide the ability to remove a material from that quote.                                                                               | M              |
-| FR03 | THE system SHALL provide the ability to create a new quote.                                                                                              | M              |
-| FR04 | THE system SHALL provide the ability to create a new project's phase.                                                                                    | M              |
-| FR05 | THE system SHALL provide the ability to create a new project.                                                                                            | M              |
-| FR06 | THE system SHALL provide the ability to fetch all current materials stored in the database.                                                              | M              |
-| FR07 | THE system SHALL provide the ability to fetch all projects stored in the database.                                                                       | M              |
-| FR08 | THE system SHALL provide the ability to fetch all phases associated with that project.                                                                   | M              |
-| FR09 | IF a user clicks on a specific quote, THEN THE system SHALL  fetch each material corresponding to the clicked quote.                                       | M              |
-| FR10 | IF all the materials have been added, THEN THE system SHALL calculate the total price of the quote.                                                       | M              |
-| FR11 | IF all the quotes have their prices calculated, THEN THE system SHALL calculate the total price of the phase.                                             | M              |
-| FR12 | IF all the phases have their total price calculated, THEN THE system SHALL calculate the total price of the project.                                      | M              |
-| FR13 | THE system SHALL generate graphs on phase prices.                                                                                                         | M              |
-| FR14 | THE system SHALL PROVIDE the user WITH THE ABILITY TO see the initial quoting of a project.                                                               | M              |
-| FR15 | THE system SHALL PROVIDE the user WITH THE ABILITY TO see the final quoting of a project.                                                                 | M              |
-| FR16 | THE system SHOULD PROVIDE the user WITH THE ABILITY TO delete a quote from a phase.                                                                      | S              |
-| FR17 | THE system SHOULD PROVIDE the user WITH THE ABILITY TO delete a phase from a project.                                                                    | S              |
-| FR18 | THE system SHOULD fetch completed projects.                                                                                                              | S              |
-| FR19 | THE system SHOULD fetch projects that are in progress.                                                                                                   | S              |
-| FR20 | THE system SHOULD PROVIDE the user WITH THE ABILITY TO edit quote information.                                                                           | S              |
-| FR21 | THE system SHOULD PROVIDE the user WITH THE ABILITY TO edit phase information.                                                                           | S              |
-| FR22 | THE system SHOULD PROVIDE the user WITH THE ABILITY TO write the start and end dates of a phase.                                                         | S              |
+| FR01 | AFTER an AUTHORIZED USER submits “Add Material to Quote” WITH **quantity, actual_price and provider_name** THE SYSTEM SHALL ADD the specified MATERIAL TO THE SELECTED QUOTE AND UPDATE the quote item list IF AND ONLY IF the QUOTE exists                                       | M              |
+| FR02 | AFTER an AUTHORIZED USER requests “Remove Material” FOR A SELECTED QUOTE LINE THE SYSTEM SHALL REMOVE the MATERIAL FROM THE SELECTED QUOTE IF AND ONLY IF the QUOTE exists.                                | M              |
+| FR03 | AFTER an AUTHORIZED USER submits “Create Quote” WITH **phase_name** and (optionally) **description** THE SYSTEM SHALL CREATE a QUOTE LINKED TO THE SPECIFIED PHASE.                                                                                              | M              |
+| FR04 | AFTER an AUTHORIZED USER submits “Create Phase” WITH **project_name, name** and (optionally) **description** THE SYSTEM SHALL CREATE a PHASE LINKED TO THE SPECIFIED PROJECT.                                                                                  | M              |
+| FR05 | AFTER an AUTHORIZED USER submits “Create Project” WITH **name and location** THE SYSTEM SHALL CREATE a PROJECT into the database.                                                                                           | M              |
+| FR06 | AFTER an AUTHORIZED USER requests the materials catalog THE SYSTEM SHALL RETRIEVE FROM the database AND DISPLAY **ALL THE MATERIALS** available for selection.                                                           | M              |
+| FR07 | AFTER an AUTHORIZED USER requests the project list THE SYSTEM SHALL RETRIEVE FROM the database AND DISPLAY **ALL THE PROJECTS**.                                                                      | M              |
+| FR08 | AFTER an AUTHORIZED USER selects a PROJECT THE SYSTEM SHALL RETRIEVE AND DISPLAY **EACH PHASE** ASSOCIATED WITH THE SELECTED PROJECT.                                                                  | M              |
+| FR09 | AFTER an AUTHORIZED USER selects a QUOTE THE SYSTEM SHALL RETRIEVE AND DISPLAY **EACH MATERIAL ITEM** ASSOCIATED WITH THE SELECTED QUOTE.                                     | M              |
+| FR10 | AS SOON AS a MATERIAL is added, removed, or its quantity or actual_price changes THE SYSTEM SHALL CALCULATE AND UPDATE **THE TOTAL PRICE OF THE SELECTED QUOTE** AS the sum of (quantity × actual_price) FOR ALL THE MATERIAL ITEMS.                                                  | M              |
+| FR11 |AS SOON AS ANY QUOTE TOTAL within a PHASE is updated THE SYSTEM SHALL CALCULATE AND UPDATE **THE TOTAL PRICE OF THE PHASE** AS the sum of the TOTALS OF ALL THE QUOTES IN THAT PHASE.                                           | M              |
+| FR12 | AS SOON AS ANY PHASE total price within a PROJECT is updated THE SYSTEM SHALL CALCULATE AND UPDATE THE TOTAL PRICE OF THE PROJECT AS the sum of the TOTALS OF ALL THE PHASES IN THAT PROJECT. |	SHALL |
+| FR13 | AFTER PHASE TOTALS are available THE SYSTEM SHALL DISPLAY A GRAPH OF PHASE TOTAL PRICES FOR THE SELECTED PROJECT. | SHALL |
+| FR14 | AFTER an AUTHORIZED USER requests “Initial Quoting” FOR A PROJECT THE SYSTEM SHALL DISPLAY THE INITIAL QUOTE OF THE PROJECT. | SHALL |
+| FR15 | AFTER an AUTHORIZED USER requests “Final Quoting” FOR A PROJECT THE SYSTEM SHALL DISPLAY THE FINAL QUOTE OF THE PROJECT. | SHALL |
+| FR16 | AFTER an AUTHORIZED USER confirms deletion of A SELECTED QUOTE FROM A PHASE THE SYSTEM SHOULD DELETE the QUOTE IF AND ONLY IF its STATUS = DRAFT and it has no dependent approvals. | SHOULD |
+| FR17 | AFTER an AUTHORIZED USER confirms deletion of A SELECTED PHASE FROM A PROJECT THE SYSTEM SHOULD DELETE the PHASE IF AND ONLY IF the PHASE has no NON-DRAFT QUOTES. | SHOULD |
+| FR18 | AFTER an AUTHORIZED USER applies the “Completed” status filter THE SYSTEM SHOULD RETRIEVE AND DISPLAY ALL THE PROJECTS WITH its STATUS = COMPLETED. | SHOULD |
+| FR19 | AFTER an AUTHORIZED USER applies the “In Progress” status filter THE SYSTEM SHOULD RETRIEVE AND DISPLAY ALL THE PROJECTS WITH its STATUS = IN_PROGRESS. | SHOULD |
+| FR20 | AFTER an AUTHORIZED USER submits changes to QUOTE fields (e.g., date, descriprion) THE SYSTEM SHOULD UPDATE the QUOTE AND DISPLAY the updated values. | SHOULD |
+| FR21 | AFTER an AUTHORIZED USER submits changes to PHASE fields (e.g., name, desription) THE SYSTEM SHOULD UPDATE the PHASE AND DISPLAY the updated values. | SHOULD |
+| FR22 | AFTER an AUTHORIZED USER submits start_date and end_date FOR A PHASE THE SYSTEM SHOULD RECORD the start_date and end_date FOR THAT pase_interval. | SHOULD |
 | FR23 | AS SOON AS BOTH **start_date** and **end_date** ARE RECORDED FOR A PHASE THE SYSTEM SHOULD CALCULATE AND UPDATE **the duration of the phase** AS (end_date − start_date). | SHOULD |
 | FR24 | AS SOON AS DURATIONS ARE RECORDED FOR **all the phases** OF A PROJECT THE SYSTEM SHOULD CALCULATE AND UPDATE **the project duration** AS the difference between the earliest PHASE start_date and the latest PHASE end_date. | SHOULD |
 | FR25 | AFTER an AUTHORIZED USER sets **material** filter criteria (e.g., name, supplier, category, unit, price_range) THE SYSTEM SHOULD APPLY the filters AND DISPLAY **the filtered materials**. | SHOULD |
@@ -216,8 +216,7 @@ No easy way to analyze data in a way to compare providers and historic prices of
 | FR31 | IN CASE the “Providers” feature IS INCLUDED AFTER an AUTHORIZED USER submits updates to **a supplier** THE SYSTEM COULD UPDATE **the supplier information**. | COULD |
 | FR32 | AFTER an AUTHORIZED USER submits updates to **a material** THE SYSTEM COULD UPDATE **the material information**. | COULD |
 | FR33 | IN CASE the “Providers” feature IS INCLUDED AFTER an AUTHORIZED USER requests the provider list THE SYSTEM COULD RETRIEVE FROM the database AND DISPLAY **each provider**. | COULD |
-| FR34 | IN CASE the “Providers” feature IS INCLUDED AFTER an AUTHORIZED USER selects **a provider** THE SYSTEM COULD RETRIEVE AND DISPLAY **each material related to the selected provider**. | COULD |                                           | C              |
-
+| FR34 | IN CASE the “Providers” feature IS INCLUDED AFTER an AUTHORIZED USER selects **a provider** THE SYSTEM COULD RETRIEVE AND DISPLAY **each material related to the selected provider**. | COULD |                                       | C              |
 
 
 ### Usability requirements
