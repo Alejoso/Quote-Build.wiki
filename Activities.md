@@ -5,7 +5,7 @@
 | **Alejandro Tirado** | `@`                        | Scrum Master|
 | **Jeronimo Campuzano** | `@JeronimoCampuzanoC`                        | Developer|
 | **Juan Trujillo** | `@`                        | Developer|
-| **Andrés Pérez** | `@`                        | Developer|
+| **Andrés Pérez** | `@AndresPerezQ`                        | Developer|
 
 # 2. Product Vision Board
 <img width="1145" height="872" alt="image" src="https://github.com/user-attachments/assets/5b5e1f1e-e9f2-428a-aae4-081b5dfe3508" />
