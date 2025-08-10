@@ -69,8 +69,8 @@ https://miro.com/app/board/uXjVJbdHTbc=/
 | FR11 | IF all the quotes have their prices calculated, THEN THE system SHALL calculate the total price of the phase.                                             | M              |
 | FR12 | IF all the phases have their total price calculated, THEN THE system SHALL calculate the total price of the project.                                      | M              |
 | FR13 | THE system SHALL generate graphs on phase prices.                                                                                                         | M              |
-| FR14 | THE system SHALL PROVIDE the user WITH THE ABILITY TO see the initial quoting of a project.                                                               | M              |
-| FR15 | THE system SHALL PROVIDE the user WITH THE ABILITY TO see the final quoting of a project.                                                                 | M              |
+| FR14 | THE system SHALL PROVIDE the user WITH THE ABILITY TO check and verify the initial quoting of a project.                                                               | M              |
+| FR15 | THE system SHALL PROVIDE the user WITH THE ABILITY TO check and verify the final quoting of a project.                                                                 | M              |
 | FR16 | THE system SHOULD PROVIDE the user WITH THE ABILITY TO delete a quote from a phase.                                                                      | S              |
 | FR17 | THE system SHOULD PROVIDE the user WITH THE ABILITY TO delete a phase from a project.                                                                    | S              |
 | FR18 | THE system SHOULD fetch completed projects.                                                                                                              | S              |
