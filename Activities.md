@@ -4,7 +4,7 @@
 | **Simon Garcia**     | `@SSloan07`                         | Product Owner /Developer       |
 | **Alejandro Tirado** | `@`                        | Scrum Master|
 | **Jeronimo Campuzano** | `@JeronimoCampuzanoC`                        | Developer|
-| **Juan Trujillo** | `@`                        | Developer|
+| **Juan Trujillo** | `@JuanTrujilloM`                        | Developer|
 | **Andrés Pérez** | `@AndresPerezQ`                        | Developer|
 
 # 2. Product Vision Board
@@ -78,15 +78,15 @@ https://miro.com/app/board/uXjVJbdHTbc=/
 | FR20 | THE system SHOULD PROVIDE the user WITH THE ABILITY TO edit quote information.                                                                           | S              |
 | FR21 | THE system SHOULD PROVIDE the user WITH THE ABILITY TO edit phase information.                                                                           | S              |
 | FR22 | THE system SHOULD PROVIDE the user WITH THE ABILITY TO write the start and end dates of a phase.                                                         | S              |
-| FR23 | IF the user filled in the start and end date of a phase, THEN THE system SHOULD calculate the time a phase took.                                         | S              |
-| FR24 | IF all the phases have their total time calculated, THEN THE system SHOULD calculate the total time a project took.                                      | S              |
-| FR25 | THE system SHOULD PROVIDE the user WITH THE ABILITY TO filter materials.                                                                                 | S              |
-| FR26 | THE system SHOULD PROVIDE the user WITH THE ABILITY TO filter projects.                                                                                  | S              |
-| FR27 | THE system COULD fetch the materials that correspond to the current phase.                                                                               | C              |
-| FR28 | IF the user leaves the application on the create new project view, THE system COULD save the current information without inserting it into the database. | C              |
-| FR29 | THE system COULD PROVIDE the user WITH THE ABILITY TO add a new provider.                                                                                | C              |
-| FR30 | THE system COULD PROVIDE the user WITH THE ABILITY TO add a new material.                                                                                | C              |
-| FR31 | THE system COULD PROVIDE the user WITH THE ABILITY TO edit provider information.                                                                         | C              |
-| FR32 | THE system COULD PROVIDE the user WITH THE ABILITY TO edit material information.                                                                         | C              |
-| FR33 | THE system COULD fetch EACH provider in the database.                                                                                                    | C              |
-| FR34 | IF the user clicks on a provider, THEN THE system COULD fetch EACH material related to the clicked provider.                                             | C              |
+| FR23 | AS SOON AS BOTH **start_date** and **end_date** ARE RECORDED FOR A PHASE THE SYSTEM SHOULD CALCULATE AND UPDATE **the duration of the phase** AS (end_date − start_date). | SHOULD |
+| FR24 | AS SOON AS DURATIONS ARE RECORDED FOR **all the phases** OF A PROJECT THE SYSTEM SHOULD CALCULATE AND UPDATE **the project duration** AS the difference between the earliest PHASE start_date and the latest PHASE end_date. | SHOULD |
+| FR25 | AFTER an AUTHORIZED USER sets **material** filter criteria (e.g., name, supplier, category, unit, price_range) THE SYSTEM SHOULD APPLY the filters AND DISPLAY **the filtered materials**. | SHOULD |
+| FR26 | AFTER an AUTHORIZED USER sets **project** filter criteria (e.g., status, client, date_range) THE SYSTEM SHOULD APPLY the filters AND DISPLAY **the filtered projects**. | SHOULD |
+| FR27 | AFTER an AUTHORIZED USER selects a PHASE THE SYSTEM COULD RETRIEVE AND DISPLAY **all the materials** THAT CORRESPOND TO THE SELECTED PHASE. | COULD |
+| FR28 | IF an AUTHORIZED USER leaves the “Create Project” view THEN THE SYSTEM COULD SAVE **a local draft of the entered project data** WITHOUT INSERTING IT INTO THE DATABASE AND RESTORE the draft WHEN the user returns to that view. | COULD |
+| FR29 | IN CASE the “Providers” feature IS INCLUDED AFTER an AUTHORIZED USER submits “Create Supplier” WITH **name, location, nit, phones (one or more), type, and account** THE SYSTEM COULD CREATE **a supplier** RECORD. | COULD |
+| FR30 | IN CASE the “Providers” feature IS INCLUDED AFTER an AUTHORIZED USER submits “Create Material” WITH **material_name, supplier_id, category, price, unit** and (optionally) **description** THE SYSTEM COULD CREATE **a material** RECORD. | COULD |
+| FR31 | IN CASE the “Providers” feature IS INCLUDED AFTER an AUTHORIZED USER submits updates to **a supplier** THE SYSTEM COULD UPDATE **the supplier information**. | COULD |
+| FR32 | AFTER an AUTHORIZED USER submits updates to **a material** THE SYSTEM COULD UPDATE **the material information**. | COULD |
+| FR33 | IN CASE the “Providers” feature IS INCLUDED AFTER an AUTHORIZED USER requests the provider list THE SYSTEM COULD RETRIEVE FROM the database AND DISPLAY **each provider**. | COULD |
+| FR34 | IN CASE the “Providers” feature IS INCLUDED AFTER an AUTHORIZED USER selects **a provider** THE SYSTEM COULD RETRIEVE AND DISPLAY **each material related to the selected provider**. | COULD |                                       | C              |
