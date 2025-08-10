@@ -273,5 +273,5 @@ No easy way to analyze data in a way to compare providers and historic prices of
 | **DC04** | The system will be developed strictly using Django (Python) for the backend, React for the frontend, Tailwind CSS for styling, and MySQL for the database. Any feature or integration requiring technologies outside this stack is considered out of scope for the current project|
 
 
-## Video
+## 4. Video
 Click [here](https://youtu.be/eo1MufHEOOg) to watch the video.
