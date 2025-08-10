@@ -67,17 +67,17 @@ https://miro.com/app/board/uXjVJbdHTbc=/
 | FR09 | IF a user clicks on a specific quote, THEN THE system SHALL fetch each material corresponding to the clicked quote.                                       | M              |
 | FR10 | IF all the materials have been added, THEN THE system SHALL  calculate the total price of the quote.                                                       | M              |
 | FR11 | IF all the quotes have their prices calculated, THEN THE system SHALL calculate the total price of the phase.                                             | M              |
-| FR12 | IF all the phases have their total price calculated, THEN THE system SHALL calculate the total price of the project.                                      | M              |
-| FR13 | THE system SHALL generate graphs on phase prices.                                                                                                         | M              |
-| FR14 | THE system SHALL PROVIDE the user WITH THE ABILITY TO check and verify the initial quoting of a project.                                                               | M              |
-| FR15 | THE system SHALL PROVIDE the user WITH THE ABILITY TO check and verify the final quoting of a project.                                                                 | M              |
-| FR16 | THE system SHOULD PROVIDE the user WITH THE ABILITY TO delete a quote from a phase.                                                                      | S              |
-| FR17 | THE system SHOULD PROVIDE the user WITH THE ABILITY TO delete a phase from a project.                                                                    | S              |
-| FR18 | THE system SHOULD fetch completed projects.                                                                                                              | S              |
-| FR19 | THE system SHOULD fetch projects that are in progress.                                                                                                   | S              |
-| FR20 | THE system SHOULD PROVIDE the user WITH THE ABILITY TO edit quote information.                                                                           | S              |
-| FR21 | THE system SHOULD PROVIDE the user WITH THE ABILITY TO edit phase information.                                                                           | S              |
-| FR22 | THE system SHOULD PROVIDE the user WITH THE ABILITY TO write the start and end dates of a phase.                                                         | S              |
+| FR12 | AS SOON AS ANY PHASE total price within a PROJECT is updated THE SYSTEM SHALL CALCULATE AND UPDATE THE TOTAL PRICE OF THE PROJECT AS the sum of the TOTALS OF ALL THE PHASES IN THAT PROJECT. |	SHALL |
+| FR13 | AFTER PHASE TOTALS are available THE SYSTEM SHALL DISPLAY A GRAPH OF PHASE TOTAL PRICES FOR THE SELECTED PROJECT. | SHALL |
+| FR14 | AFTER an AUTHORIZED USER requests “Initial Quoting” FOR A PROJECT THE SYSTEM SHALL DISPLAY THE INITIAL QUOTE OF THE PROJECT. | SHALL |
+| FR15 | AFTER an AUTHORIZED USER requests “Final Quoting” FOR A PROJECT THE SYSTEM SHALL DISPLAY THE FINAL QUOTE OF THE PROJECT. | SHALL |
+| FR16 | AFTER an AUTHORIZED USER confirms deletion of A SELECTED QUOTE FROM A PHASE THE SYSTEM SHOULD DELETE the QUOTE IF AND ONLY IF its description = DRAFT and it has no dependent approvals. | SHOULD |
+| FR17 | AFTER an AUTHORIZED USER confirms deletion of A SELECTED PHASE FROM A PROJECT THE SYSTEM SHOULD DELETE the PHASE IF AND ONLY IF the PHASE has no NON-DRAFT QUOTES. | SHOULD |
+| FR18 | AFTER an AUTHORIZED USER applies the “Completed” status filter THE SYSTEM SHOULD RETRIEVE AND DISPLAY ALL THE PROJECTS WITH its description = COMPLETED. | SHOULD |
+| FR19 | AFTER an AUTHORIZED USER applies the “In Progress” status filter THE SYSTEM SHOULD RETRIEVE AND DISPLAY ALL THE PROJECTS WITH its description = IN_PROGRESS. | SHOULD |
+| FR20 | AFTER an AUTHORIZED USER submits changes to QUOTE fields (e.g., date, descriprion) THE SYSTEM SHOULD UPDATE the QUOTE AND DISPLAY the updated values. | SHOULD |
+| FR21 | AFTER an AUTHORIZED USER submits changes to PHASE fields (e.g., name, desription) THE SYSTEM SHOULD UPDATE the PHASE AND DISPLAY the updated values. | SHOULD |
+| FR22 | AFTER an AUTHORIZED USER submits start_date and end_date FOR A PHASE THE SYSTEM SHOULD RECORD the start_date and end_date FOR THAT pase_interval. | SHOULD |
 | FR23 | AS SOON AS BOTH **start_date** and **end_date** ARE RECORDED FOR A PHASE THE SYSTEM SHOULD CALCULATE AND UPDATE **the duration of the phase** AS (end_date − start_date). | SHOULD |
 | FR24 | AS SOON AS DURATIONS ARE RECORDED FOR **all the phases** OF A PROJECT THE SYSTEM SHOULD CALCULATE AND UPDATE **the project duration** AS the difference between the earliest PHASE start_date and the latest PHASE end_date. | SHOULD |
 | FR25 | AFTER an AUTHORIZED USER sets **material** filter criteria (e.g., name, supplier, category, unit, price_range) THE SYSTEM SHOULD APPLY the filters AND DISPLAY **the filtered materials**. | SHOULD |
