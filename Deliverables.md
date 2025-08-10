@@ -274,4 +274,4 @@ No easy way to analyze data in a way to compare providers and historic prices of
 
 
 ## Video
-Click (here)[https://youtu.be/eo1MufHEOOg] to watch the video.
+Click [here](https://youtu.be/eo1MufHEOOg) to watch the video.
