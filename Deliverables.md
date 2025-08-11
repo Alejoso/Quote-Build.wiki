@@ -194,29 +194,29 @@ No easy way to analyze data in a way to compare providers and historic prices of
 | FR09 | AFTER an AUTHORIZED USER selects a QUOTE THE SYSTEM SHALL RETRIEVE AND DISPLAY **EACH MATERIAL ITEM** ASSOCIATED WITH THE SELECTED QUOTE.                                     | M              |
 | FR10 | AS SOON AS a MATERIAL is added, removed, or its quantity or actual_price changes THE SYSTEM SHALL CALCULATE AND UPDATE **THE TOTAL PRICE OF THE SELECTED QUOTE** AS the sum of (quantity × actual_price) FOR ALL THE MATERIAL ITEMS.                                                  | M              |
 | FR11 |AS SOON AS ANY QUOTE TOTAL within a PHASE is updated THE SYSTEM SHALL CALCULATE AND UPDATE **THE TOTAL PRICE OF THE PHASE** AS the sum of the TOTALS OF ALL THE QUOTES IN THAT PHASE.                                           | M              |
-| FR12 | AS SOON AS ANY PHASE total price within a PROJECT is updated THE SYSTEM SHALL CALCULATE AND UPDATE THE TOTAL PRICE OF THE PROJECT AS the sum of the TOTALS OF ALL THE PHASES IN THAT PROJECT. |	SHALL |
-| FR13 | AFTER PHASE TOTALS are available THE SYSTEM SHALL DISPLAY A GRAPH OF PHASE TOTAL PRICES FOR THE SELECTED PROJECT. | SHALL |
-| FR14 | AFTER an AUTHORIZED USER requests “Initial Quoting” FOR A PROJECT THE SYSTEM SHALL DISPLAY THE INITIAL QUOTE OF THE PROJECT. | SHALL |
-| FR15 | AFTER an AUTHORIZED USER requests “Final Quoting” FOR A PROJECT THE SYSTEM SHALL DISPLAY THE FINAL QUOTE OF THE PROJECT. | SHALL |
-| FR16 | AFTER an AUTHORIZED USER confirms deletion of A SELECTED QUOTE FROM A PHASE THE SYSTEM SHOULD DELETE the QUOTE IF AND ONLY IF its STATUS = DRAFT and it has no dependent approvals. | SHOULD |
-| FR17 | AFTER an AUTHORIZED USER confirms deletion of A SELECTED PHASE FROM A PROJECT THE SYSTEM SHOULD DELETE the PHASE IF AND ONLY IF the PHASE has no NON-DRAFT QUOTES. | SHOULD |
-| FR18 | AFTER an AUTHORIZED USER applies the “Completed” status filter THE SYSTEM SHOULD RETRIEVE AND DISPLAY ALL THE PROJECTS WITH its STATUS = COMPLETED. | SHOULD |
-| FR19 | AFTER an AUTHORIZED USER applies the “In Progress” status filter THE SYSTEM SHOULD RETRIEVE AND DISPLAY ALL THE PROJECTS WITH its STATUS = IN_PROGRESS. | SHOULD |
-| FR20 | AFTER an AUTHORIZED USER submits changes to QUOTE fields (e.g., date, descriprion) THE SYSTEM SHOULD UPDATE the QUOTE AND DISPLAY the updated values. | SHOULD |
-| FR21 | AFTER an AUTHORIZED USER submits changes to PHASE fields (e.g., name, desription) THE SYSTEM SHOULD UPDATE the PHASE AND DISPLAY the updated values. | SHOULD |
-| FR22 | AFTER an AUTHORIZED USER submits start_date and end_date FOR A PHASE THE SYSTEM SHOULD RECORD the start_date and end_date FOR THAT pase_interval. | SHOULD |
-| FR23 | AS SOON AS BOTH **start_date** and **end_date** ARE RECORDED FOR A PHASE THE SYSTEM SHOULD CALCULATE AND UPDATE **the duration of the phase** AS (end_date − start_date). | SHOULD |
-| FR24 | AS SOON AS DURATIONS ARE RECORDED FOR **all the phases** OF A PROJECT THE SYSTEM SHOULD CALCULATE AND UPDATE **the project duration** AS the difference between the earliest PHASE start_date and the latest PHASE end_date. | SHOULD |
-| FR25 | AFTER an AUTHORIZED USER sets **material** filter criteria (e.g., name, supplier, category, unit, price_range) THE SYSTEM SHOULD APPLY the filters AND DISPLAY **the filtered materials**. | SHOULD |
-| FR26 | AFTER an AUTHORIZED USER sets **project** filter criteria (e.g., status, client, date_range) THE SYSTEM SHOULD APPLY the filters AND DISPLAY **the filtered projects**. | SHOULD |
-| FR27 | AFTER an AUTHORIZED USER selects a PHASE THE SYSTEM COULD RETRIEVE AND DISPLAY **all the materials** THAT CORRESPOND TO THE SELECTED PHASE. | COULD |
-| FR28 | IF an AUTHORIZED USER leaves the “Create Project” view THEN THE SYSTEM COULD SAVE **a local draft of the entered project data** WITHOUT INSERTING IT INTO THE DATABASE AND RESTORE the draft WHEN the user returns to that view. | COULD |
-| FR29 | IN CASE the “Providers” feature IS INCLUDED AFTER an AUTHORIZED USER submits “Create Supplier” WITH **name, location, nit, phones (one or more), type, and account** THE SYSTEM COULD CREATE **a supplier** RECORD. | COULD |
-| FR30 | IN CASE the “Providers” feature IS INCLUDED AFTER an AUTHORIZED USER submits “Create Material” WITH **material_name, supplier_id, category, price, unit** and (optionally) **description** THE SYSTEM COULD CREATE **a material** RECORD. | COULD |
-| FR31 | IN CASE the “Providers” feature IS INCLUDED AFTER an AUTHORIZED USER submits updates to **a supplier** THE SYSTEM COULD UPDATE **the supplier information**. | COULD |
-| FR32 | AFTER an AUTHORIZED USER submits updates to **a material** THE SYSTEM COULD UPDATE **the material information**. | COULD |
-| FR33 | IN CASE the “Providers” feature IS INCLUDED AFTER an AUTHORIZED USER requests the provider list THE SYSTEM COULD RETRIEVE FROM the database AND DISPLAY **each provider**. | COULD |
-| FR34 | IN CASE the “Providers” feature IS INCLUDED AFTER an AUTHORIZED USER selects **a provider** THE SYSTEM COULD RETRIEVE AND DISPLAY **each material related to the selected provider**. | COULD |                                       | C              |
+| FR12 | AS SOON AS ANY PHASE total price within a PROJECT is updated THE SYSTEM SHALL CALCULATE AND UPDATE THE TOTAL PRICE OF THE PROJECT AS the sum of the TOTALS OF ALL THE PHASES IN THAT PROJECT. |	M |
+| FR13 | AFTER PHASE TOTALS are available THE SYSTEM SHALL DISPLAY A GRAPH OF PHASE TOTAL PRICES FOR THE SELECTED PROJECT. | M |
+| FR14 | AFTER an AUTHORIZED USER requests “Initial Quoting” FOR A PROJECT THE SYSTEM SHALL DISPLAY THE INITIAL QUOTE OF THE PROJECT. | M |
+| FR15 | AFTER an AUTHORIZED USER requests “Final Quoting” FOR A PROJECT THE SYSTEM SHALL DISPLAY THE FINAL QUOTE OF THE PROJECT. | M |
+| FR16 | AFTER an AUTHORIZED USER confirms deletion of A SELECTED QUOTE FROM A PHASE THE SYSTEM SHOULD DELETE the QUOTE IF AND ONLY IF its STATUS = DRAFT and it has no dependent approvals. | S |
+| FR17 | AFTER an AUTHORIZED USER confirms deletion of A SELECTED PHASE FROM A PROJECT THE SYSTEM SHOULD DELETE the PHASE IF AND ONLY IF the PHASE has no NON-DRAFT QUOTES. | S |
+| FR18 | AFTER an AUTHORIZED USER applies the “Completed” status filter THE SYSTEM SHOULD RETRIEVE AND DISPLAY ALL THE PROJECTS WITH its STATUS = COMPLETED. | S |
+| FR19 | AFTER an AUTHORIZED USER applies the “In Progress” status filter THE SYSTEM SHOULD RETRIEVE AND DISPLAY ALL THE PROJECTS WITH its STATUS = IN_PROGRESS. | S |
+| FR20 | AFTER an AUTHORIZED USER submits changes to QUOTE fields (e.g., date, descriprion) THE SYSTEM SHOULD UPDATE the QUOTE AND DISPLAY the updated values. | S |
+| FR21 | AFTER an AUTHORIZED USER submits changes to PHASE fields (e.g., name, desription) THE SYSTEM SHOULD UPDATE the PHASE AND DISPLAY the updated values. | S |
+| FR22 | AFTER an AUTHORIZED USER submits start_date and end_date FOR A PHASE THE SYSTEM SHOULD RECORD the start_date and end_date FOR THAT pase_interval. | S |
+| FR23 | AS SOON AS BOTH **start_date** and **end_date** ARE RECORDED FOR A PHASE THE SYSTEM SHOULD CALCULATE AND UPDATE **the duration of the phase** AS (end_date − start_date). | S |
+| FR24 | AS SOON AS DURATIONS ARE RECORDED FOR **all the phases** OF A PROJECT THE SYSTEM SHOULD CALCULATE AND UPDATE **the project duration** AS the difference between the earliest PHASE start_date and the latest PHASE end_date. | S |
+| FR25 | AFTER an AUTHORIZED USER sets **material** filter criteria (e.g., name, supplier, category, unit, price_range) THE SYSTEM SHOULD APPLY the filters AND DISPLAY **the filtered materials**. | S |
+| FR26 | AFTER an AUTHORIZED USER sets **project** filter criteria (e.g., status, client, date_range) THE SYSTEM SHOULD APPLY the filters AND DISPLAY **the filtered projects**. | S |
+| FR27 | AFTER an AUTHORIZED USER selects a PHASE THE SYSTEM COULD RETRIEVE AND DISPLAY **all the materials** THAT CORRESPOND TO THE SELECTED PHASE. | C |
+| FR28 | IF an AUTHORIZED USER leaves the “Create Project” view THEN THE SYSTEM COULD SAVE **a local draft of the entered project data** WITHOUT INSERTING IT INTO THE DATABASE AND RESTORE the draft WHEN the user returns to that view. | C |
+| FR29 | IN CASE the “Providers” feature IS INCLUDED AFTER an AUTHORIZED USER submits “Create Supplier” WITH **name, location, nit, phones (one or more), type, and account** THE SYSTEM COULD CREATE **a supplier** RECORD. | C |
+| FR30 | IN CASE the “Providers” feature IS INCLUDED AFTER an AUTHORIZED USER submits “Create Material” WITH **material_name, supplier_id, category, price, unit** and (optionally) **description** THE SYSTEM COULD CREATE **a material** RECORD. | C |
+| FR31 | IN CASE the “Providers” feature IS INCLUDED AFTER an AUTHORIZED USER submits updates to **a supplier** THE SYSTEM COULD UPDATE **the supplier information**. | C |
+| FR32 | AFTER an AUTHORIZED USER submits updates to **a material** THE SYSTEM COULD UPDATE **the material information**. | C |
+| FR33 | IN CASE the “Providers” feature IS INCLUDED AFTER an AUTHORIZED USER requests the provider list THE SYSTEM COULD RETRIEVE FROM the database AND DISPLAY **each provider**. | C |
+| FR34 | IN CASE the “Providers” feature IS INCLUDED AFTER an AUTHORIZED USER selects **a provider** THE SYSTEM COULD RETRIEVE AND DISPLAY **each material related to the selected provider**. | C |                                       | C              |
 
 
 ### Usability requirements
