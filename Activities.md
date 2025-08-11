@@ -9,7 +9,7 @@
 
 # 2. Product Vision Board
 <img width="1145" height="872" alt="image" src="https://github.com/user-attachments/assets/5b5e1f1e-e9f2-428a-aae4-081b5dfe3508" />
-https://miro.com/app/board/uXjVJbdHTbc=/
+[miro](https://miro.com/app/board/uXjVJbdHTbc=/)
 
 # 3. Requirement Prioritisation (MoSCoW)
 
