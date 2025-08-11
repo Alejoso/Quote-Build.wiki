@@ -2,7 +2,7 @@
 | Name                  | GitHub                                  | Role (Sprint 1)                |
 |-----------------------|-----------------------------------------|---------------------------------|
 | **Simon Garcia**     | `@SSloan07`                         | Product Owner /Developer       |
-| **Alejandro Tirado** | `@`                        | Scrum Master|
+| **Alejandro Tirado** | `@Alejoso`                        | Scrum Master|
 | **Jeronimo Campuzano** | `@JeronimoCampuzanoC`                        | Developer|
 | **Juan Trujillo** | `@JuanTrujilloM`                        | Developer|
 | **Andrés Pérez** | `@AndresPerezQ`                        | Developer|
