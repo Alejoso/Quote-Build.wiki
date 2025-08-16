@@ -329,9 +329,15 @@ This week, I have planned learning more about Django, its database system, and l
 
 - What work did you complete last week?
 
+Last week, I completed the functional requirements assigned to me, specifically FR7: Fetch all projects and FR8: Fetch each project phase. For FR7, I implemented the functionality that retrieves and displays all projects in a centralized view, ensuring that the data loads correctly in the main interface. For FR8, I developed the logic to query and present each project’s phases within its respective view, which improves navigation and provides better visibility into project progress.
+
 - What difficulties did you face last week?
 
+The main difficulty I faced was establishing the connection between the backend and the frontend in order to correctly display the information I wanted to show, as well as dealing with some confusion when performing merges and managing branches.
+
 - What have you planned for this week?
+
+For this week, I plan to deepen my understanding of the overall architecture of the application, focusing on how the different layers interact and how data flows between the backend and the frontend.My goal is to strengthen the technical knowledge necessary to continue developing new features more efficiently and with fewer blockers
 
 </details>
 
