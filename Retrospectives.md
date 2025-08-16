@@ -10,6 +10,8 @@ Other difficulties we had were related to the development. The first of them was
 
 - What do we plan to do in the next sprint?
 
+Next sprint, we plan to start refactoring the code of the application. Also, we plan on getting a better understanding of the tools we are using. Therefore, completing a successful and clean second iteration. Finally, we hope to have a better planning method for working on the deliverables and the project. 
+
 - What did we do correctly?
 
 We dedicated a significant amount of time to the documentation phase, which allowed us to better understand the business context and make informed decisions when creating artifacts and defining requirements based on the feedback received. This effort has provided a solid foundation for future sprints.
