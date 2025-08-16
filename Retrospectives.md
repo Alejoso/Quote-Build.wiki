@@ -4,11 +4,12 @@
 
 - What difficulties did we have?
 
-At the start of the project, we had some difficulties communicating our ideas during the sprint planning. Later on, during the requirement specification, we did not define them clearly, so when we took another look at them days later, we did not understand what we had planned. Finally, other difficulties we had were related to the development. The first of them was that we did not plan the development as good as the deliverable, so we ended up a bit behind schedule. Also, we did not define well the requirements and the way we were going to work on them, causing some confusion in the development. Lastly, we did not know much about the tools we were using, so most of the development is not well-designed as we desired. 
+At the start of the project, we had some difficulties communicating our ideas during the sprint planning. Later on, during the requirement specification, we did not define them clearly, so when we took another look at them days later, we did not understand what we had planned. Finally, other difficulties we had were related to the development. The first of them was that we did not plan the development as good as the deliverable, so we ended up a bit behind schedule. Also, we did not define the requirements well and the way we were going to work on them, causing some confusion in the development. Lastly, we did not know much about the tools we were using, so most of the development is not well-designed as we desired. 
 
 - What do we plan to do in the next sprint?
 
 - What did we do correctly?
+
 We dedicated a significant amount of time to the documentation phase, which allowed us to better understand the business context and make informed decisions when creating artifacts and defining requirements based on the feedback received. This effort has provided a solid foundation for future sprints.
 
 Another key milestone was the pitch and requirements presentation. Our team stood out as the only one to deliver the entire presentation in English, ensuring the information was concise, accurate, and well-structured.
