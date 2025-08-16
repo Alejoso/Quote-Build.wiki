@@ -333,6 +333,7 @@ This week I will be working on the finishing touches of the first Deliverable, a
 
 <details>
 <summary> Jeronimo Campuzano ⚔️</summary>
+
 - What work did you complete last week?
 Last week I focused on implementing the requirements, creating the backend project, building some views in Figma, and helping the group get familiar with the GitHub workflow.
 
