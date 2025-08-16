@@ -303,8 +303,7 @@ Material in a respective Quote and Fetch all current material that are in the da
 - What difficulties did you face last week?
 
 It was complicated to use mysql for me  on my operating system (linux) especially due to it didn't allowed me to access
-as root user, so this disnable me for ask for queries with the API for a part of developing. Additionally it was challenging to work with     
-React + Jsx because It was my first time using this language. 
+as root user, so this disnable me for ask for queries with the API for a part of developing. Additionally it was challenging to work with  React + Jsx because It was my first time using this language. 
 - What have you planned for this week?
 
 As I were elected to be the scrum master, I plan to coordinate the team on aspects such as development, documentation
