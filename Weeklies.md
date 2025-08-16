@@ -298,8 +298,8 @@ This week I will be working on the finishing touches of the first Deliverable, a
 - What work did you complete last week?
 
 Last week I worked on the designed of the database and the implementation alongside Juan Esteban Trujillo . Additionally
-I recorded my part of the video and develop functional requirements such as Fetch all the projects, Fetch each      
-Material in a respective Quote and Fetch all current material that are in the data Base, from the Frontend to  Backend.
+I recorded my part of the video and develop functional requirements such as Fetch all the projects, Fetch each Material in a 
+respective Quote and Fetch all current material that are in the data Base, from the Frontend to  Backend.
 - What difficulties did you face last week?
 
 It was complicated to use mysql for me  on my operating system (linux) especially due to it didn't allowed me to access
