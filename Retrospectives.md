@@ -1,6 +1,9 @@
 ## Retrospective 1
 
 - What did we do?
+We worked on several key activities, starting with the Product Vision Board, business research, and exploring possible solutions available in the market. From there, we prepared the main key points of our proposed solution, developed an elevator pitch, and created the presentation.
+
+On the technical side, we implemented 12 requirements during the first sprint. This included setting up the backend with Django, building a REST API as the intermediate layer, and developing the frontend using React and Tailwind. This allow us to have the create project, create phase, create quote and add materials functions working properly with the database.
 
 - What difficulties did we have?
 
