@@ -310,9 +310,15 @@ This week I will be working on the finishing touches of the first Deliverable, a
 
 - What work did you complete last week?
 
-- What difficulties did you face last week?
+Last week, I completed the finishing touches on the deliverable. Also, I started developing the application, completing all the requirements I had assigned for the sprint on the backlog. Finally, with my team, I presented the first iteration of the project to the teacher and my classmates. 
 
-- What have you planned for this week?
+- What difficulties did you face last week? 
+
+The main difficulties I presented were those related to the development. Making the connection between Django and React was one of the challenges I had. Then, creating the database and transcribing it to Django was a problem. Finally, I had some trouble learning more about the frontend and backend of the application, which I have barely worked on in past projects. 
+
+- What have you planned for this week? 
+
+This week, I have planned learning more about Django, its database system, and learning about React. Also, I have plans for helping my team in refactoring some of the code we wrote for this sprint, so it can be cleaner.
 
 </details>
 
@@ -335,13 +341,16 @@ This week I will be working on the finishing touches of the first Deliverable, a
 <summary> Jeronimo Campuzano ⚔️</summary>
 
 - What work did you complete last week?
-Last week I focused on implementing the requirements, creating the backend project, building some views in Figma, and helping the group get familiar with the GitHub workflow.
+
+Last week, I focused on implementing the requirements, creating the backend project, building some views in Figma, and helping the group get familiar with the GitHub workflow.
 
 - What difficulties did you face last week?
+
 I struggled to understand the code and how the frontend connects with the backend. This was mainly due to my limited knowledge of the project’s overall architecture.
 
 - What have you planned for this week?
-This week I plan to focus on understanding the architecture more deeply and refactoring most of the existing code implementation, so we can start building things in the right way.
+
+This week, I plan to focus on understanding the architecture more deeply and refactoring most of the existing code implementation, so we can start building things in the right way.
 </details>
 
 ---
