@@ -290,8 +290,6 @@ This week I will be working on the finishing touches of the first Deliverable, a
 
 # Weekly 4 2025 08 15
 
----
-
 ## Team members
 
 <details>
