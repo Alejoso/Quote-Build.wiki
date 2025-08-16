@@ -360,9 +360,15 @@ This week, I plan to focus on understanding the architecture more deeply and ref
 
 - What work did you complete last week?
 
+Last week I worked with my teammates finishing the deliverable, aswell as finishing developing the code to complete Requirements 10, 11 and 12.
+
 - What difficulties did you face last week?
 
+This project, being the first time I've ever worked with Python, Django and other technologies, has been rather difficult because of my own lack of knowledge and time restraints.
+
 - What have you planned for this week?
+
+I plan on keeping up the development of the project, studying some of the documentarion for the tecnologies I don't know much about, and start working on some of the requirements the new Scrum Master end up assigning me to.
 
 </details>
 
