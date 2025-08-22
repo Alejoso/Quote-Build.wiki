@@ -390,3 +390,97 @@ I plan on keeping up the development of the project, studying some of the docume
 </details>
 
 ---
+# Weekly 5 2025 08 22
+
+## Team members
+
+<details>
+<summary> Simon Sloan Garcia 💪</summary>
+
+- What work did you complete last week?
+
+
+- What difficulties did you face last week?
+
+
+- What have you planned for this week?
+
+
+
+
+</details>
+
+---
+
+<details>
+<summary> Alejandro Tirado 🎯</summary>
+
+- What work did you complete last week?
+
+
+
+- What difficulties did you face last week? 
+
+
+
+- What have you planned for this week? 
+
+
+
+</details>
+
+---
+
+<details>
+<summary> Juan Esteban Trujillo 🏆</summary>
+
+- What work did you complete last week?
+
+
+
+- What difficulties did you face last week?
+
+
+
+- What have you planned for this week?
+
+
+
+</details>
+
+---
+
+<details>
+<summary> Jeronimo Campuzano ⚔️</summary>
+
+- What work did you complete last week?
+
+
+
+- What difficulties did you face last week?
+
+
+- What have you planned for this week?
+
+
+
+---
+
+<details>
+<summary> Andres Perez ⭐</summary>
+
+- What work did you complete last week?
+
+
+
+- What difficulties did you face last week?
+
+
+
+- What have you planned for this week?
+
+
+
+</details>
+
+---
