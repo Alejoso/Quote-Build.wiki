@@ -398,14 +398,15 @@ I plan on keeping up the development of the project, studying some of the docume
 <summary> Simon Sloan Garcia 💪</summary>
 
 - What work did you complete last week?
-
+Last week, I learned about React + Tsx to understand and construct cleaner code and a more pleasant user experience in the 
+requirements that it will be assigned to me. In this context, I also formulate a strategy for the development work. In this approach, each team member will work on an individual requirement; however, we will also have internal groups that focus on specific views for the app. 
 
 - What difficulties did you face last week?
-
+It was difficult to get a stronger base of React + TSX within a short time, but I hope everything goes better in order I practice it more. 
 
 - What have you planned for this week?
 
-
+This week, I may upload the 1.3 point for deliverable 2, which was previously designed for the design of the database. By the other hand, alongside Jeronimo Campuzano, I will transform the MySQL database into a SQLite database, according to the suggestion given by the teacher. Additionaly, I will document the requirement assignment of sprint 2 on the backlog according to the distribution agreed upon on the weekly. In adition, I will reorganize the requirements I worked on previous sprint in order to be more compatible with Django's structured. Finally, as scrum master, I will work to ensure that the planning made in the weekly is fulfilled. 
 
 
 </details>
