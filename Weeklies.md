@@ -398,10 +398,12 @@ I plan on keeping up the development of the project, studying some of the docume
 <summary> Simon Sloan Garcia 💪</summary>
 
 - What work did you complete last week?
+<br/>
 Last week, I learned about React + Tsx to understand and construct cleaner code and a more pleasant user experience in the 
 requirements that it will be assigned to me. In this context, I also formulate a strategy for the development work. In this approach, each team member will work on an individual requirement; however, we will also have internal groups that focus on specific views for the app. 
 
 - What difficulties did you face last week?
+<br/>
 It was difficult to get a stronger base of React + TSX within a short time, but I hope everything goes better in order I practice it more. 
 
 - What have you planned for this week?
