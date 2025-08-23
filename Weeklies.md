@@ -473,6 +473,7 @@ This week, my new scrum master has assigned me the requirement I'll be working o
 <details>
 <summary> Andres Perez ⭐</summary>
 
+
 - What work did you complete last week?
 
 Last week I began working on the weaknesses I realized I had last week. I started reading a bit about Python and Django, aswell as looking for help of people that have more knowledge about the topics than I.
