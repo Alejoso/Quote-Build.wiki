@@ -469,6 +469,7 @@ I gained a better understanding of the flow between the frontend and backend, an
 - What have you planned for this week?
 
  I will redevelop my requirements from Sprint 1 using better practices, and begin working on Requirement 14.
+</details>
 
 ---
 
