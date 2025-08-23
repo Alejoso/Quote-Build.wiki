@@ -421,15 +421,15 @@ This week, I may upload the 1.3 point for deliverable 2, which was previously de
 
 - What work did you complete last week?
 
-
+Last week, I started learning some Django to get cleaner code going on the backend. I also attended a meeting with the teacher and my team, where we got a better idea of the architecture we should be using for the development. 
 
 - What difficulties did you face last week? 
 
-
+None
 
 - What have you planned for this week? 
 
-
+This week, my new scrum master has assigned me the requirement I'll be working on the second sprint (Which is generating graphs). Also, I will be refactoring the project structure with the suggestions our teacher gave us. Finally, I will continue studying more on Django to write better code. 
 
 </details>
 
