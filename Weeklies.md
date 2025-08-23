@@ -440,15 +440,15 @@ This week, my new scrum master has assigned me the requirement I'll be working o
 
 - What work did you complete last week?
 
-
+Last week, I learned more about Django, especially how its files connect, which gave me a clearer view of the project structure. I also reviewed parts of the application to spot improvements.
 
 - What difficulties did you face last week?
 
-
+I had some difficulty deciding how to redesign the project structure so it would be easier to maintain without affecting the existing requirements.
 
 - What have you planned for this week?
 
-
+This week, I plan to adjust the structure of my developed requirements and start working on functional requirements FR24 and FR23.
 
 </details>
 
