@@ -475,15 +475,15 @@ This week, my new scrum master has assigned me the requirement I'll be working o
 
 - What work did you complete last week?
 
-
+Last week I began working on the weaknesses I realized I had last week. I started reading a bit about Python and Django, aswell as looking for help of people that have more knowledge about the topics than I.
 
 - What difficulties did you face last week?
 
-
+There are still some topics that I'm having some difficulties with, but nothing I can't handle
 
 - What have you planned for this week?
 
-
+I'm planning on developing the requirements assigned to me by the scrum master, start working on the second deliverable and be on the ready to help with whatever eventuality might arise.
 
 </details>
 
