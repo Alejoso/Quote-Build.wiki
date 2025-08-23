@@ -459,14 +459,16 @@ This week, I plan to adjust the structure of my developed requirements and start
 
 - What work did you complete last week?
 
+I gained a better understanding of the flow between the frontend and backend, and attended a meeting with the teacher to identify which aspects of the project should be improved.
 
 
 - What difficulties did you face last week?
 
+  None.
 
 - What have you planned for this week?
 
-
+ I will redevelop my requirements from Sprint 1 using better practices, and begin working on Requirement 14.
 
 ---
 
