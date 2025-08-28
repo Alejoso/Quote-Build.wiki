@@ -279,9 +279,10 @@ Click [here](https://youtu.be/eo1MufHEOOg) to watch the video.
 # Deliverable 2: Solution design + Functionality preview
 ## 1. Architecture & Data
 ### 1.1. Deployment Diagram
+![WhatsApp Image 2025-08-28 at 11 36 20](https://github.com/user-attachments/assets/b94b2435-44b9-4aea-bac0-726843d7f755)
 
 ### 1.2. Component Diagram
-![WhatsApp Image 2025-08-28 at 11 36 20](https://github.com/user-attachments/assets/b94b2435-44b9-4aea-bac0-726843d7f755)
+
 ### 1.3. Data Model
 
 ## 2. Mockups
