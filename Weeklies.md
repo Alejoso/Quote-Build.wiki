@@ -492,7 +492,7 @@ I'm planning on developing the requirements assigned to me by the scrum master, 
 </details>
 
 ---
----
+
 # Weekly 6 2025 08 28
 
 ## Team members
