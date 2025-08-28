@@ -492,3 +492,92 @@ I'm planning on developing the requirements assigned to me by the scrum master, 
 </details>
 
 ---
+---
+# Weekly 6 2025 08 28
+
+## Team members
+
+<details>
+<summary> Simon Sloan Garcia 💪</summary>
+
+- What work did you complete last week?
+<br/>
+
+
+- What difficulties did you face last week?
+<br/>
+
+
+
+- What have you planned for this week?
+
+
+</details>
+
+---
+
+<details>
+<summary> Alejandro Tirado 🎯</summary>
+
+- What work did you complete last week?
+
+
+
+- What difficulties did you face last week? 
+
+
+
+- What have you planned for this week? 
+
+
+
+</details>
+
+---
+
+<details>
+<summary> Juan Esteban Trujillo 🏆</summary>
+
+- What work did you complete last week?
+
+
+
+- What difficulties did you face last week?
+
+- What have you planned for this week?
+
+
+</details>
+
+---
+
+<details>
+<summary> Jeronimo Campuzano ⚔️</summary>
+
+- What work did you complete last week?
+
+- What difficulties did you face last week?
+
+
+- What have you planned for this week?
+
+</details>
+
+---
+
+<details>
+<summary> Andres Perez ⭐</summary>
+
+
+- What work did you complete last week?
+
+- What difficulties did you face last week?
+
+
+- What have you planned for this week?
+
+
+</details>
+
+---
+
