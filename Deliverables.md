@@ -281,11 +281,10 @@ Click [here](https://youtu.be/eo1MufHEOOg) to watch the video.
 ### 1.1. Deployment Diagram
 
 ### 1.2. Component Diagram
-![alt](url)
+![WhatsApp Image 2025-08-28 at 11 36 20](https://github.com/user-attachments/assets/b94b2435-44b9-4aea-bac0-726843d7f755)
 ### 1.3. Data Model
 
 ## 2. Mockups
-![WhatsApp Image 2025-08-28 at 11 36 20](https://github.com/user-attachments/assets/b94b2435-44b9-4aea-bac0-726843d7f755)
 
 ## 3. Repository
 
