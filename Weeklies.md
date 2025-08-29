@@ -540,7 +540,7 @@ I'm planning on developing the requirements assigned to me by the scrum master, 
 
 - What work did you complete last week?
 
-Last week, I refined the requirements I had developed in the first sprint, since the initial version was too fragmented with unnecessary components or components that were only used once.
+Last week, I refined the requirements related to the Frontend that I had developed in the first sprint, since the initial version was too fragmented with unnecessary components or components that were only used once.
 
 - What difficulties did you face last week?
 
@@ -548,7 +548,7 @@ The main difficulty I faced was related to how we are refactoring the initial st
 
 - What have you planned for this week?
 
-This week, I have been assigned section 1.2 of deliverable 2, which is related to the component diagram, and I will also start working on the development of my two requirements assigned for this sprint.
+This week, I have been assigned section 1.2 of deliverable 2, which involves the component diagram, and I will also begin working on one of the two requirements assigned to me for this sprint.
 
 </details>
 
