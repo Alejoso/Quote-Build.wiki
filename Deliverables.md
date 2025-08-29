@@ -284,6 +284,8 @@ Click [here](https://youtu.be/eo1MufHEOOg) to watch the video.
 ### 1.2. Component Diagram
 
 ### 1.3. Data Model
+![Entity–relationship model QuoteAndBuild](https://github.com/user-attachments/assets/a78cbd96-23ad-4f03-884f-0f2d6f9148a9)
+
 
 ## 2. Mockups
 
