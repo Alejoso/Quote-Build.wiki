@@ -6,7 +6,8 @@
 ### 1.2 Component Diagram  
 
 ### 1.3 Data Model
-![RelationalDiagramQuoteAndBuild](./Universidad/Semestre4/ProyectoIntegrador1/Weekly6/RelationalDiagramQuoteAndBuild.jpeg)
+![Diagrama Relacional de Quote && Build ](./Universidad/Semestre4/ProyectoIntegrador1/Weekly6/RelationalDiagramQuoteAndBuild.jpeg)
+
 
 
 ---
