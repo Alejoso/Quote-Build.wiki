@@ -286,6 +286,8 @@ Click [here](https://youtu.be/eo1MufHEOOg) to watch the video.
 ### 1.3. Data Model
 ![Entity–relationship model QuoteAndBuild](https://github.com/user-attachments/assets/a78cbd96-23ad-4f03-884f-0f2d6f9148a9)
 
+![Workbeanch QuoteAndBuild](https://github.com/user-attachments/assets/850f8169-be62-4e03-9fd7-0ee38017871b)
+
 
 ## 2. Mockups
 
