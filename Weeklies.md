@@ -510,6 +510,7 @@ This week I was especially difficult the modification of requirements assigned i
 
 
 - What have you planned for this week?
+<br/>
 This week, I will work alongside Jeronimo Campuzano and Alejandro Tirado on the modification of the project structure in order to be cleaner and more efficient compared with the current version. Additionally, I will work on the development of 50% of the individual requirements assigned to me for this sprint. On the other hand, I will work on the integration of the team requirements completed. Finally, as scrum master, I will ensure activities assigned on the course calendar happen in the correct moment, such as answering weekly, tasks for the week, and others. 
 
 </details>
