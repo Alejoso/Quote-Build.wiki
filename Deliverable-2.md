@@ -6,7 +6,7 @@
 ### 1.2 Component Diagram  
 
 ### 1.3 Data Model
-![RelationalDiagramQuoteAndBuild](C:/Users/EQ01/Downloads/WhatsApp%20Image%202025-08-09%20at%2015.11.27.jpg)
+![RelationalDiagramQuoteAndBuild](./Universidad/Semestre4/ProyectoIntegrador1/Weekly6/RelationalDiagramQuoteAndBuild.jpeg)
 
 
 ---
