@@ -502,15 +502,15 @@ I'm planning on developing the requirements assigned to me by the scrum master, 
 
 - What work did you complete last week?
 <br/>
-
+Last week, I uploaded the Entity-Relationship (ER) Model to the deliverable section. Additionally, I collaborated with Jeronimo Campuzano on the conversion of the MySQL database to a SQLite database, ensuring compatibility with the Django framework. On the other hand, I attempted to modify the requirements I had set for the first sprint. Now, as Scrum Master, I worked on the appropriate response of the team to the assigned task for last Week. 
 
 - What difficulties did you face last week?
 <br/>
-
+This week I was especially difficult the modification of requirements assigned individually for the last sprint, which is the reason why we all have agreed that a specific group of team members will focus on this task while others work on deliverable 2. 
 
 
 - What have you planned for this week?
-
+This week, I will work alongside Jeronimo Campuzano and Alejandro Tirado on the modification of the project structure in order to be cleaner and more efficient compared with the current version. Additionally, I will work on the development of 50% of the individual requirements assigned to me for this sprint. On the other hand, I will work on the integration of the team requirements completed. Finally, as scrum master, I will ensure activities assigned on the course calendar happen in the correct moment, such as answering weekly, tasks for the week, and others. 
 
 </details>
 
