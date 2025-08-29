@@ -6,7 +6,8 @@
 ### 1.2 Component Diagram  
 
 ### 1.3 Data Model
-![Diagrama Relacional de Quote && Build ](./Universidad/Semestre4/ProyectoIntegrador1/Weekly6/RelationalDiagramQuoteAndBuild.jpeg)
+![Diagrama Entidad relación de Quote And Build](https://github.com/user-attachments/assets/5f1ab499-663e-4f40-a97f-cf3573f8a172)
+
 
 
 
