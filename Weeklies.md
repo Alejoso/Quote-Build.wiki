@@ -560,12 +560,19 @@ This week, I have been assigned section 1.2 of deliverable 2, which involves the
 <summary> Jeronimo Campuzano ⚔️</summary>
 
 - What work did you complete last week?
+Migrated the dev database to SQLite, updated settings, and regenerated migrations.
+Refined the schema (materials/projects): cleaned fields, adjusted constraints, aligned serializers.
+Smoke-tested CRUD via DRF and refreshed local setup docs for the new DB.
 
 - What difficulties did you face last week?
-
+Frontend–backend integration issues (404s and flaky CORS preflights).
+Likely causes: base URL/route prefix mismatches and serializer ↔ TypeScript shape gaps.
+Investigated via browser Network tab and Django logs to reproduce and isolate.
 
 - What have you planned for this week?
-
+Deliver FR14–FR15 and finalize API contracts aligned with React types.
+Fix integration (CORS, base URL), add error/loading handling in the data layer.
+Refactor toward the new architecture, add basic tests, and update docs.
 </details>
 
 ---
