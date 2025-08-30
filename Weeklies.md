@@ -522,15 +522,16 @@ This week, I will work alongside Jeronimo Campuzano and Alejandro Tirado on the 
 
 - What work did you complete last week?
 
-
+Last week, I studied and read lots of documentation related to Django and React. In this way, this week I could start 
+ developing with a better knowledge foundation, writing clear and precise code.
 
 - What difficulties did you face last week? 
 
-
+None
 
 - What have you planned for this week? 
 
-
+This week, my Scrum Master assigned me to continue refactoring the code and have 50% of the requirements for Sprint 2 ready. 
 
 </details>
 
