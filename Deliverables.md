@@ -282,8 +282,7 @@ Click [here](https://youtu.be/eo1MufHEOOg) to watch the video.
 ![WhatsApp Image 2025-08-28 at 11 36 20](https://github.com/user-attachments/assets/b94b2435-44b9-4aea-bac0-726843d7f755)
 
 ### 1.2. Component Diagram
-<img width="1291" height="1311" alt="Diagrama de Componentes drawio (1)" src="https://github.com/user-attachments/assets/73d1e8ca-c039-43d7-9772-acad75c882d4" />
-
+<img width="2606" alt="Diagrama de Componentes drawio (2)" src="https://github.com/user-attachments/assets/74490bf4-cf6a-4522-b8b2-563c5ac86ce0" />
 
 
 ### 1.3. Data Model
