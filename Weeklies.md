@@ -502,15 +502,18 @@ I'm planning on developing the requirements assigned to me by the scrum master, 
 
 - What work did you complete last week?
 <br/>
+
 Last week, I uploaded the Entity-Relationship (ER) Model to the deliverable section. Additionally, I collaborated with Jeronimo Campuzano on the conversion of the MySQL database to a SQLite database, ensuring compatibility with the Django framework. On the other hand, I attempted to modify the requirements I had set for the first sprint. Now, as Scrum Master, I worked on the appropriate response of the team to the assigned task for last Week. 
 
 - What difficulties did you face last week?
 <br/>
+
 This week I was especially difficult the modification of requirements assigned individually for the last sprint, which is the reason why we all have agreed that a specific group of team members will focus on this task while others work on deliverable 2. 
 
 
 - What have you planned for this week?
 <br/>
+
 This week, I will work alongside Jeronimo Campuzano and Alejandro Tirado on the modification of the project structure in order to be cleaner and more efficient compared with the current version. Additionally, I will work on the development of 50% of the individual requirements assigned to me for this sprint. On the other hand, I will work on the integration of the team requirements completed. Finally, as scrum master, I will ensure activities assigned on the course calendar happen in the correct moment, such as answering weekly, tasks for the week, and others. 
 
 </details>
@@ -560,16 +563,19 @@ This week, I have been assigned section 1.2 of deliverable 2, which involves the
 <summary> Jeronimo Campuzano ⚔️</summary>
 
 - What work did you complete last week?
+
 Migrated the dev database to SQLite, updated settings, and regenerated migrations.
 Refined the schema (materials/projects): cleaned fields, adjusted constraints, aligned serializers.
 Smoke-tested CRUD via DRF and refreshed local setup docs for the new DB.
 
 - What difficulties did you face last week?
+
 Frontend–backend integration issues (404s and flaky CORS preflights).
 Likely causes: base URL/route prefix mismatches and serializer ↔ TypeScript shape gaps.
 Investigated via browser Network tab and Django logs to reproduce and isolate.
 
 - What have you planned for this week?
+
 Deliver FR14–FR15 and finalize API contracts aligned with React types.
 Fix integration (CORS, base URL), add error/loading handling in the data layer.
 Refactor toward the new architecture, add basic tests, and update docs.
@@ -583,11 +589,15 @@ Refactor toward the new architecture, add basic tests, and update docs.
 
 - What work did you complete last week?
 
+I did some advances on the diagrams needed for the second deliverable, aswell as finishing studying about Python and Django. I also corrected the format of the requirements based on the feedback given to us by the teacher.
+
 - What difficulties did you face last week?
 
+None for now
 
 - What have you planned for this week?
 
+This week I'll start studying and reading some documentation of the technologies we're using on the Front End so I won't keep being so lost when working with them. I also plan on finishing tha last diagrams needed for the deliverable, and I'll try to finish one of the requirements I have assigned for this sprint.
 
 </details>
 
