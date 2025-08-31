@@ -280,6 +280,7 @@ Click [here](https://youtu.be/eo1MufHEOOg) to watch the video.
 ## 1. Architecture & Data
 ### 1.1. Deployment Diagram
 ![WhatsApp Image 2025-08-28 at 11 36 20](https://github.com/user-attachments/assets/b94b2435-44b9-4aea-bac0-726843d7f755)
+<img width="1472" height="701" alt="Deployment Diagram drawio" src="https://github.com/user-attachments/assets/3511c2ec-2e2a-4560-939b-4ded85364bfa" />
 
 ### 1.2. Component Diagram
 <img width="2606" alt="Diagrama de Componentes drawio (2)" src="https://github.com/user-attachments/assets/74490bf4-cf6a-4522-b8b2-563c5ac86ce0" />
