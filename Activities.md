@@ -90,3 +90,5 @@
 | FR32 | AFTER an AUTHORIZED USER submits updates to **a material** THE SYSTEM COULD UPDATE **the material information**. | C |
 | FR33 | IN CASE the “Providers” feature IS INCLUDED AFTER an AUTHORIZED USER requests the provider list THE SYSTEM COULD RETRIEVE FROM the database AND DISPLAY **each provider**. | C |
 | FR34 | IN CASE the “Providers” feature IS INCLUDED AFTER an AUTHORIZED USER selects **a provider** THE SYSTEM COULD RETRIEVE AND DISPLAY **each material related to the selected provider**. | C |                                       | C              |
+
+## Sprint 2 
