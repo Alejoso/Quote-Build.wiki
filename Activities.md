@@ -97,7 +97,13 @@
 ![WhatsApp Image 2025-08-28 at 11 36 20](https://github.com/user-attachments/assets/b94b2435-44b9-4aea-bac0-726843d7f755)
 
 ## 1.2. Component Diagram
+Para este diagrama pensamos dos opciones
+
+### Version con un solo componente del cual se despliega toda la logica
 <img width="1156" alt="Diagrama de Componentes drawio (3)" src="https://github.com/user-attachments/assets/41fae92c-126f-4d30-a696-51ef45f331d4" />
+
+### Version con un solo componente el cual engloba subcomponentes que contienen la logica
+<img width="1291" alt="Diagrama de Componentes drawio General Engloba Subcomponentes" src="https://github.com/user-attachments/assets/beced8c6-7fde-472f-a29d-22a11feafcd6" />
 
 
 
