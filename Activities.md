@@ -91,16 +91,17 @@
 | FR33 | IN CASE the “Providers” feature IS INCLUDED AFTER an AUTHORIZED USER requests the provider list THE SYSTEM COULD RETRIEVE FROM the database AND DISPLAY **each provider**. | C |
 | FR34 | IN CASE the “Providers” feature IS INCLUDED AFTER an AUTHORIZED USER selects **a provider** THE SYSTEM COULD RETRIEVE AND DISPLAY **each material related to the selected provider**. | C |                                       | C              |
 
-## Sprint 2 
+# 5. Sprint 2 
 --- 
-### 1.1. Deployment Diagram
+## 1.1. Deployment Diagram
 ![WhatsApp Image 2025-08-28 at 11 36 20](https://github.com/user-attachments/assets/b94b2435-44b9-4aea-bac0-726843d7f755)
 
-### 1.2. Component Diagram
-<img width="2606" alt="Diagrama de Componentes drawio (2)" src="https://github.com/user-attachments/assets/74490bf4-cf6a-4522-b8b2-563c5ac86ce0" />
+## 1.2. Component Diagram
+<img width="1156" alt="Diagrama de Componentes drawio (3)" src="https://github.com/user-attachments/assets/41fae92c-126f-4d30-a696-51ef45f331d4" />
 
 
-### 1.3. Data Model
+
+## 1.3. Data Model
 ![Entity–relationship model QuoteAndBuild](https://github.com/user-attachments/assets/a78cbd96-23ad-4f03-884f-0f2d6f9148a9)
 
 ![Workbeanch QuoteAndBuild](https://github.com/user-attachments/assets/850f8169-be62-4e03-9fd7-0ee38017871b)
