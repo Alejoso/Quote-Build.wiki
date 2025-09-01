@@ -283,7 +283,8 @@ Click [here](https://youtu.be/eo1MufHEOOg) to watch the video.
 <img width="1476" height="703" alt="image" src="https://github.com/user-attachments/assets/b844058e-b2ce-4d4a-9acb-a2b9e9fcf921" />
 
 ### 1.2. Component Diagram
-<img width="2606" alt="Diagrama de Componentes drawio (2)" src="https://github.com/user-attachments/assets/74490bf4-cf6a-4522-b8b2-563c5ac86ce0" />
+<img width="1156" alt="Diagrama de Componentes drawio (3)" src="https://github.com/user-attachments/assets/7365ea96-f82b-4680-af59-95e06434b18b" />
+
 
 ### 1.3. Data Model
 ![Entity–relationship model QuoteAndBuild](https://github.com/user-attachments/assets/a78cbd96-23ad-4f03-884f-0f2d6f9148a9)
