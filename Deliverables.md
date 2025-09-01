@@ -279,12 +279,10 @@ Click [here](https://youtu.be/eo1MufHEOOg) to watch the video.
 # Deliverable 2: Solution design + Functionality preview
 ## 1. Architecture & Data
 ### 1.1. Deployment Diagram
-![WhatsApp Image 2025-08-28 at 11 36 20](https://github.com/user-attachments/assets/b94b2435-44b9-4aea-bac0-726843d7f755)
 <img width="1476" height="703" alt="image" src="https://github.com/user-attachments/assets/b844058e-b2ce-4d4a-9acb-a2b9e9fcf921" />
 
 ### 1.2. Component Diagram
-<img width="1156" alt="Diagrama de Componentes drawio (3)" src="https://github.com/user-attachments/assets/7365ea96-f82b-4680-af59-95e06434b18b" />
-
+<img width="1471" height="701" alt="Deployment Diagram drawio" src="https://github.com/user-attachments/assets/1b9a8075-094c-4bd0-a967-59e3a4b9725b" />
 
 ### 1.3. Data Model
 ![Entity–relationship model QuoteAndBuild](https://github.com/user-attachments/assets/a78cbd96-23ad-4f03-884f-0f2d6f9148a9)
