@@ -285,7 +285,7 @@ Click [here](https://youtu.be/eo1MufHEOOg) to watch the video.
 <img width="1156" height="975" alt="Diagrama de Componentes drawio" src="https://github.com/user-attachments/assets/870a0fee-3461-4a40-b68e-f6931fcd8da5" />
 
 ### 1.3. Data Model
-<img width="4224" height="2172" alt="erdplus-3" src="https://github.com/user-attachments/assets/a065ba20-749e-4cb9-a4a5-f832ea3665f6" />
+<img width="1156" height="975" alt="erdplus-3" src="https://github.com/user-attachments/assets/ec97afd0-cc8b-4ec0-af02-2279a1499793" />
 
 ![Workbeanch QuoteAndBuild](https://github.com/user-attachments/assets/850f8169-be62-4e03-9fd7-0ee38017871b)
 
