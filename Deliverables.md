@@ -304,7 +304,8 @@ Click [here](https://youtu.be/eo1MufHEOOg) to watch the video.
 
 <img width="542" height="569" alt="image" src="https://github.com/user-attachments/assets/7f0cd4c4-0229-4e14-afd1-72aaf04ed19d" />
 
-<img width="9958" height="6374" alt="WireFrameFinal" src="https://github.com/user-attachments/assets/092e22c2-ae4e-41ad-8c14-904ede06c246" />
+<img width="917" height="556" alt="image" src="https://github.com/user-attachments/assets/f469024a-6302-42a5-832c-b8162b7261d3" />
+
 
 ## 3. Repository
 https://github.com/Alejoso/Quote-Build
