@@ -290,6 +290,21 @@ Click [here](https://youtu.be/eo1MufHEOOg) to watch the video.
 ![Workbeanch QuoteAndBuild](https://github.com/user-attachments/assets/850f8169-be62-4e03-9fd7-0ee38017871b)
 
 ## 2. Mockups
+<img width="834" height="567" alt="image" src="https://github.com/user-attachments/assets/ae3807d0-d12e-4a59-99cc-2366a6a47fe0" />
+
+<img width="863" height="557" alt="image" src="https://github.com/user-attachments/assets/662451f9-a857-4785-9c34-ffd70a25269a" />
+
+<img width="1230" height="535" alt="image" src="https://github.com/user-attachments/assets/06313fff-154d-42e2-a5ad-bb79e938bf09" />
+
+<img width="740" height="581" alt="image" src="https://github.com/user-attachments/assets/2e2498d3-95f6-44e7-8bf9-25d3b6465ce2" />
+
+<img width="781" height="556" alt="image" src="https://github.com/user-attachments/assets/c6b1ee0f-7ab9-4b6b-85f5-b989884408a8" />
+
+<img width="534" height="559" alt="image" src="https://github.com/user-attachments/assets/803af882-c1a0-4526-89f4-e65f29a4ddc2" />
+
+<img width="542" height="569" alt="image" src="https://github.com/user-attachments/assets/7f0cd4c4-0229-4e14-afd1-72aaf04ed19d" />
+
+<img width="9958" height="6374" alt="WireFrameFinal" src="https://github.com/user-attachments/assets/092e22c2-ae4e-41ad-8c14-904ede06c246" />
 
 ## 3. Repository
 
