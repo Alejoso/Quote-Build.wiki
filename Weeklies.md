@@ -612,14 +612,16 @@ This week, I'll start studying and reading some documentation of the technologie
 
 - What work did you complete last week?
 <br/>
-
+Last week I worked on requirement FR22 (assign start and finals dates to a phase) which I were responsible of. By the other hand I develop some hot fixes that resurfaced while the week passed. For example Initial Planning phase, which basically allows the user to define if an interval is think as a planning or if it actually was execute on the project. Additionally as scrum master, I supported the team on some aspects I could be helpful and oriented the realization of deliverable 2.  
 
 - What difficulties did you face last week?
 <br/>
-
+It was especially difficult to repeatedly remember some tasks to some team members when it was actually recorded and talked on the weekly. 
 
 - What have you planned for this week?
 <br/>
+
+This week I hope to polish details of deliverable 2 along my team, I will lead the weekly as scrum master, and I will help my team with the tasks I can help. Additionally as team member I will work on my own requeriments assigned which are PhaseInterval marked as is_planning, must have end date and add atribute state (completed / no completed) for project. Now these area hot fixes, but they will become on requeriments and I will be in charge of the transformation of these Hot Fixes on requeriments, with the correct format it should have. 
 
 
 </details>
