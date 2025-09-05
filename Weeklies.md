@@ -597,7 +597,96 @@ None for now
 
 - What have you planned for this week?
 
-This week I'll start studying and reading some documentation of the technologies we're using on the Front End so I won't keep being so lost when working with them. I also plan on finishing tha last diagrams needed for the deliverable, and I'll try to finish one of the requirements I have assigned for this sprint.
+This week, I'll start studying and reading some documentation of the technologies we're using on the Front End, so I won't keep being so lost when working with them. I also plan on finishing the last diagrams needed for the deliverable, and I'll try to finish one of the requirements I have assigned for this sprint.
+
+</details>
+
+---
+
+# Weekly 7 2025 09 05
+
+## Team members
+
+<details>
+<summary> Simon Sloan Garcia 💪</summary>
+
+- What work did you complete last week?
+<br/>
+
+
+- What difficulties did you face last week?
+<br/>
+
+
+- What have you planned for this week?
+<br/>
+
+
+</details>
+
+---
+
+<details>
+<summary> Alejandro Tirado 🎯</summary>
+
+- What work did you complete last week?
+
+
+- What difficulties did you face last week? 
+
+None
+
+- What have you planned for this week? 
+
+
+</details>
+
+---
+
+<details>
+<summary> Juan Esteban Trujillo 🏆</summary>
+
+- What work did you complete last week?
+
+
+- What difficulties did you face last week?
+
+
+- What have you planned for this week?
+
+
+</details>
+
+---
+
+<details>
+<summary> Jeronimo Campuzano ⚔️</summary>
+
+- What work did you complete last week?
+
+
+- What difficulties did you face last week?
+
+
+- What have you planned for this week?
+
+
+</details>
+
+---
+
+<details>
+<summary> Andres Perez ⭐</summary>
+
+
+- What work did you complete last week?
+
+
+- What difficulties did you face last week?
+
+
+- What have you planned for this week?
+
 
 </details>
 
