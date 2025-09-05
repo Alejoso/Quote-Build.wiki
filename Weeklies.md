@@ -652,12 +652,15 @@ This week, I have to complete my requirement. Also, I have to record my part of 
 
 - What work did you complete last week?
 
+Last week, I mainly worked on two things. First, on my assigned requirements for this Sprint, which are FR23 and FR24, related to the total durations of both the projects and the phases. In addition, I also worked on several hotfixes that came up. Second, I worked on Delivery 2 by creating the component diagram.
 
 - What difficulties did you face last week?
 
+None, only one observation: to think more carefully about how to implement certain things to make them more efficient, or to think about what to prioritize in order to know how to implement it.
 
 - What have you planned for this week?
 
+For this week I plan to finish Delivery 2 together with my team and start thinking about the requirements assigned for Sprint 3.
 
 </details>
 
