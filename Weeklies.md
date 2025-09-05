@@ -631,6 +631,7 @@ This week, I'll start studying and reading some documentation of the technologie
 
 - What work did you complete last week?
 
+Last week, I made significant advancements on the requirement assigned to me (Creating graphs). Also, Jeronimo and I completed the mockup for the second deliverable. Therefore, I assisted my team with tasks they were having trouble with.
 
 - What difficulties did you face last week? 
 
@@ -638,6 +639,7 @@ None
 
 - What have you planned for this week? 
 
+This week, I have to complete my requirement. Also, I have to record my part of the video. Finally, I need to start developing a new requirement related to creating new materials. 
 
 </details>
 
