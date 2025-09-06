@@ -299,21 +299,22 @@ Click [here](https://youtu.be/eo1MufHEOOg) to watch the video.
 ![SecondPartImageDataModel](https://github.com/user-attachments/assets/186bfbee-8ea5-4788-9cdc-de32fd4c4a88)
 
 ## 2. Mockup
-<img width="834" height="567" alt="image" src="https://github.com/user-attachments/assets/ae3807d0-d12e-4a59-99cc-2366a6a47fe0" />
+<img width="933" height="820" alt="image" src="https://github.com/user-attachments/assets/2c4eb7a1-7e16-4344-b4cb-381b5d4546a6" />
 
-<img width="863" height="557" alt="image" src="https://github.com/user-attachments/assets/662451f9-a857-4785-9c34-ffd70a25269a" />
+<img width="837" height="765" alt="image" src="https://github.com/user-attachments/assets/785643dd-7d38-4e8d-b7fb-d0704bbdf935" />
 
-<img width="1230" height="535" alt="image" src="https://github.com/user-attachments/assets/06313fff-154d-42e2-a5ad-bb79e938bf09" />
+<img width="599" height="813" alt="image" src="https://github.com/user-attachments/assets/789f3d98-e089-46c7-be46-6a95b5685de4" />
 
-<img width="740" height="581" alt="image" src="https://github.com/user-attachments/assets/2e2498d3-95f6-44e7-8bf9-25d3b6465ce2" />
+<img width="906" height="597" alt="image" src="https://github.com/user-attachments/assets/2f1f3e39-dc87-4cdd-a438-24dec775af80" />
 
-<img width="781" height="556" alt="image" src="https://github.com/user-attachments/assets/c6b1ee0f-7ab9-4b6b-85f5-b989884408a8" />
+<img width="1376" height="686" alt="image" src="https://github.com/user-attachments/assets/45d5c4fa-77a1-4cec-8f3a-4eea789107f1" />
+
 
 <img width="534" height="559" alt="image" src="https://github.com/user-attachments/assets/803af882-c1a0-4526-89f4-e65f29a4ddc2" />
 
 <img width="542" height="569" alt="image" src="https://github.com/user-attachments/assets/7f0cd4c4-0229-4e14-afd1-72aaf04ed19d" />
 
-<img width="917" height="556" alt="image" src="https://github.com/user-attachments/assets/f469024a-6302-42a5-832c-b8162b7261d3" />
+<img width="1266" height="794" alt="image" src="https://github.com/user-attachments/assets/2e3b638d-7e30-46e1-993f-e6a131c65111" />
 
 Link for the mockup [Here](https://excalidraw.com/#room=084c85490864ce815010,uqqbXi9CIb6WNMfmowVA8A) (No need to create an account)
 
