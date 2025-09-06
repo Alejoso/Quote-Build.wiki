@@ -307,7 +307,8 @@ Click [here](https://youtu.be/eo1MufHEOOg) to watch the video.
 
 <img width="917" height="556" alt="image" src="https://github.com/user-attachments/assets/f469024a-6302-42a5-832c-b8162b7261d3" />
 
-link for the mockup (Here)[https://excalidraw.com/#room=084c85490864ce815010,uqqbXi9CIb6WNMfmowVA8A]
+link for the mockup [Here](https://excalidraw.com/#room=084c85490864ce815010,uqqbXi9CIb6WNMfmowVA8A)
+
 ## 3. Repository
 
 
