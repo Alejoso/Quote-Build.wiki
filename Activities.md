@@ -112,4 +112,4 @@ Para este diagrama pensamos dos opciones
 
 ![Workbeanch QuoteAndBuild](https://github.com/user-attachments/assets/850f8169-be62-4e03-9fd7-0ee38017871b)
 
-## <strong>Se debe quitar el segundo modelo porque no es consistente con los nombres, además el primer diagrama debe de corregirse el nombre de Materials a Material para ser consistente con Models.py<strong/> 
+<strong>Se debe quitar el segundo modelo porque no es consistente con los nombres, además el primer diagrama debe de corregirse el nombre de Materials a Material para ser consistente con Models.py<strong/> 
