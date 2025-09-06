@@ -691,12 +691,15 @@ I’ll ship a few hotfixes, start detailing and prioritizing Sprint 3 requiremen
 
 
 - What work did you complete last week?
+
 I finished working on both of my requirements assigned to me this sprint, as well as finish tweaking some aspects of my requirements from last sprint. I also finished alongside the team the deliverable 2 (without the video).
 
 - What difficulties did you face last week?
+
 I'm having greater difficulties than I thought on the Front End side of the project, mostly on the Typescript syntax.
 
 - What have you planned for this week?
+
 I'll try and make my requirements more visually appealing, as well as read some more on the technologies we're using on the Front End.
 
 </details>
