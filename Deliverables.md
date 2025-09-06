@@ -287,8 +287,6 @@ Click [here](https://youtu.be/eo1MufHEOOg) to watch the video.
 ### 1.3. Data Model
 <img width="1200" alt="erdplus-5" src="https://github.com/user-attachments/assets/64ccc2e4-32b6-4065-8a7f-3199db45848a" />
 
-![Workbeanch QuoteAndBuild](https://github.com/user-attachments/assets/850f8169-be62-4e03-9fd7-0ee38017871b)
-
 ## 2. Mockups
 <img width="834" height="567" alt="image" src="https://github.com/user-attachments/assets/ae3807d0-d12e-4a59-99cc-2366a6a47fe0" />
 
