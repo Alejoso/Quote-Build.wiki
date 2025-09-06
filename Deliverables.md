@@ -1,5 +1,5 @@
 <details>
-<summary>Deliverable 1: Project definition and Software Requirements Specification</summar>
+<summary>Deliverable 1: Project definition and Software Requirements Specification</summary>
 # Deliverable 1: Project definition and Software Requirements Specification
 ## 1. Introduction
 ### 1.1 Purpose
