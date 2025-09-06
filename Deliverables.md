@@ -290,7 +290,7 @@ Click [here](https://youtu.be/eo1MufHEOOg) to watch the video.
 ![FirstPartImageDataModel](https://github.com/user-attachments/assets/c2087982-e9eb-4202-92f1-edd6b3fe72ad)
 ![SecondPartImageDataModel](https://github.com/user-attachments/assets/186bfbee-8ea5-4788-9cdc-de32fd4c4a88)
 
-## 2. Mockups
+## 2. Mockup
 <img width="834" height="567" alt="image" src="https://github.com/user-attachments/assets/ae3807d0-d12e-4a59-99cc-2366a6a47fe0" />
 
 <img width="863" height="557" alt="image" src="https://github.com/user-attachments/assets/662451f9-a857-4785-9c34-ffd70a25269a" />
@@ -307,7 +307,7 @@ Click [here](https://youtu.be/eo1MufHEOOg) to watch the video.
 
 <img width="917" height="556" alt="image" src="https://github.com/user-attachments/assets/f469024a-6302-42a5-832c-b8162b7261d3" />
 
-link for the mockup [Here](https://excalidraw.com/#room=084c85490864ce815010,uqqbXi9CIb6WNMfmowVA8A)
+Link for the mockup [Here](https://excalidraw.com/#room=084c85490864ce815010,uqqbXi9CIb6WNMfmowVA8A) (No need to create an account)
 
 ## 3. Repository
 
