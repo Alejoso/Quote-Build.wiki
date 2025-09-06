@@ -284,7 +284,7 @@ Click [here](https://youtu.be/eo1MufHEOOg) to watch the video.
 Andrés revisó
 
 ### 1.2. Component Diagram
-<img width="1156" height="975" alt="Diagrama de Componentes drawio (4)" src="https://github.com/user-attachments/assets/c8e9dfa9-031b-4256-ac97-3ccee64fdf58" />
+<img width="1157" alt="Diagrama de Componentes drawio (5)" src="https://github.com/user-attachments/assets/55eb6819-a7e4-40aa-bc9e-cefd1f247896" />
 
 
 
