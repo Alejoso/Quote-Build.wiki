@@ -285,7 +285,10 @@ Click [here](https://youtu.be/eo1MufHEOOg) to watch the video.
 <img width="1156" alt="Diagrama de Componentes drawio (6)" src="https://github.com/user-attachments/assets/62ad06ee-df3a-4cea-ba99-074c65eb84d7" />
 
 ### 1.3. Data Model
-<img width="1200" alt="erdplus-5" src="https://github.com/user-attachments/assets/64ccc2e4-32b6-4065-8a7f-3199db45848a" />
+
+![GeneralImageDataModel](https://github.com/user-attachments/assets/8c690854-4985-4592-aeb3-1be7f9c1d2c4)
+![FirstPartImageDataModel](https://github.com/user-attachments/assets/c2087982-e9eb-4202-92f1-edd6b3fe72ad)
+![SecondPartImageDataModel](https://github.com/user-attachments/assets/186bfbee-8ea5-4788-9cdc-de32fd4c4a88)
 
 ## 2. Mockups
 <img width="834" height="567" alt="image" src="https://github.com/user-attachments/assets/ae3807d0-d12e-4a59-99cc-2366a6a47fe0" />
