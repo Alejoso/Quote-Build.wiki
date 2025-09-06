@@ -290,8 +290,7 @@ Click [here](https://youtu.be/eo1MufHEOOg) to watch the video.
 <img width="1200" alt="Deployment Diagram drawio" src="https://github.com/user-attachments/assets/9e58d8bc-ddb8-41b6-918d-d65a8f6e2151" />
 
 ### 1.2. Component Diagram
-<img width="1191" alt="Diagrama de Componentes drawio (7)" src="https://github.com/user-attachments/assets/0a89885d-f5d4-4bae-a0c2-b20c3424361c" />
-
+<img width="1191" alt="Diagrama de Componentes drawio (8)" src="https://github.com/user-attachments/assets/e37a46b9-3b9f-4105-ac8a-96c853256cb8" />
 
 ### 1.3. Data Model
 
