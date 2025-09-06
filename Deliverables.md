@@ -309,6 +309,8 @@ Click [here](https://youtu.be/eo1MufHEOOg) to watch the video.
 
 <img width="1376" height="686" alt="image" src="https://github.com/user-attachments/assets/45d5c4fa-77a1-4cec-8f3a-4eea789107f1" />
 
+<img width="972" height="764" alt="image" src="https://github.com/user-attachments/assets/f30ef066-eac4-4a76-97e2-a693d4045c43" />
+
 
 <img width="534" height="559" alt="image" src="https://github.com/user-attachments/assets/803af882-c1a0-4526-89f4-e65f29a4ddc2" />
 
