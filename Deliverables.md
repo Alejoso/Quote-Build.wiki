@@ -279,9 +279,7 @@ Click [here](https://youtu.be/eo1MufHEOOg) to watch the video.
 # Deliverable 2: Solution design + Functionality preview
 ## 1. Architecture & Data
 ### 1.1. Deployment Diagram
-<img width="1471" height="701" alt="Deployment Diagram drawio-2" src="https://github.com/user-attachments/assets/8c59a175-b708-490f-a1f4-0dedd3fedba6" />
-
-Andrés revisó
+<img width="2942" height="1704" alt="Deployment Diagram drawio" src="https://github.com/user-attachments/assets/9e58d8bc-ddb8-41b6-918d-d65a8f6e2151" />
 
 ### 1.2. Component Diagram
 <img width="1157" alt="Diagrama de Componentes drawio (5)" src="https://github.com/user-attachments/assets/55eb6819-a7e4-40aa-bc9e-cefd1f247896" />
