@@ -331,7 +331,7 @@ Andrés revisó
 * **Work branches:** `feature/<short-name>` (e.g., `feature/phase-filter`)
 * **Pull Requests:** required into `develop`; at least **1 peer review**; squash & merge. Releases are merged from `develop` → `main`.
 
-## Commit Convention (TL;DR)
+### Commit Convention (TL;DR)
 
 Use short, clear, imperative messages prefixed with a type:
 
@@ -343,7 +343,7 @@ Use short, clear, imperative messages prefixed with a type:
 
 **Example:** `feat: add phase cost pie chart`
 
-## Quick Repo Map
+### Quick Repo Map
 
 ```
 Quote-Build/
