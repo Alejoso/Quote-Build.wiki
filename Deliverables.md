@@ -313,6 +313,48 @@ Andrés revisó
 
 
 ## 3. Repository
-https://github.com/Alejoso/Quote-Build
+
+
+
+### Links
+
+* **Repo:** [https://github.com/Alejoso/Quote-Build](https://github.com/Alejoso/Quote-Build)
+* **Wiki:** [https://github.com/Alejoso/Quote-Build/wiki](https://github.com/Alejoso/Quote-Build/wiki)
+* **PRs:** [https://github.com/Alejoso/Quote-Build/pulls](https://github.com/Alejoso/Quote-Build/pulls)
+* **Issues:** [https://github.com/Alejoso/Quote-Build/issues](https://github.com/Alejoso/Quote-Build/issues)
+* **Actions:** [https://github.com/Alejoso/Quote-Build/actions](https://github.com/Alejoso/Quote-Build/actions)
+
+### Branching & PRs (TL;DR)
+
+* **Default branch:** `main` 
+* **Development branch:** `develop`
+* **Work branches:** `feature/<short-name>` (e.g., `feature/phase-filter`)
+* **Pull Requests:** required into `develop`; at least **1 peer review**; squash & merge. Releases are merged from `develop` → `main`.
+
+## Commit Convention (TL;DR)
+
+Use short, clear, imperative messages prefixed with a type:
+
+* `feat:` new feature
+* `fix:` bug fix
+* `docs:` docs-only change
+* `chore:` tooling/maint
+* `refactor:`, `test:`, `style:`, `ci:` as needed
+
+**Example:** `feat: add phase cost pie chart`
+
+## Quick Repo Map
+
+```
+Quote-Build/
+├── BackEnd/
+│   └── quoteAndBuild/        # Django project (manage.py, apps, settings, urls)
+├── FrontEnd/
+│   └── quoteAndBuild/        # React + TypeScript app (Vite or similar)
+├── requirements.txt          # Python deps
+├── package.json              # Frontend scripts & deps
+├── README.md
+└── LICENSE
+```
 
 ## 4. Video
