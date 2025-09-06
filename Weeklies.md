@@ -692,7 +692,7 @@ I’ll ship a few hotfixes, start detailing and prioritizing Sprint 3 requiremen
 
 - What work did you complete last week?
 
-I finished working on both of my requirements assigned to me this sprint, as well as finish tweaking some aspects of my requirements from last sprint. I also finished alongside the team the deliverable 2 (without the video).
+I finished working on both of my requirements assigned to me this sprint (FR 16 and FR 17), as well as finish tweaking some aspects of my requirements from last sprint (FR 10 - FR 12). I also finished alongside the team the deliverable 2 (without the video).
 
 - What difficulties did you face last week?
 
