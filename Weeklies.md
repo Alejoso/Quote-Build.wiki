@@ -671,11 +671,15 @@ For this week I plan to finish Delivery 2 together with my team and start thinki
 
 - What work did you complete last week?
 
+I completed FR-14 and FR-15, building the data extraction for projects and phases to surface time (start/end, duration) and cost (budget vs. actuals) metrics, added basic validation and normalization so units are consistent, exposed a reusable service for the UI, and created the application wireframe mapping the main views (Projects, Phases, Metrics), navigation, and the placement of time/cost visualizations.
 
 - What difficulties did you face last week?
 
+No major blockers, only minor data inconsistencies appeared during extraction and aggregation
 
 - What have you planned for this week?
+
+I’ll ship a few hotfixes, start detailing and prioritizing Sprint 3 requirements with clear acceptance criteria and dependencies, and prepare Deliverable 2 by scripting, recording, and editing the demo video of the current metrics and wireframe.
 
 
 </details>
