@@ -282,7 +282,7 @@ Click [here](https://youtu.be/eo1MufHEOOg) to watch the video.
 <img width="1200" alt="Deployment Diagram drawio" src="https://github.com/user-attachments/assets/9e58d8bc-ddb8-41b6-918d-d65a8f6e2151" />
 
 ### 1.2. Component Diagram
-<img width="1157" alt="Diagrama de Componentes drawio (5)" src="https://github.com/user-attachments/assets/55eb6819-a7e4-40aa-bc9e-cefd1f247896" />
+<img width="1156" alt="Diagrama de Componentes drawio (6)" src="https://github.com/user-attachments/assets/62ad06ee-df3a-4cea-ba99-074c65eb84d7" />
 
 ### 1.3. Data Model
 <img width="1200" alt="erdplus-5" src="https://github.com/user-attachments/assets/64ccc2e4-32b6-4065-8a7f-3199db45848a" />
