@@ -1,3 +1,5 @@
+<details>
+<summary>Deliverable 1: Project definition and Software Requirements Specification<summary/>
 # Deliverable 1: Project definition and Software Requirements Specification
 ## 1. Introduction
 ### 1.1 Purpose
@@ -275,6 +277,8 @@ No easy way to analyze data in a way to compare providers and historic prices of
 
 ## 4. Video
 Click [here](https://youtu.be/eo1MufHEOOg) to watch the video.
+
+<details/>
 
 # Deliverable 2: Solution design + Functionality preview
 ## 1. Architecture & Data
