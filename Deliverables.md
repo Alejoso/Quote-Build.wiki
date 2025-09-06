@@ -1,5 +1,6 @@
 <details>
 <summary>Deliverable 1: Project definition and Software Requirements Specification</summary>
+
 # Deliverable 1: Project definition and Software Requirements Specification
 ## 1. Introduction
 ### 1.1 Purpose
@@ -280,6 +281,9 @@ Click [here](https://youtu.be/eo1MufHEOOg) to watch the video.
 
 </details>
 
+<details>
+<summary>Deliverable 2: Solution design + Functionality preview</summary>
+
 # Deliverable 2: Solution design + Functionality preview
 ## 1. Architecture & Data
 ### 1.1. Deployment Diagram
@@ -359,3 +363,5 @@ Quote-Build/
 ```
 
 ## 4. Video
+
+</details>
