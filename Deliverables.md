@@ -384,6 +384,8 @@ Quote-Build/
 
 ## 4. Video
 
+https://youtu.be/AyWzze5l8AM
+
 ## 5. Project Management
 https://github.com/Alejoso/Quote-Build/wiki/Weeklies
 </details>
