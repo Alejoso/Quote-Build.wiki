@@ -289,14 +289,31 @@ Click [here](https://youtu.be/eo1MufHEOOg) to watch the video.
 ### 1.1. Deployment Diagram
 <img width="1200" alt="Deployment Diagram drawio-2" src="https://github.com/user-attachments/assets/2878c6dc-9bde-4217-a931-380848c0a7f6" />
 
+**Brief description**
+- Users on PC/mobile access the app via HTTP.
+- The Django project runs on a Linux VM (AWS server).
+- OS tools: Python, TypeScript, pip, git, npm.
+- Project deps from requirements.txt: Django, django-cors-headers, djangorestframework, django-extensions
+- Apps: quote&BuildApp
+- DB: SQLite3.
+- External over HTTP: Bootstrap (UI). 
+
+**Note: This diagram reflects the intention to deploy the project on AWS Server, although it currently runs on a Django Server on localhost.**
+
 ### 1.2. Component Diagram
 <img width="1156" alt="Diagrama de Componentes drawio (9)" src="https://github.com/user-attachments/assets/92867295-b62c-429c-aae8-62123ef4879e" />
+
+**Brief description**
+The component diagram consists of only one component, which is responsible for executing all actions related to reading, creating, deleting, and updating the different models. Also, it manages the creation and interpretation of data, creating graphs. 
 
 ### 1.3. Data Model
 
 ![GeneralImageDataModel](https://github.com/user-attachments/assets/8c690854-4985-4592-aeb3-1be7f9c1d2c4)
 ![FirstPartImageDataModel](https://github.com/user-attachments/assets/c2087982-e9eb-4202-92f1-edd6b3fe72ad)
 ![SecondPartImageDataModel](https://github.com/user-attachments/assets/186bfbee-8ea5-4788-9cdc-de32fd4c4a88)
+
+**Brief description**
+The model defines the main entities of the system, their attributes, and the relationships between them. In simple words, it is designed to support the composition between materials, suppliers, quotes, phases, and projects. This diagram is also thought for relations with clients and workers. (Might be used in the future of the project)
 
 ## 2. Mockup
 <img width="933" height="820" alt="image" src="https://github.com/user-attachments/assets/2c4eb7a1-7e16-4344-b4cb-381b5d4546a6" />
