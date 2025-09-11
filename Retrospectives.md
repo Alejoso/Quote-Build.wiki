@@ -27,12 +27,15 @@ By the end of the first sprint, we successfully accomplished 12/12 requirements
 ## Retrospective 2
 ---
 - What did we do?
-Data Analysys, Panel Django 
+This sprint we worked mainly on the Data Analysis side of the project, getting statistics, calculating values and obtaining metrics using the information of the database and transforming them into graphs and knowledge relevant to the business we are working with.
+
+Besides that we also tackled some other functionalities such as deleting quotes and phases, or updating the status of a quote and the time it took (in case it is completed) or will take (in case it is draft) to be finished. We also developed the ability to add data to the database (Materials, Suppliers, Quotes, Phases and Projects) by using the web application (unlike what we had implemented on the last sprint).
+
+In total we completed 16 functional requirements including some HotFixes that revealed themselves through this sprint when finishing developing some of those said requirements.
 
 - What difficulties did we have?
 
 In general terms, we didn't have difficulties with development. Notwithstanding, in the presentation, it could be a good idea to check the flow of the presentation in a more detailed way before the class. In this way, we would have gotten a better result where the requirements became more understandable for the audience that was listening to us.
-
 
 - What do we plan to do in the next sprint?
 
