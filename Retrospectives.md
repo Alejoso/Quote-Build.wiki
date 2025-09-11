@@ -27,9 +27,14 @@ By the end of the first sprint, we successfully accomplished 12/12 requirements
 ## Retrospective 2
 ---
 - What did we do?
+Data Analysys, Panel Django 
 
 - What difficulties did we have?
 
+Check the presentation before the class
 - What do we plan to do in the next sprint?
+Deployment , finish all requirements 
 
 - What did we do correctly?
+Individual requeriments support by a team that works on the same view. 
+Refactoring the app in order to be clearer and easier to work in development. 
