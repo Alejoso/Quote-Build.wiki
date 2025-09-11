@@ -23,3 +23,13 @@ We dedicated a significant amount of time to the documentation phase, which allo
 Another key milestone was the pitch and requirements presentation. Our team stood out as the only one to deliver the entire presentation in English, ensuring the information was concise, accurate, and well-structured.
 
 By the end of the first sprint, we successfully accomplished 12/12 requirements
+
+## Retrospective 2
+---
+- What did we do?
+
+- What difficulties did we have?
+
+- What do we plan to do in the next sprint?
+
+- What did we do correctly?
