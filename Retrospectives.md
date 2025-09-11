@@ -30,10 +30,11 @@ By the end of the first sprint, we successfully accomplished 12/12 requirements
 Data Analysys, Panel Django 
 
 - What difficulties did we have?
-
-Check the presentation before the class
-- What do we plan to do in the next sprint?
 In general terms, we didn't have difficulties with development. Notwithstanding, in the presentation, I could be a good idea to check the flow of the presentation in a more detailed way before the class. In this way, we would have gotten a better result where the requirements became more understandable for the audience that was listening to us.
+
+
+- What do we plan to do in the next sprint?
+
 
 - What did we do correctly?
 
