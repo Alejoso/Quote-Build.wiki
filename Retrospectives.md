@@ -36,5 +36,4 @@ Check the presentation before the class
 Deployment , finish all requirements 
 
 - What did we do correctly?
-Individual requeriments support by a team that works on the same view. 
-Refactoring the app in order to be clearer and easier to work in development. 
+Together as a team, we supported individual requirements and make mini teams that collaborate on the same view. A key focus was refactoring the app to make it clearer and more organized, this helped simplify the workflow and made development smoother overall.
