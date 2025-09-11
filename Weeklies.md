@@ -736,7 +736,7 @@ This week I hope to polish details of deliverable 2 along my team, I will lead t
 
 - What work did you complete last week?
 
-Last week, I made significant advancements on the requirement assigned to me (Creating graphs). Also, Jeronimo and I completed the mockup for the second deliverable. Therefore, I assisted my team with tasks they were having trouble with.
+Last week, I finished developing the graph-related requirement. Also, I finished implementing a new requirement, which was creating a new material. Lastly, I presented with my team our project in the review and finished deliverable number two.
 
 - What difficulties did you face last week? 
 
@@ -744,7 +744,7 @@ None
 
 - What have you planned for this week? 
 
-This week, I have to complete my requirement. Also, I have to record my part of the video. Finally, I need to start developing a new requirement related to creating new materials. 
+This week, I have to make some minor adjustments to the graph requirement, which focuses on selecting new colors and increasing the size of the fonts.
 
 </details>
 
