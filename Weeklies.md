@@ -706,3 +706,105 @@ I'll try and make my requirements more visually appealing, as well as read some 
 
 ---
 
+# Weekly 8 2025 09 11
+
+## Team members
+
+<details>
+<summary> Simon Sloan Garcia 💪</summary>
+
+- What work did you complete last week?
+<br/>
+Last week I worked on requirement FR22 (assign start and finals dates to a phase) which I were responsible of. By the other hand I develop some hot fixes that resurfaced while the week passed. For example Initial Planning phase, which basically allows the user to define if an interval is think as a planning or if it actually was execute on the project. Additionally as scrum master, I supported the team on some aspects I could be helpful and oriented the realization of deliverable 2.  
+
+- What difficulties did you face last week?
+<br/>
+It was especially difficult to repeatedly remember some tasks to some team members when it was actually recorded and talked on the weekly. 
+
+- What have you planned for this week?
+<br/>
+
+This week I hope to polish details of deliverable 2 along my team, I will lead the weekly as scrum master, and I will help my team with the tasks I can help. Additionally as team member I will work on my own requeriments assigned which are PhaseInterval marked as is_planning, must have end date and add atribute state (completed / no completed) for project. Now these area hot fixes, but they will become on requeriments and I will be in charge of the transformation of these Hot Fixes on requeriments, with the correct format it should have. 
+
+
+</details>
+
+---
+
+<details>
+<summary> Alejandro Tirado 🎯</summary>
+
+- What work did you complete last week?
+
+Last week, I made significant advancements on the requirement assigned to me (Creating graphs). Also, Jeronimo and I completed the mockup for the second deliverable. Therefore, I assisted my team with tasks they were having trouble with.
+
+- What difficulties did you face last week? 
+
+None
+
+- What have you planned for this week? 
+
+This week, I have to complete my requirement. Also, I have to record my part of the video. Finally, I need to start developing a new requirement related to creating new materials. 
+
+</details>
+
+---
+
+<details>
+<summary> Juan Esteban Trujillo 🏆</summary>
+
+- What work did you complete last week?
+
+Last week, I mainly worked on two things. First, on my assigned requirements for this Sprint, which are FR23 and FR24, related to the total durations of both the projects and the phases. In addition, I also worked on several hotfixes that came up. Second, I worked on Delivery 2 by creating the component diagram.
+
+- What difficulties did you face last week?
+
+None, only one observation: to think more carefully about how to implement certain things to make them more efficient, or to think about what to prioritize in order to know how to implement it.
+
+- What have you planned for this week?
+
+For this week I plan to finish Delivery 2 together with my team and start thinking about the requirements assigned for Sprint 3.
+
+</details>
+
+---
+
+<details>
+<summary> Jeronimo Campuzano ⚔️</summary>
+
+- What work did you complete last week?
+
+I completed FR-14 and FR-15, building the data extraction for projects and phases to surface time (start/end, duration) and cost (budget vs. actuals) metrics, added basic validation and normalization so units are consistent, exposed a reusable service for the UI, and created the application wireframe mapping the main views (Projects, Phases, Metrics), navigation, and the placement of time/cost visualizations.
+
+- What difficulties did you face last week?
+
+No major blockers, only minor data inconsistencies appeared during extraction and aggregation
+
+- What have you planned for this week?
+
+I’ll ship a few hotfixes, start detailing and prioritizing Sprint 3 requirements with clear acceptance criteria and dependencies, and prepare Deliverable 2 by scripting, recording, and editing the demo video of the current metrics and wireframe.
+
+
+</details>
+
+---
+
+<details>
+<summary> Andres Perez ⭐</summary>
+
+
+- What work did you complete last week?
+
+I finished working on both of my requirements assigned to me this sprint (FR 16 and FR 17), as well as finish tweaking some aspects of my requirements from last sprint (FR 10 - FR 12). I also finished alongside the team the deliverable 2 (without the video).
+
+- What difficulties did you face last week?
+
+I'm having greater difficulties than I thought on the Front End side of the project, mostly on the Typescript syntax.
+
+- What have you planned for this week?
+
+I'll try and make my requirements more visually appealing, as well as read some more on the technologies we're using on the Front End.
+
+</details>
+
+
