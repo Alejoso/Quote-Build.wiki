@@ -27,6 +27,7 @@ By the end of the first sprint, we successfully accomplished 12/12 requirements
 ## Retrospective 2
 ---
 - What did we do?
+
 This sprint we worked mainly on the Data Analysis side of the project, getting statistics, calculating values and obtaining metrics using the information of the database and transforming them into graphs and knowledge relevant to the business we are working with.
 
 Besides that we also tackled some other functionalities such as deleting quotes and phases, or updating the status of a quote and the time it took (in case it is completed) or will take (in case it is draft) to be finished. We also developed the ability to add data to the database (Materials, Suppliers, Quotes, Phases and Projects) by using the web application (unlike what we had implemented on the last sprint).
