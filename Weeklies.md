@@ -715,16 +715,16 @@ I'll try and make my requirements more visually appealing, as well as read some 
 
 - What work did you complete last week?
 <br/>
-Last week I worked on requirement FR22 (assign start and finals dates to a phase) which I were responsible of. By the other hand I develop some hot fixes that resurfaced while the week passed. For example Initial Planning phase, which basically allows the user to define if an interval is think as a planning or if it actually was execute on the project. Additionally as scrum master, I supported the team on some aspects I could be helpful and oriented the realization of deliverable 2.  
+Last week I focused especially on HotFix PhaseInterval marked as is_planning, must have end date and HotFix PhaseInterval marked as is_planning, must have end date. Additionally, as scrum master I supported my team on some tasks each member have assigned. By the other way around, I worked on general tasks of coordination of the team, such as meetings to check details on the development and presentation this week we will have. 
 
 - What difficulties did you face last week?
 <br/>
-It was especially difficult to repeatedly remember some tasks to some team members when it was actually recorded and talked on the weekly. 
+None 
 
 - What have you planned for this week?
 <br/>
+According with suggestions given by the professor I will separate functions that are mixed in the same button. For example, in case of FR22 (Assign start and end date to phases intervals), I would modify the "agregar/editar intervalo", in order to have 2 buttons for each functionality. I will also spell-check the printed text on the client side to build trust in the application.
 
-This week I hope to polish details of deliverable 2 along my team, I will lead the weekly as scrum master, and I will help my team with the tasks I can help. Additionally as team member I will work on my own requeriments assigned which are PhaseInterval marked as is_planning, must have end date and add atribute state (completed / no completed) for project. Now these area hot fixes, but they will become on requeriments and I will be in charge of the transformation of these Hot Fixes on requeriments, with the correct format it should have. 
 
 
 </details>
