@@ -795,15 +795,15 @@ This week, I plan to focus on developing the requirements for Sprint 3. I’ll a
 
 - What work did you complete last week?
 
-I finished working on both of my requirements assigned to me this sprint (FR 16 and FR 17), as well as finish tweaking some aspects of my requirements from last sprint (FR 10 - FR 12). I also finished alongside the team the deliverable 2 (without the video).
+I finished working on the requirement assigned to me for Sprint 3 and prepared my part for the Sprint 2 review, as well as fixing some minor bugs with the other requirements from Sprint 1.
 
 - What difficulties did you face last week?
 
-I'm having greater difficulties than I thought on the Front End side of the project, mostly on the Typescript syntax.
+A little bit with time management this last week.
 
 - What have you planned for this week?
 
-I'll try and make my requirements more visually appealing, as well as read some more on the technologies we're using on the Front End.
+This week, I plan to focus on developing the other requirements I have for Sprint 3. I’ll also try and learn as much as I can about how to do the deployment of the app.
 
 </details>
 
