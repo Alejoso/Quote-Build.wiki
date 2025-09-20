@@ -838,7 +838,7 @@ For this week, I have planned to work on the requirement assigned by the Scrum m
 
 - What work did you complete last week?
 
-Last week, I finished developing the graph-related requirement. Also, I finished implementing a new requirement, which was creating a new material. Lastly, I presented with my team our project in the review and finished deliverable number two.
+Last week, I implemented the recommendations the teacher provided during the project review, adjusting the colors and font size of the graphs. Also, we did the sprint planning, which is going to be a little more relaxed than the last sprint, because we have already advanced a lot on the previous sprint. 
 
 - What difficulties did you face last week? 
 
@@ -846,7 +846,7 @@ None
 
 - What have you planned for this week? 
 
-This week, I have to make some minor adjustments to the graph requirement, which focuses on selecting new colors and increasing the size of the fonts.
+This week, I am going to work on the requirement assigned by the Scrum master, which is the FR34, that corresponds to fetching materials related to a specific provider. 
 
 </details>
 
