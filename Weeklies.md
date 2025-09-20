@@ -877,17 +877,18 @@ For this week I plan to finish Delivery 2 together with my team and start thinki
 
 - What work did you complete last week?
 
-I
+I assumed the Scrum Master role, led the sprint planning, and focused on finishing requirements while emphasizing AWS deployment and running the app with Docker.
 
 - What difficulties did you face last week?
 
-
+None
 
 - What have you planned for this week?
 
-
+Begin FR36: build dynamic graphs of material costs by provider, with clear labels and filters (including location) to support supplier comparison.
 
 </details>
+
 
 ---
 
