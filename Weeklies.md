@@ -875,15 +875,14 @@ For this week I plan to finish Delivery 2 together with my team and start thinki
 
 - What work did you complete last week?
 
-I prepared the pitch for this review, applied hotfixes related to FR 14–15, and developed FR 18–19 to display projects with “Completed” and “In Progress” statuses.
+I
 
 - What difficulties did you face last week?
 
-None.
+
 
 - What have you planned for this week?
 
-This week, I plan to focus on developing the requirements for Sprint 3. I’ll also coordinate with the team to clarify the deployment strategy for the application.
 
 
 </details>
