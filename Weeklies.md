@@ -825,7 +825,7 @@ None
 
 - What have you planned for this week?
 <br/>
-For this week, I have planned to work on the requirement assigned by the Scrum master, which is FR 33, corresponding to fetch all providers. Adionality I will support my teams on the aspects I can be helpful. 
+For this week, I have planned to work on the requirement assigned by the Scrum master, which is FR 33, corresponding to fetch all providers. Adionality, I will support my team in the aspects where I can be helpful. 
 
 
 
