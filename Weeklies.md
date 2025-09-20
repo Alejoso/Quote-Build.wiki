@@ -897,14 +897,14 @@ Begin FR36: build dynamic graphs of material costs by provider, with clear label
 
 - What work did you complete last week?
 
-I finished working on the requirement assigned to me for Sprint 3 and prepared my part for the Sprint 2 review, as well as fixing some minor bugs with the other requirements from Sprint 1.
+I fixed some mistakes on the implementations of my the requirements assigned to me on past sprints, checked for spelling mistakes in them and studied a bit more about the handling of the Front End (it was still giving me some trouble)
 
 - What difficulties did you face last week?
 
-A little bit with time management this last week.
+None
 
 - What have you planned for this week?
 
-This week, I plan to focus on developing the other requirements I have for Sprint 3. I’ll also try and learn as much as I can about how to do the deployment of the app.
+I will start development of the FR25: Be able to filter materials, as well as start studying about AWS deployment.
 
 </details>
