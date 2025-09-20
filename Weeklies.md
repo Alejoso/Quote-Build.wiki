@@ -807,4 +807,103 @@ This week, I plan to focus on developing the other requirements I have for Sprin
 
 </details>
 
+# Weekly 9 2025 09 19
 
+## Team members
+
+<details>
+<summary> Simon Sloan Garcia 💪</summary>
+
+- What work did you complete last week?
+<br/>
+Last week I focused especially on HotFix PhaseInterval marked as is_planning, must have end date and HotFix PhaseInterval marked as is_planning, must have end date. Additionally, as scrum master I supported my team on some tasks each member have assigned. By the other way around, I worked on general tasks of coordination of the team, such as meetings to check details on the development and presentation this week we will have. 
+
+- What difficulties did you face last week?
+<br/>
+None 
+
+- What have you planned for this week?
+<br/>
+According with suggestions given by the professor I will separate functions that are mixed in the same button. For example, in case of FR22 (Assign start and end date to phases intervals), I would modify the "agregar/editar intervalo", in order to have 2 buttons for each functionality. I will also spell-check the printed text on the client side to build trust in the application.
+
+
+
+</details>
+
+---
+
+<details>
+<summary> Alejandro Tirado 🎯</summary>
+
+- What work did you complete last week?
+
+Last week, I finished developing the graph-related requirement. Also, I finished implementing a new requirement, which was creating a new material. Lastly, I presented with my team our project in the review and finished deliverable number two.
+
+- What difficulties did you face last week? 
+
+None
+
+- What have you planned for this week? 
+
+This week, I have to make some minor adjustments to the graph requirement, which focuses on selecting new colors and increasing the size of the fonts.
+
+</details>
+
+---
+
+<details>
+<summary> Juan Esteban Trujillo 🏆</summary>
+
+- What work did you complete last week?
+
+Last week, I mainly worked on two things. First, on my assigned requirements for this Sprint, which are FR23 and FR24, related to the total durations of both the projects and the phases. In addition, I also worked on several hotfixes that came up. Second, I worked on Delivery 2 by creating the component diagram.
+
+- What difficulties did you face last week?
+
+None, only one observation: to think more carefully about how to implement certain things to make them more efficient, or to think about what to prioritize in order to know how to implement it.
+
+- What have you planned for this week?
+
+For this week I plan to finish Delivery 2 together with my team and start thinking about the requirements assigned for Sprint 3.
+
+</details>
+
+---
+
+<details>
+<summary> Jeronimo Campuzano ⚔️</summary>
+
+- What work did you complete last week?
+
+I prepared the pitch for this review, applied hotfixes related to FR 14–15, and developed FR 18–19 to display projects with “Completed” and “In Progress” statuses.
+
+- What difficulties did you face last week?
+
+None.
+
+- What have you planned for this week?
+
+This week, I plan to focus on developing the requirements for Sprint 3. I’ll also coordinate with the team to clarify the deployment strategy for the application.
+
+
+</details>
+
+---
+
+<details>
+<summary> Andres Perez ⭐</summary>
+
+
+- What work did you complete last week?
+
+I finished working on the requirement assigned to me for Sprint 3 and prepared my part for the Sprint 2 review, as well as fixing some minor bugs with the other requirements from Sprint 1.
+
+- What difficulties did you face last week?
+
+A little bit with time management this last week.
+
+- What have you planned for this week?
+
+This week, I plan to focus on developing the other requirements I have for Sprint 3. I’ll also try and learn as much as I can about how to do the deployment of the app.
+
+</details>
