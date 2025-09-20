@@ -816,7 +816,9 @@ This week, I plan to focus on developing the other requirements I have for Sprin
 
 - What work did you complete last week?
 <br/>
-Last week I focused especially on HotFix PhaseInterval marked as is_planning, must have end date and HotFix PhaseInterval marked as is_planning, must have end date. Additionally, as scrum master I supported my team on some tasks each member have assigned. By the other way around, I worked on general tasks of coordination of the team, such as meetings to check details on the development and presentation this week we will have. 
+Last week, I separated the functionality of "Agregar / Editar intervalo " into two different buttons that allow the user to have a better experience using the app. Additionally, I corrected some words that were badly written and reduced the credibility of the project. 
+What difficulties did you face last week?
+
 
 - What difficulties did you face last week?
 <br/>
@@ -824,7 +826,7 @@ None
 
 - What have you planned for this week?
 <br/>
-According with suggestions given by the professor I will separate functions that are mixed in the same button. For example, in case of FR22 (Assign start and end date to phases intervals), I would modify the "agregar/editar intervalo", in order to have 2 buttons for each functionality. I will also spell-check the printed text on the client side to build trust in the application.
+For this week, I have planned to work on the requirement assigned by the Scrum master, which is FR 33, corresponding to fetch all providers. Adionality I will support my teams on the aspects I can be helpful. 
 
 
 
