@@ -857,15 +857,15 @@ This week, I am going to work on the requirement assigned by the Scrum master, w
 
 - What work did you complete last week?
 
-Last week, I mainly worked on two things. First, on my assigned requirements for this Sprint, which are FR23 and FR24, related to the total durations of both the projects and the phases. In addition, I also worked on several hotfixes that came up. Second, I worked on Delivery 2 by creating the component diagram.
+Last week, I worked on correcting both spelling and functional errors based on the feedback from the previous sprint. These fixes helped improve the quality and ensure better alignment with the project requirements.
 
 - What difficulties did you face last week?
 
-None, only one observation: to think more carefully about how to implement certain things to make them more efficient, or to think about what to prioritize in order to know how to implement it.
+None
 
 - What have you planned for this week?
 
-For this week I plan to finish Delivery 2 together with my team and start thinking about the requirements assigned for Sprint 3.
+This week, I will focus on requirement 27 (Fetch materials that correspond to the current phase). In addition, I plan to do some research on cloud deployment, particularly using AWS, to prepare for future implementation needs.
 
 </details>
 
