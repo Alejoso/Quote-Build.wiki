@@ -817,7 +817,6 @@ This week, I plan to focus on developing the other requirements I have for Sprin
 - What work did you complete last week?
 <br/>
 Last week, I separated the functionality of "Agregar / Editar intervalo " into two different buttons that allow the user to have a better experience using the app. Additionally, I corrected some words that were badly written and reduced the credibility of the project. 
-What difficulties did you face last week?
 
 
 - What difficulties did you face last week?
