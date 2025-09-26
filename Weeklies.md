@@ -943,7 +943,7 @@ asks for. Additionally, I would support my team on the tasks I can be helpful.
 
 - What work did you complete last week?
 
-Last week, I implemented the recommendations the teacher provided during the project review, adjusting the colors and font size of the graphs. Also, we did the sprint planning, which is going to be a little more relaxed than the last sprint, because we have already advanced a lot on the previous sprint. 
+This week, I started working on the requirement assigned by the Scrum master, which is the FR34, that corresponds to fetching materials related to a specific provider. 
 
 - What difficulties did you face last week? 
 
@@ -951,7 +951,7 @@ None
 
 - What have you planned for this week? 
 
-This week, I am going to work on the requirement assigned by the Scrum master, which is the FR34, that corresponds to fetching materials related to a specific provider. 
+This week, I am going to continue working on the requirement. Also, I am going to work together with Simon on the second part of the deliverable, creating the slogan. Finally, I am going to help my team check the diagrams we already have, looking to see if they are ok or making some changes. 
 
 </details>
 
