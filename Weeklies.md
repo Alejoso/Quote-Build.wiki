@@ -978,7 +978,8 @@ This week, I will focus on requirement 27 (Fetch materials that correspond to th
 
 - What work did you complete last week?
 
-I assumed the Scrum Master role, led the sprint planning, and focused on finishing requirements while emphasizing AWS deployment and running the app with Docker.
+I completed the work for Derivable 3 and began FR36: building dynamic graphs of material costs by provider, with clear labels and filters (including location) to support supplier comparison.
+
 
 - What difficulties did you face last week?
 
@@ -986,7 +987,7 @@ None
 
 - What have you planned for this week?
 
-Begin FR36: build dynamic graphs of material costs by provider, with clear labels and filters (including location) to support supplier comparison.
+I plan to start the Sprint 3 video and finish the requirements for this sprint.
 
 </details>
 
