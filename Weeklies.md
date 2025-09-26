@@ -807,7 +807,7 @@ This week, I plan to focus on developing the other requirements I have for Sprin
 
 </details>
 
-# Weekly 10 2025 09 26
+# Weekly 9 2025 09 19
 
 ## Team members
 
@@ -909,7 +909,7 @@ I will start development of the FR25: Be able to filter materials, as well as st
 
 </details>
 
-# Weekly 9 2025 09 19
+# Weekly 10 2025 09 26
 
 ## Team members
 
