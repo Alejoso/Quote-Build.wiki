@@ -918,7 +918,7 @@ I will start development of the FR25: Be able to filter materials, as well as st
 
 - What work did you complete last week?
 <br/>
-Last week, I focused mainly on the completion of the requirement, which was FR33 Fetch all providers (It was the requirement assigned to me by the scrum master) . For this sprint, and in general terms, it covers filters to search for providers by their various properties.  On the other hand, I collaborate with some team members on its own requirements. 
+Last week, I focused mainly on the completion of the requirement, which was FR33 Fetch all providers (It was the requirement assigned to me by the scrum master for this sprint) , and in general terms, it covers filters to search for providers by their various properties.  On the other hand, I collaborate with some team members on its own requirements. 
 
 
 - What difficulties did you face last week?
