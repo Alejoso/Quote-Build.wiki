@@ -807,6 +807,108 @@ This week, I plan to focus on developing the other requirements I have for Sprin
 
 </details>
 
+# Weekly 10 2025 09 26
+
+## Team members
+
+<details>
+<summary> Simon Sloan Garcia 💪</summary>
+
+- What work did you complete last week?
+<br/>
+Last week, I separated the functionality of "Agregar / Editar intervalo " into two different buttons that allow the user to have a better experience using the app. Additionally, I corrected some words that were badly written and reduced the credibility of the project. 
+
+
+- What difficulties did you face last week?
+<br/>
+None 
+
+- What have you planned for this week?
+<br/>
+For this week, I have planned to work on the requirement assigned by the Scrum master, which is FR 33, corresponding to fetch all providers. Adionality, I will support my team in the aspects where I can be helpful. 
+
+
+
+</details>
+
+---
+
+<details>
+<summary> Alejandro Tirado 🎯</summary>
+
+- What work did you complete last week?
+
+Last week, I implemented the recommendations the teacher provided during the project review, adjusting the colors and font size of the graphs. Also, we did the sprint planning, which is going to be a little more relaxed than the last sprint, because we have already advanced a lot on the previous sprint. 
+
+- What difficulties did you face last week? 
+
+None
+
+- What have you planned for this week? 
+
+This week, I am going to work on the requirement assigned by the Scrum master, which is the FR34, that corresponds to fetching materials related to a specific provider. 
+
+</details>
+
+---
+
+<details>
+<summary> Juan Esteban Trujillo 🏆</summary>
+
+- What work did you complete last week?
+
+Last week, I worked on correcting both spelling and functional errors based on the feedback from the previous sprint. These fixes helped improve the quality and ensure better alignment with the project requirements.
+
+- What difficulties did you face last week?
+
+None
+
+- What have you planned for this week?
+
+This week, I will focus on requirement 27 (Fetch materials that correspond to the current phase). In addition, I plan to do some research on cloud deployment, particularly using AWS, to prepare for future implementation needs.
+
+</details>
+
+---
+
+<details>
+<summary> Jeronimo Campuzano ⚔️</summary>
+
+- What work did you complete last week?
+
+I assumed the Scrum Master role, led the sprint planning, and focused on finishing requirements while emphasizing AWS deployment and running the app with Docker.
+
+- What difficulties did you face last week?
+
+None
+
+- What have you planned for this week?
+
+Begin FR36: build dynamic graphs of material costs by provider, with clear labels and filters (including location) to support supplier comparison.
+
+</details>
+
+
+---
+
+<details>
+<summary> Andres Perez ⭐</summary>
+
+
+- What work did you complete last week?
+
+I fixed some mistakes on the implementations of my the requirements assigned to me on past sprints, checked for spelling mistakes in them and studied a bit more about the handling of the Front End (it was still giving me some trouble)
+
+- What difficulties did you face last week?
+
+None
+
+- What have you planned for this week?
+
+I will start development of the FR25: Be able to filter materials, as well as start studying about AWS deployment.
+
+</details>
+
 # Weekly 9 2025 09 19
 
 ## Team members
