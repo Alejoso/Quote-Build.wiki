@@ -918,7 +918,7 @@ I will start development of the FR25: Be able to filter materials, as well as st
 
 - What work did you complete last week?
 <br/>
-Last week, I separated the functionality of "Agregar / Editar intervalo " into two different buttons that allow the user to have a better experience using the app. Additionally, I corrected some words that were badly written and reduced the credibility of the project. 
+Last week, I focused mainly on the completion of the requirement, which was FR33 Fetch all providers (It was the requirement assigned to me by the scrum master) . For this sprint, and in general terms, it covers filters to search for providers by their various properties.  On the other hand, I collaborate with some team members on its own requirements. 
 
 
 - What difficulties did you face last week?
@@ -927,7 +927,10 @@ None
 
 - What have you planned for this week?
 <br/>
-For this week, I have planned to work on the requirement assigned by the Scrum master, which is FR 33, corresponding to fetch all providers. Adionality, I will support my team in the aspects where I can be helpful. 
+For this week, I have planned to work alongside Alejandro Tirado on Section 2 
+of Deliverable 3, which discusses brand identity. In this way, we would 
+register information to start the creation of the slogan and other stuff that the section
+asks for. Additionally, I would support my team on the tasks I can be helpful. 
 
 
 
