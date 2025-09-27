@@ -1003,7 +1003,7 @@ I plan to start the Sprint 3 video and finish the requirements for this sprint.
 
 - What work did you complete last week?
 
-I fixed some mistakes on the implementations of my the requirements assigned to me on past sprints, checked for spelling mistakes in them and studied a bit more about the handling of the Front End (it was still giving me some trouble)
+Last week I continued with the requirement assigned to me by the Scrum Master, and began reading a bit about AWS deployment.
 
 - What difficulties did you face last week?
 
@@ -1011,6 +1011,6 @@ None
 
 - What have you planned for this week?
 
-I will start development of the FR25: Be able to filter materials, as well as start studying about AWS deployment.
+I'll continue looking for spelling mistakes and try to move around some of the components of the app according to what we saw in class
 
 </details>
