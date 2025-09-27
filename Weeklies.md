@@ -962,7 +962,7 @@ This week, I am going to continue working on the requirement. Also, I am going t
 
 - What work did you complete last week?
 
-Last week, I worked on correcting both spelling and functional errors based on the feedback from the previous sprint. These fixes helped improve the quality and ensure better alignment with the project requirements.
+Last week, I began implementing the assigned requirement, FR27, which involves fetching the materials corresponding to the current phase.
 
 - What difficulties did you face last week?
 
@@ -970,7 +970,7 @@ None
 
 - What have you planned for this week?
 
-This week, I will focus on requirement 27 (Fetch materials that correspond to the current phase). In addition, I plan to do some research on cloud deployment, particularly using AWS, to prepare for future implementation needs.
+This week, I plan to complete the requirement. Additionally, together with Andrés, we will restructure the README so that anyone who wants to test the project can do so by simply following the instructions step by step, without needing to figure things out on their own. The goal is to make it as straightforward and literal as possible.
 
 </details>
 
