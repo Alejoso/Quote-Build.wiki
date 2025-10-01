@@ -396,7 +396,6 @@ https://github.com/Alejoso/Quote-Build/wiki/Weeklies
 
 
 <summary>Deliverable 3: MVP</summary>
-
 # Deliverable 3: MVP
 ## 1. Architecture & Data
 ### 1.1. Deployment Diagram
