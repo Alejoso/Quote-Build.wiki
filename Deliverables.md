@@ -433,15 +433,24 @@ The model defines the main entities of the system, their attributes, and the rel
 
 ### Logo
 
+<img width="156" height="94" alt="image" src="https://github.com/user-attachments/assets/eed0e1ef-2916-479f-a059-13b865a4024e" />
+
 
 ### Slogan
 
+"COTIZA CON RAZON, CONSTRUYE CON VISION"
 
 ###  Color palette
+
+<img width="1103" height="309" alt="image" src="https://github.com/user-attachments/assets/f446ab8c-73ce-4bd5-b584-a4d377ca5785" />
+
 
 
 
 ### Main Interfaces
+
+<img width="1600" height="825" alt="image" src="https://github.com/user-attachments/assets/b0df9235-5181-4889-a2b4-50ccd7cb9240" />
+
 
 ## 3. Repository
 
