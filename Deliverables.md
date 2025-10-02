@@ -401,7 +401,7 @@ https://github.com/Alejoso/Quote-Build/wiki/Weeklies
 # Deliverable 3: MVP
 ## 1. Architecture & Data
 ### 1.1. Deployment Diagram
-<img width="1200" alt="Deployment Diagram drawio-2" src="https://github.com/user-attachments/assets/2878c6dc-9bde-4217-a931-380848c0a7f6" />
+<img width="1200" alt="Deployment Diagram drawio (1)" src="https://github.com/user-attachments/assets/47c6773a-309f-4a8e-b67b-ac97c4b3d22c" />
 
 **Brief description**
 - Users on PC/mobile access the app via HTTP.
