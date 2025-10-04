@@ -1089,7 +1089,7 @@ This week, I plan to complete the requirement. Additionally, together with Andr√
 
 - What work did you complete last week?
 
-I completed the work for Derivable 3 and began FR36: building dynamic graphs of material costs by provider, with clear labels and filters (including location) to support supplier comparison.
+I developed the final hotfixes for the projects, focusing mainly on UI and UX improvements based on the feedback provided by the MetroVerso team.
 
 
 - What difficulties did you face last week?
@@ -1098,7 +1098,7 @@ None
 
 - What have you planned for this week?
 
-I plan to start the Sprint 3 video and finish the requirements for this sprint.
+I plan to finish developing Deliverable 3, record my requirements, and edit the presentation video.
 
 </details>
 
