@@ -1024,21 +1024,24 @@ I'll continue looking for spelling mistakes and try to move around some of the c
 <details>
 <summary> Simon Sloan Garcia 💪</summary>
 
-- What work did you complete last week?
-<br/>
-Last week, I focused mainly on the completion of the requirement, which was FR33 Fetch all providers (It was the requirement assigned to me by the scrum master for this sprint) , and in general terms, it covers filters to search for providers by their various properties.  On the other hand, I collaborate with some team members on its own requirements. 
+--- 
+What work did you complete last week?
 
-
-- What difficulties did you face last week?
+Last week I worked alongside Alejandro Tirado Ramirez on the section 2 of deliverable 3 , 
+which talks about brand identity. In this context, we formalized the logo of the web application
+, define the color palette, the slogan and other important stuff for this section 2 of deliverable.  
 <br/>
+What difficulties did you face last week?
+
 None 
-
-- What have you planned for this week?
 <br/>
-For this week, I have planned to work alongside Alejandro Tirado on Section 2 
-of Deliverable 3, which discusses brand identity. In this way, we would 
-register information to start the creation of the slogan and other stuff that the section
-asks for. Additionally, I would support my team on the tasks I can be helpful. 
+What have you planned for this week?
+
+For this week, I have planned to work on the record of the pitch for the section 4 
+of deliverable 3,  the recording of the implementation of FR33 "Fetch all providers" and 
+the recording of the video of the use of a real user for the app (in this case a worker from 
+OCIRAGA). Additionally, I would support my team on the tasks I can be helpful.
+<br/>
 
 
 
