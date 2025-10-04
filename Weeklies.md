@@ -1108,10 +1108,9 @@ I plan to finish developing Deliverable 3, record my requirements, and edit the 
 <details>
 <summary> Andres Perez ⭐</summary>
 
-
 - What work did you complete last week?
 
-Last week I continued with the requirement assigned to me by the Scrum Master, and began reading a bit about AWS deployment.
+Last week I finished working on the requirement assigned to me by the Scrum Master, as well as continued working on some aspects of Deliverable 3, and also helped Juan with the README
 
 - What difficulties did you face last week?
 
@@ -1119,7 +1118,7 @@ None
 
 - What have you planned for this week?
 
-I'll continue looking for spelling mistakes and try to move around some of the components of the app according to what we saw in class
+I'll try and finish the Deliverable 3, and also start working on the video
 
 </details>
 
