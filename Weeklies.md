@@ -1014,3 +1014,112 @@ None
 I'll continue looking for spelling mistakes and try to move around some of the components of the app according to what we saw in class
 
 </details>
+
+
+
+# Weekly 11 2025 10 3
+
+## Team members
+
+<details>
+<summary> Simon Sloan Garcia 💪</summary>
+
+- What work did you complete last week?
+<br/>
+Last week, I focused mainly on the completion of the requirement, which was FR33 Fetch all providers (It was the requirement assigned to me by the scrum master for this sprint) , and in general terms, it covers filters to search for providers by their various properties.  On the other hand, I collaborate with some team members on its own requirements. 
+
+
+- What difficulties did you face last week?
+<br/>
+None 
+
+- What have you planned for this week?
+<br/>
+For this week, I have planned to work alongside Alejandro Tirado on Section 2 
+of Deliverable 3, which discusses brand identity. In this way, we would 
+register information to start the creation of the slogan and other stuff that the section
+asks for. Additionally, I would support my team on the tasks I can be helpful. 
+
+
+
+</details>
+
+---
+
+<details>
+<summary> Alejandro Tirado 🎯</summary>
+
+- What work did you complete last week?
+
+This week, I started working on the requirement assigned by the Scrum master, which is the FR34, that corresponds to fetching materials related to a specific provider. 
+
+- What difficulties did you face last week? 
+
+None
+
+- What have you planned for this week? 
+
+This week, I am going to continue working on the requirement. Also, I am going to work together with Simon on the second part of the deliverable, creating the slogan. Finally, I am going to help my team check the diagrams we already have, looking to see if they are ok or making some changes. 
+
+</details>
+
+---
+
+<details>
+<summary> Juan Esteban Trujillo 🏆</summary>
+
+- What work did you complete last week?
+
+Last week, I began implementing the assigned requirement, FR27, which involves fetching the materials corresponding to the current phase.
+
+- What difficulties did you face last week?
+
+None
+
+- What have you planned for this week?
+
+This week, I plan to complete the requirement. Additionally, together with Andrés, we will restructure the README so that anyone who wants to test the project can do so by simply following the instructions step by step, without needing to figure things out on their own. The goal is to make it as straightforward and literal as possible.
+
+</details>
+
+---
+
+<details>
+<summary> Jeronimo Campuzano ⚔️</summary>
+
+- What work did you complete last week?
+
+I completed the work for Derivable 3 and began FR36: building dynamic graphs of material costs by provider, with clear labels and filters (including location) to support supplier comparison.
+
+
+- What difficulties did you face last week?
+
+None
+
+- What have you planned for this week?
+
+I plan to start the Sprint 3 video and finish the requirements for this sprint.
+
+</details>
+
+
+---
+
+<details>
+<summary> Andres Perez ⭐</summary>
+
+
+- What work did you complete last week?
+
+Last week I continued with the requirement assigned to me by the Scrum Master, and began reading a bit about AWS deployment.
+
+- What difficulties did you face last week?
+
+None
+
+- What have you planned for this week?
+
+I'll continue looking for spelling mistakes and try to move around some of the components of the app according to what we saw in class
+
+</details>
+
