@@ -1061,6 +1061,7 @@ This week, I completed the work assigned by the Scrum Master, which involved FR3
 None
 
 - What have you planned for this week? 
+
 This week, I will be focusing on recording the video for the third deliverable. 
 
 </details>
