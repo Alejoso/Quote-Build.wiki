@@ -1073,7 +1073,7 @@ This week, I will be focusing on recording the video for the third deliverable.
 
 - What work did you complete last week?
 
-Last week, I began implementing the assigned requirement, FR27, which involves fetching the materials corresponding to the current phase.
+Last week, I focused on implementing several hotfixes to address issues identified in the application.
 
 - What difficulties did you face last week?
 
@@ -1081,7 +1081,7 @@ None
 
 - What have you planned for this week?
 
-This week, I plan to complete the requirement. Additionally, together with Andrés, we will restructure the README so that anyone who wants to test the project can do so by simply following the instructions step by step, without needing to figure things out on their own. The goal is to make it as straightforward and literal as possible.
+This week, I plan to continue working on the tasks related to Delivery 3, making sure all features are completed and tested before the submission deadline. Additionally, I’ll be preparing the presentation video for the sprint, ensuring it clearly demonstrates the progress, key functionalities, and improvements made during this iteration.
 
 </details>
 
