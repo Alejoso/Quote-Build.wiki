@@ -415,7 +415,7 @@ https://github.com/Alejoso/Quote-Build/wiki/Weeklies
 **Note: This diagram reflects the intention to deploy the project on AWS Server, although it currently runs on a Django Server on localhost.**
 
 ### 1.2. Component Diagram
-<img width="1156" alt="Diagrama de Componentes drawio (9)" src="https://github.com/user-attachments/assets/92867295-b62c-429c-aae8-62123ef4879e" />
+<img height="1536" alt="Diagrama de Componentes drawio (10)" src="https://github.com/user-attachments/assets/7ff56b1b-474e-4e70-993b-7c47c22d42c3" />
 
 **Brief description**
 The component diagram consists of only one component, which is responsible for executing all actions related to reading, creating, deleting, and updating the different models. Also, it manages the creation and interpretation of data, creating graphs. 
