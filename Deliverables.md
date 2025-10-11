@@ -500,7 +500,7 @@ Quote-Build/
 
 ## 4. Video
 
-
+Click [here](https://youtu.be/Un9nPiFz3QM) to watch the video.
 
 ## 5. Project Management
 
