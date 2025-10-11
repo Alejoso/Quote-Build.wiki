@@ -401,7 +401,9 @@ https://github.com/Alejoso/Quote-Build/wiki/Weeklies
 # Deliverable 3: MVP
 ## 1. Architecture & Data
 ### 1.1. Deployment Diagram
-<img width="1200" alt="Deployment Diagram drawio (1)" src="https://github.com/user-attachments/assets/47c6773a-309f-4a8e-b67b-ac97c4b3d22c" />
+<img width="1200" alt="Deployment Diagram drawio (2)" src="https://github.com/user-attachments/assets/8fc0a6dc-b3aa-4761-b268-e2ac374f1373" />
+
+We created split our app into two components (FrontEnd and BackEnd) and updated the pip3 package manager.
 
 **Brief description**
 - Users on PC/mobile access the app via HTTP.
