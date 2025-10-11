@@ -1125,3 +1125,111 @@ I'll try and finish the Deliverable 3, and also start working on the video
 
 </details>
 
+# Weekly 12 2025 10 11
+
+## Team members
+
+<details>
+<summary> Simon Sloan Garcia 💪</summary>
+
+--- 
+What work did you complete last week?
+
+Last week I worked alongside Alejandro Tirado Ramirez on the section 2 of deliverable 3 , 
+which talks about brand identity. In this context, we formalized the logo of the web application
+, define the color palette, the slogan and other important stuff for this section 2 of deliverable.  
+<br/>
+What difficulties did you face last week?
+
+None 
+<br/>
+What have you planned for this week?
+
+For this week, I have planned to work on the record of the pitch for the section 4 
+of deliverable 3,  the recording of the implementation of FR33 "Fetch all providers" and 
+the recording of the video of the use of a real user for the app (in this case a worker from 
+OCIRAGA). Additionally, I would support my team on the tasks I can be helpful.
+<br/>
+
+
+
+</details>
+
+---
+
+<details>
+<summary> Alejandro Tirado 🎯</summary>
+
+- What work did you complete last week?
+
+This week, I completed the work assigned by the Scrum Master, which involved FR34, specifically fetching materials related to a specific provider. Additionally, I advanced on the second section of the deliverable with my teammate, Simon. 
+
+- What difficulties did you face last week? 
+
+None
+
+- What have you planned for this week? 
+
+This week, I will be focusing on recording the video for the third deliverable. 
+
+</details>
+
+---
+
+<details>
+<summary> Juan Esteban Trujillo 🏆</summary>
+
+- What work did you complete last week?
+
+Last week, I focused on implementing several hotfixes to address issues identified in the application.
+
+- What difficulties did you face last week?
+
+None
+
+- What have you planned for this week?
+
+This week, I plan to continue working on the tasks related to Delivery 3, making sure all features are completed and tested before the submission deadline. Additionally, I’ll be preparing the presentation video for the sprint, ensuring it clearly demonstrates the progress, key functionalities, and improvements made during this iteration.
+
+</details>
+
+---
+
+<details>
+<summary> Jeronimo Campuzano ⚔️</summary>
+
+- What work did you complete last week?
+
+I developed the final hotfixes for the projects, focusing mainly on UI and UX improvements based on the feedback provided by the MetroVerso team.
+
+
+- What difficulties did you face last week?
+
+None
+
+- What have you planned for this week?
+
+I plan to finish developing Deliverable 3, record my requirements, and edit the presentation video.
+
+</details>
+
+
+---
+
+<details>
+<summary> Andres Perez ⭐</summary>
+
+- What work did you complete last week?
+
+Last week I finished working on the requirement assigned to me by the Scrum Master, as well as continued working on some aspects of Deliverable 3, and also helped Juan with the README
+
+- What difficulties did you face last week?
+
+None
+
+- What have you planned for this week?
+
+I'll try and finish the Deliverable 3, and also start working on the video
+
+</details>
+
