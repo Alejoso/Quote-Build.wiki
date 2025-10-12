@@ -1200,7 +1200,7 @@ This week, I plan to focus on researching and working on the deployment and cont
 
 - What work did you complete last week?
 
-I developed the final hotfixes for the projects, focusing mainly on UI and UX improvements based on the feedback provided by the MetroVerso team.
+I finished developing Deliverable 3, record my requirements, and edit the presentation video.
 
 
 - What difficulties did you face last week?
@@ -1209,7 +1209,7 @@ None
 
 - What have you planned for this week?
 
-I plan to finish developing Deliverable 3, record my requirements, and edit the presentation video.
+I plan to search about docker and AWS for the next sprint
 
 </details>
 
