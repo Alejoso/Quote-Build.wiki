@@ -1181,7 +1181,7 @@ This week, I will be focusing on recording the video for the third deliverable.
 
 - What work did you complete last week?
 
-Last week, I focused on implementing several hotfixes to address issues identified in the application.
+Last week, I corrected one of my project requirements to ensure it was clear and complete. I also prepared the explanation for my video, detailing the requirements I developed, and completed my part of Delivery 3.
 
 - What difficulties did you face last week?
 
@@ -1189,7 +1189,7 @@ None
 
 - What have you planned for this week?
 
-This week, I plan to continue working on the tasks related to Delivery 3, making sure all features are completed and tested before the submission deadline. Additionally, I’ll be preparing the presentation video for the sprint, ensuring it clearly demonstrates the progress, key functionalities, and improvements made during this iteration.
+This week, I plan to focus on researching and working on the deployment and containerization of the project, ensuring it is properly set up and ready for use.
 
 </details>
 
