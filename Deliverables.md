@@ -457,8 +457,6 @@ The model defines the main entities of the system, their attributes, and the rel
 
 ## 3. Repository
 
-
-
 ### Links
 
 * **Repo:** [https://github.com/Alejoso/Quote-Build](https://github.com/Alejoso/Quote-Build)
@@ -472,19 +470,15 @@ The model defines the main entities of the system, their attributes, and the rel
 * **Default branch:** `main` 
 * **Development branch:** `develop`
 * **Work branches:** `feature/<short-name>` (e.g., `feature/phase-filter`)
-* **Pull Requests:** required into `develop`; at least **1 peer review**; squash & merge. Releases are merged from `develop` → `main`.
+* **Pull Requests:** required into `develop`; Releases are merged from `develop` → `main`.
 
-### Commit Convention (TL;DR)
-
-Use short, clear, imperative messages prefixed with a type:
+### Commit Convention
 
 * `feat:` new feature
 * `fix:` bug fix
 * `docs:` docs-only change
 * `chore:` tooling/maint
 * `refactor:`, `test:`, `style:`, `ci:` as needed
-
-**Example:** `feat: add phase cost pie chart`
 
 ### Quick Repo Map
 
