@@ -1221,7 +1221,7 @@ I plan to finish developing Deliverable 3, record my requirements, and edit the 
 
 - What work did you complete last week?
 
-Last week I finished working on the requirement assigned to me by the Scrum Master, as well as continued working on some aspects of Deliverable 3, and also helped Juan with the README
+Last week I finished my part of the work related to the Deliverable 3, aswell as the video showcasing what we did on this sprint.
 
 - What difficulties did you face last week?
 
@@ -1229,7 +1229,7 @@ None
 
 - What have you planned for this week?
 
-I'll try and finish the Deliverable 3, and also start working on the video
+With the fourth sprint coming soon, I'll begin planning and working alongside my teammates on the AWS deployment front.
 
 </details>
 
