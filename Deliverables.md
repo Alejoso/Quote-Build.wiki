@@ -421,7 +421,7 @@ We created split our app into two components (FrontEnd and BackEnd) and updated 
 
 
 **Brief description**
-The component diagram consists of only one component, which is responsible for executing all actions related to reading, creating, deleting, and updating the different models. Also, it manages the creation and interpretation of data, creating graphs. 
+Initially, the component diagram consisted of only one component responsible for executing all actions related to reading, creating, deleting, and updating the different models, as well as managing data creation, interpretation, and graph generation. We decided to split it into two components to better represent our system structure: one for the frontend and another for the backend.
 
 ### 1.3. Data Model
 
