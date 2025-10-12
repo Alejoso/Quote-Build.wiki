@@ -1162,7 +1162,7 @@ OCIRAGA). Additionally, I would support my team on the tasks I can be helpful.
 
 - What work did you complete last week?
 
-This week, I completed the work assigned by the Scrum Master, which involved FR34, specifically fetching materials related to a specific provider. Additionally, I advanced on the second section of the deliverable with my teammate, Simon. 
+This week, I recorded my part of the video for deliverable 3. Also made some final touches for this deliverable. 
 
 - What difficulties did you face last week? 
 
@@ -1170,7 +1170,7 @@ None
 
 - What have you planned for this week? 
 
-This week, I will be focusing on recording the video for the third deliverable. 
+This week, I will be researching some information about Docker, looking forward to containerizing the project. 
 
 </details>
 
