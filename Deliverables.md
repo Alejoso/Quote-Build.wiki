@@ -452,13 +452,13 @@ The model defines the main entities of the system, their attributes, and the rel
 
 ### Main Interfaces
 
-<img width="1600" height="825" alt="image" src="https://github.com/user-attachments/assets/b0df9235-5181-4889-a2b4-50ccd7cb9240" />
+<img alt="image" src="https://github.com/user-attachments/assets/b0df9235-5181-4889-a2b4-50ccd7cb9240" />
 
-<img width="1919" height="906" alt="image" src="https://github.com/user-attachments/assets/33a92988-fb96-4966-adc8-411538f432b4" />
+<img alt="image" src="https://github.com/user-attachments/assets/33a92988-fb96-4966-adc8-411538f432b4" />
 
-<img width="1919" height="914" alt="image" src="https://github.com/user-attachments/assets/8bd35353-2cb4-4fc1-8163-45744ff03c29" />
+<img alt="image" src="https://github.com/user-attachments/assets/8bd35353-2cb4-4fc1-8163-45744ff03c29" />
 
-<img width="1919" height="911" alt="image" src="https://github.com/user-attachments/assets/6b0e2814-269d-4f09-8c49-30fa65c91f8b" />
+<img alt="image" src="https://github.com/user-attachments/assets/6b0e2814-269d-4f09-8c49-30fa65c91f8b" />
 
 
 ## 3. Repository
