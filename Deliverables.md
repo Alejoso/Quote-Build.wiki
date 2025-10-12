@@ -460,6 +460,10 @@ The model defines the main entities of the system, their attributes, and the rel
 
 <img alt="image" src="https://github.com/user-attachments/assets/6b0e2814-269d-4f09-8c49-30fa65c91f8b" />
 
+<img width="1917" height="990" alt="image" src="https://github.com/user-attachments/assets/e5f72873-b9a8-43ed-a9ab-0a0f8c95214e" />
+
+<img width="1918" height="990" alt="image" src="https://github.com/user-attachments/assets/bbefb478-d054-4eec-ae41-d239a814e268" />
+
 
 ## 3. Repository
 
