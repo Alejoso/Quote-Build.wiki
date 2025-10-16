@@ -45,3 +45,26 @@ In the next sprint, we plan to complete the remaining requirements. Additionally
 - What did we do correctly?
 
 Together as a team, we supported individual requirements and make mini teams that collaborate on the same view. A key focus was refactoring the app to make it clearer and more organized, this helped simplify the workflow and made development smoother overall.
+
+
+Retrospective 3
+
+What did we do?
+
+During this sprint, we focused on improving the overall UI/UX of the application, making the interface more intuitive and user-friendly. On the technical side, we worked on including providers in the database and implementing the functionality to fetch them from the backend. We also added quotation filters and graphs to enhance the data visualization experience. Additionally, we developed a new feature to display materials associated with each provider, improving the app’s data consistency and usability.
+
+We believe that in this sprint, we made significant progress by addressing the feedback and issues identified in the last retrospective, resulting in a more organized and efficient development process.
+
+What difficulties did we have?
+
+Some of the challenges faced during this sprint were related to data integration and UI adjustments. Implementing the new provider-related functionalities required synchronizing multiple parts of the system, which led to some initial inconsistencies between frontend and backend responses.
+Another difficulty was optimizing the graphs and filters to ensure good performance and responsiveness. Although these issues were resolved, they initially slowed down development progress.
+
+What do we plan to do in the next sprint?
+
+For the next sprint, our main focus will be on deployment and containerization. We plan to set up the environment for production, ensuring that the app can run smoothly using container technologies such as Docker. This step will allow us to make the system easier to deploy, maintain, and scale in future iterations.
+
+What did we do correctly?
+
+We successfully improved our workflow and addressed the communication and planning issues mentioned in the previous retrospective. The team managed to better organize tasks, leading to a smoother development process and higher quality results.
+Furthermore, the implementation of UI/UX improvements and provider-related functionalities demonstrated better technical coordination and collaboration within the team, marking clear progress from the previous sprint.
