@@ -1292,7 +1292,7 @@ This week, I will be researching some information about Docker, looking forward 
 
 - What work did you complete last week?
 
-Last week, I corrected one of my project requirements to ensure it was clear and complete. I also prepared the explanation for my video, detailing the requirements I developed, and completed my part of Delivery 3.
+Last week, we completed the submission and presentation of Deliverable 3, corresponding to Sprint 3, and conducted the sprint retrospective.
 
 - What difficulties did you face last week?
 
@@ -1300,7 +1300,7 @@ None
 
 - What have you planned for this week?
 
-This week, I plan to focus on researching and working on the deployment and containerization of the project, ensuring it is properly set up and ready for use.
+For this week, I plan to start researching and learning about application deployment and containerization, as well as reviewing the initial Dockerization that is currently implemented in a branch of the repository.
 
 </details>
 
