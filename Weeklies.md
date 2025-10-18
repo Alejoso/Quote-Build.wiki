@@ -1233,3 +1233,113 @@ With the fourth sprint coming soon, I'll begin planning and working alongside my
 
 </details>
 
+
+
+
+# Weekly 13 2025 10 17
+
+## Team members
+
+<details>
+<summary> Simon Sloan Garcia 💪</summary>
+
+--- 
+What work did you complete last week?
+
+Last week I worked alongside Alejandro Tirado Ramirez on the section 2 of deliverable 3 , 
+which talks about brand identity. In this context, we formalized the logo of the web application
+, define the color palette, the slogan and other important stuff for this section 2 of deliverable.  
+<br/>
+What difficulties did you face last week?
+
+None 
+<br/>
+What have you planned for this week?
+
+For this week, I have planned to work on the record of the pitch for the section 4 
+of deliverable 3,  the recording of the implementation of FR33 "Fetch all providers" and 
+the recording of the video of the use of a real user for the app (in this case a worker from 
+OCIRAGA). Additionally, I would support my team on the tasks I can be helpful.
+<br/>
+
+
+
+</details>
+
+---
+
+<details>
+<summary> Alejandro Tirado 🎯</summary>
+
+- What work did you complete last week?
+
+This week, I recorded my part of the video for deliverable 3. Also made some final touches for this deliverable. 
+
+- What difficulties did you face last week? 
+
+None
+
+- What have you planned for this week? 
+
+This week, I will be researching some information about Docker, looking forward to containerizing the project. 
+
+</details>
+
+---
+
+<details>
+<summary> Juan Esteban Trujillo 🏆</summary>
+
+- What work did you complete last week?
+
+Last week, I corrected one of my project requirements to ensure it was clear and complete. I also prepared the explanation for my video, detailing the requirements I developed, and completed my part of Delivery 3.
+
+- What difficulties did you face last week?
+
+None
+
+- What have you planned for this week?
+
+This week, I plan to focus on researching and working on the deployment and containerization of the project, ensuring it is properly set up and ready for use.
+
+</details>
+
+---
+
+<details>
+<summary> Jeronimo Campuzano ⚔️</summary>
+
+- What work did you complete last week?
+
+I finished developing Deliverable 3, record my requirements, and edit the presentation video.
+
+
+- What difficulties did you face last week?
+
+None
+
+- What have you planned for this week?
+
+I plan to search about docker and AWS for the next sprint
+
+</details>
+
+
+---
+
+<details>
+<summary> Andres Perez ⭐</summary>
+
+- What work did you complete last week?
+
+Last week I finished my part of the work related to the Deliverable 3, aswell as the video showcasing what we did on this sprint.
+
+- What difficulties did you face last week?
+
+None
+
+- What have you planned for this week?
+
+With the fourth sprint coming soon, I'll begin planning and working alongside my teammates on the AWS deployment front.
+
+</details>
