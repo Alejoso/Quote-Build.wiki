@@ -1246,20 +1246,14 @@ With the fourth sprint coming soon, I'll begin planning and working alongside my
 --- 
 What work did you complete last week?
 
-Last week I worked alongside Alejandro Tirado Ramirez on the section 2 of deliverable 3 , 
-which talks about brand identity. In this context, we formalized the logo of the web application
-, define the color palette, the slogan and other important stuff for this section 2 of deliverable.  
+Last week I worked on the recording of my part of the video for delivery 3 which basically talks about initial pitch, demonstration with potential user and of course my requirement implemented for this sprint. Also, I develop along my team the presentation of sprint 3 and its corresponding retrospective.   
 <br/>
 What difficulties did you face last week?
 
 None 
 <br/>
 What have you planned for this week?
-
-For this week, I have planned to work on the record of the pitch for the section 4 
-of deliverable 3,  the recording of the implementation of FR33 "Fetch all providers" and 
-the recording of the video of the use of a real user for the app (in this case a worker from 
-OCIRAGA). Additionally, I would support my team on the tasks I can be helpful.
+Start consulting about Docker to be able to actively contribute to the deployment of the application that is the main focus of this sprint. On the other hand, I hope to have conversations with my team in order to set some hotfixes according with the recommendations of Daniel Correa Professor. 
 <br/>
 
 
