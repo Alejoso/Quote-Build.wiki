@@ -1253,6 +1253,7 @@ What difficulties did you face last week?
 None 
 <br/>
 What have you planned for this week?
+<br/>
 Start consulting about Docker to be able to actively contribute to the deployment of the application that is the main focus of this sprint. On the other hand, I hope to have conversations with my team in order to set some hotfixes according with the recommendations of Daniel Correa Professor. 
 <br/>
 
