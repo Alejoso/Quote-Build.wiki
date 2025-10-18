@@ -1327,7 +1327,7 @@ Proceed with deployment and address the product owner’s feedback items.
 
 - What work did you complete last week?
 
-Last week I finished my part of the work related to the Deliverable 3, aswell as the video showcasing what we did on this sprint.
+Last week I presented the final report of Sprint 3, delivered the Deliverable #3 and did the Sprint Review.
 
 - What difficulties did you face last week?
 
@@ -1335,6 +1335,6 @@ None
 
 - What have you planned for this week?
 
-With the fourth sprint coming soon, I'll begin planning and working alongside my teammates on the AWS deployment front.
+I'll start the deployment along with my teammates.
 
 </details>
