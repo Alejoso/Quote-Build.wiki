@@ -1311,7 +1311,7 @@ This week, I plan to focus on researching and working on the deployment and cont
 
 - What work did you complete last week?
 
-I finished developing Deliverable 3, record my requirements, and edit the presentation video.
+Presented Deliverable 3 to Daniel Correa and containerized the application (Docker up and running).
 
 
 - What difficulties did you face last week?
@@ -1320,7 +1320,7 @@ None
 
 - What have you planned for this week?
 
-I plan to search about docker and AWS for the next sprint
+Proceed with deployment and address the product owner’s feedback items.
 
 </details>
 
