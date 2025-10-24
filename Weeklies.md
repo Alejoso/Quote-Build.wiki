@@ -1372,10 +1372,13 @@ I'll start the deployment along with my teammates.
 <summary> Juan Esteban Trujillo 🏆</summary>
 
 - What work did you complete last week?
+Started development of FR27 with Andres. Implemented automatic synchronization between PhaseMaterial and quote items, calculating estimated quantities and weighted average prices.
 
 - What difficulties did you face last week?
+None.
 
 - What have you planned for this week?
+Complete FR27 implementation and testing. Support the deployment team with integration.
 
 </details>
 
