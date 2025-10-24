@@ -1341,9 +1341,10 @@ I'll start the deployment along with my teammates.
 ## Team members
 
 <details>
-<summary> Simon Sloan Garcia 💪</summary>
 
 --- 
+<summary> Simon Sloan Garcia 💪</summary>
+
 - What work did you complete last week?
 
 - What difficulties did you face last week?
