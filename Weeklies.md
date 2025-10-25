@@ -1402,9 +1402,12 @@ Complete FR27 implementation and testing. Support the deployment team with integ
 <summary> Andres Perez ⭐</summary>
 
 - What work did you complete last week?
+This week I began developing FR27 with Juan, making an automatic synchronization between PhaseMaterial and quote items, as well as  calculating the estimated quantities and average prices of each.
 
 - What difficulties did you face last week?
+None at the moment.
 
 - What have you planned for this week?
+I'll try and finish the requirement, work on hot fixes and help as much as I can with the deployment.
 
 </details>
