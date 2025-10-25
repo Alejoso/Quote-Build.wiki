@@ -1396,9 +1396,15 @@ Complete FR27 implementation and testing. Support the deployment team with integ
 
 - What work did you complete last week?
 
+I presented the project requirements for sprint 3 and set up the app using Docker.
+
 - What difficulties did you face last week?
 
+None
+
 - What have you planned for this week?
+
+I will begin exploring aws options with Simon and Alejandro
 
 </details>
 
