@@ -1346,11 +1346,12 @@ I'll start the deployment along with my teammates.
 <summary> Simon Sloan Garcia 💪</summary>
 
 - What work did you complete last week?
+Last week, I started consulting on Docker to be helpful to the team when the web application deployment occurs, which is the main focus of the current sprint. 
 
 - What difficulties did you face last week?
-
+None
 - What have you planned for this week?
-
+For this week, I have planned to continue with Docker consulting and make a brief implementation with personal stuff, to have a better performance when starting deployment, following of course, the instructions of the scrum master. On the other hand, and related to the previous topic, I have planned to exchange knowledge with my team assigned for this week (Alejandro Tirando and Jeronimo Campuzano) about Docker and deployment in general terms. 
 </details>
 
 ---
