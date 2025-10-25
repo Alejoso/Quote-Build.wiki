@@ -1346,7 +1346,7 @@ I'll start the deployment along with my teammates.
 <summary> Simon Sloan Garcia 💪</summary>
 
 - What work did you complete last week?
-<br\>
+<br>
 Last week, I started consulting on Docker to be helpful to the team when the web application deployment occurs, which is the main focus of the current sprint. 
 
 - What difficulties did you face last week?
