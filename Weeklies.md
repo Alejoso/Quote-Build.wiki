@@ -1347,7 +1347,7 @@ I'll start the deployment along with my teammates.
 
 - What work did you complete last week?
 
- 
+Last week, I started consulting on Docker to be helpful to the team when the web application deployment occurs, which is the main focus of the current sprint.
 
 - What difficulties did you face last week?
 None
