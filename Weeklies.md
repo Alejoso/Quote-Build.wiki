@@ -1367,9 +1367,18 @@ For this week, I have planned to continue with Docker consulting and make a brie
 
 - What work did you complete last week?
 
+Last week, I investigated some basic things about Docker, looking to advance on the deployment of the deliverable. 
+
 - What difficulties did you face last week? 
 
+None
+
 - What have you planned for this week? 
+
+This week, I will be researching some information about Docker, looking forward to containerizing the project and advancing on the last deliverable.
+
+
+
 
 </details>
 
