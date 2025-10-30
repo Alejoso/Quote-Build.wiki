@@ -1388,12 +1388,15 @@ This week, I will be researching some information about Docker, looking forward 
 <summary> Juan Esteban Trujillo 🏆</summary>
 
 - What work did you complete last week?
+
 Started development of FR27 with Andres. Implemented automatic synchronization between PhaseMaterial and quote items, calculating estimated quantities and weighted average prices.
 
 - What difficulties did you face last week?
+
 None.
 
 - What have you planned for this week?
+
 Complete FR27 implementation and testing. Support the deployment team with integration.
 
 </details>
@@ -1424,12 +1427,106 @@ I will begin exploring aws options with Simon and Alejandro
 <summary> Andres Perez ⭐</summary>
 
 - What work did you complete last week?
+
 This week I began developing FR27 with Juan, making an automatic synchronization between PhaseMaterial and quote items, as well as  calculating the estimated quantities and average prices of each.
 
 - What difficulties did you face last week?
+
 None at the moment.
 
 - What have you planned for this week?
+
 I'll try and finish the requirement, work on hot fixes and help as much as I can with the deployment.
+
+</details>
+
+
+# Weekly 15 2025 10 31
+
+## Team members
+
+<details>
+
+--- 
+<summary> Simon Sloan Garcia 💪</summary>
+
+- What work did you complete last week?
+
+<br />
+
+- What difficulties did you face last week?
+<br />
+
+<br />
+- What have you planned for this week?
+
+<br />
+
+</details>
+
+---
+
+<details>
+<summary> Alejandro Tirado 🎯</summary>
+
+- What work did you complete last week?
+
+
+
+- What difficulties did you face last week? 
+
+
+
+- What have you planned for this week? 
+
+
+
+</details>
+
+---
+
+<details>
+<summary> Juan Esteban Trujillo 🏆</summary>
+
+- What work did you complete last week?
+
+
+- What difficulties did you face last week?
+
+
+
+- What have you planned for this week?
+
+
+</details>
+
+---
+
+<details>
+<summary> Jeronimo Campuzano ⚔️</summary>
+
+- What work did you complete last week?
+
+- What difficulties did you face last week?
+
+
+- What have you planned for this week?
+
+</details>
+
+
+---
+
+<details>
+<summary> Andres Perez ⭐</summary>
+
+- What work did you complete last week?
+
+
+- What difficulties did you face last week?
+
+
+- What have you planned for this week?
+
 
 </details>
