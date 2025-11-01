@@ -1490,13 +1490,15 @@ I have planned to finished alongside my team development of the app and of cours
 
 - What work did you complete last week?
 
+Together with Andrés, I completed FR27, which involved implementing automatic synchronization between PhaseMaterial and quote items, as well as calculating the estimated quantities and average prices for each.
 
 - What difficulties did you face last week?
 
-
+None.
 
 - What have you planned for this week?
 
+Together with the deployment and containerization team, we plan to continue researching and try to schedule a meeting with the professor or the monitor to clarify our doubts.
 
 </details>
 
