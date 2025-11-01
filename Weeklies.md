@@ -1451,14 +1451,15 @@ I'll try and finish the requirement, work on hot fixes and help as much as I can
 <summary> Simon Sloan Garcia 💪</summary>
 
 - What work did you complete last week?
-
+Last week I initially continued searching about Docker and Deployment. And worked alongside my team on development of **Quote & Build** where we advanced significantly. 
 <br />
 
 - What difficulties did you face last week?
 <br />
-
+It is complicated to learn a new topic, that's why, I had some troubles with Docker organization files. Notwithstanding that I started to get the logic of docker (which was my biggest trouble)  
 <br />
 - What have you planned for this week?
+I have planned to finished alongside my team development of the app and of course have a reunion with professor Paola in order to clarify some points of development on AWS. 
 
 <br />
 
