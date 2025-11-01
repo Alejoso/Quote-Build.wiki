@@ -1509,10 +1509,15 @@ Together with the deployment and containerization team, we plan to continue rese
 
 - What work did you complete last week?
 
+In the last week I setup a docker compose and create docker images for the project, also the AWS deployment is in process with a EC2 machine
+
 - What difficulties did you face last week?
 
+As the deployment change a little bit the connection between the frontend and backend we are trying to delete cors to avoid potencial issues in the connection of the two containers 
 
 - What have you planned for this week?
+
+I am planning to have a meeting with Paola Vallejo to solve this problems with the instances in the cloud.
 
 </details>
 
