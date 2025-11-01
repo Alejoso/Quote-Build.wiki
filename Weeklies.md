@@ -1471,15 +1471,15 @@ I have planned to finished alongside my team development of the app and of cours
 
 - What work did you complete last week?
 
-
+Last week, my team and I dockerized the project and tried deploying it on AWS. 
 
 - What difficulties did you face last week? 
 
-
+We did not manage to establish communication between the frontend and backend on AWS
 
 - What have you planned for this week? 
 
-
+This week, I plan to continue working with my team in order to deploy the project on AWS. 
 
 </details>
 
