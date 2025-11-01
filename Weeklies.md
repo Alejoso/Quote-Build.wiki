@@ -1528,12 +1528,12 @@ I am planning to have a meeting with Paola Vallejo to solve this problems with t
 <summary> Andres Perez ⭐</summary>
 
 - What work did you complete last week?
-
+I, alongside Juan Trujillo, finished implementing the last Functional Requirement we had on the backlog.
 
 - What difficulties did you face last week?
-
+None.
 
 - What have you planned for this week?
-
+This week I'll be trying to understand better the deployment of the application, and with the team we will try and schedule a meeting with the teacher.
 
 </details>
