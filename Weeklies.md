@@ -1584,12 +1584,15 @@ This week, I have been assigned to do some hotfixes to finish the project and wo
 
 - What work did you complete last week?
 
+Last week, my team and I had several meetings to stay informed about the project and solve issues related to the deployment. We focused on identifying errors and finding solutions so that the deployment could run more smoothly.
 
 - What difficulties did you face last week?
 
+The main difficulties were related to containers and the communication between them during deployment.
 
 - What have you planned for this week?
 
+This week, I plan to work on the hotfix that was assigned to me and also develop my part of Delivery 4, making sure everything integrates well with the team’s work.
 
 </details>
 
