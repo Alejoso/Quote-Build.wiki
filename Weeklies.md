@@ -1537,3 +1537,89 @@ None.
 This week I'll be trying to understand better the deployment of the application, and with the team we will try and schedule a meeting with the teacher.
 
 </details>
+
+# Weekly 16 2025 11 06
+
+## Team members
+
+<details>
+
+--- 
+<summary> Simon Sloan Garcia 💪</summary>
+
+- What work did you complete last week?
+
+
+- What difficulties did you face last week?
+
+
+- What have you planned for this week?
+
+
+</details>
+
+---
+
+<details>
+<summary> Alejandro Tirado 🎯</summary>
+
+- What work did you complete last week?
+
+Last week, we finally completed the deployment after some meetings with teacher Paola and Daniel. 
+
+- What difficulties did you face last week? 
+
+The main difficulty was setting up the containers and establishing a connection between the frontend and the backend
+
+- What have you planned for this week? 
+
+This week, I have been assigned to do some hotfixes to finish the project and work on the last deliverable. 
+
+</details>
+
+---
+
+<details>
+<summary> Juan Esteban Trujillo 🏆</summary>
+
+- What work did you complete last week?
+
+
+- What difficulties did you face last week?
+
+
+- What have you planned for this week?
+
+
+</details>
+
+---
+
+<details>
+<summary> Jeronimo Campuzano ⚔️</summary>
+
+- What work did you complete last week?
+
+
+- What difficulties did you face last week?
+
+
+- What have you planned for this week?
+
+
+</details>
+
+
+---
+
+<details>
+<summary> Andres Perez ⭐</summary>
+
+- What work did you complete last week?
+
+- What difficulties did you face last week?
+
+
+- What have you planned for this week?
+
+</details>
