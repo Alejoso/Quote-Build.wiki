@@ -1551,8 +1551,11 @@ This week I'll be trying to understand better the deployment of the application,
 
 Last week I finished alongside my team the deployment of Quote & Build and had reunion with Daniel Correa and Paola Vallejo professor in order to clarify some points about this deployment. I learned some about Docker and deployment. 
 - What difficulties did you face last week?
+<br/>
 It was complicated to make the communication between Backend and Frontend (on deployment) but with some academic advice we could solved it. 
+<br/>
 - What have you planned for this week?
+<br/>
 I have planned to worked on the two hotfixes assigned to me ( Hotfix Clarify checkbox label for “First Phase / Quotation”, Hotfix Add an asterisk (*) to all required fields), collaborate with my team to finish Authentication Login functionality, and record my part of the video for deliverable. 
 
 </details>
