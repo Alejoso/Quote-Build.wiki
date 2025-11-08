@@ -1623,9 +1623,14 @@ I am going to edit the video and focus on my assigned hotfixes.
 
 - What work did you complete last week?
 
+Along with the team I worked on the deployment of the app, identified errors and looked for help with external sources.
+
 - What difficulties did you face last week?
 
+Some difficulties with the deployment and the communication of the components of the app arose during this week.
 
 - What have you planned for this week?
+
+I'll be working on my assigned hotfix and the deliverable.
 
 </details>
