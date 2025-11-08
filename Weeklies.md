@@ -1603,12 +1603,15 @@ This week, I plan to work on the hotfix that was assigned to me and also develop
 
 - What work did you complete last week?
 
+I deployed the app with the team solving multiple connection problems between the containers 
 
 - What difficulties did you face last week?
 
+none
 
 - What have you planned for this week?
 
+I am going to edit the video and focus on my assigned hotfixes.
 
 </details>
 
