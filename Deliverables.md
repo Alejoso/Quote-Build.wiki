@@ -538,9 +538,37 @@ problems and bottlenecks)?]
 
 ### 2.1 Deployment View
 
+<img width="1200" alt="Deployment Diagram drawio (2)" src="https://github.com/user-attachments/assets/8fc0a6dc-b3aa-4761-b268-e2ac374f1373" />
+
+We created split our app into two components (FrontEnd and BackEnd) and updated the pip3 package manager.
+
+**Brief description**
+- Users on PC/mobile access the app via HTTP.
+- The Django project runs on a Linux VM (AWS server).
+- OS tools: Python, TypeScript, pip, git, npm.
+- Project deps from requirements.txt: Django, django-cors-headers, djangorestframework, django-extensions
+- Apps: quote&BuildApp
+- DB: SQLite3.
+- External over HTTP: Bootstrap (UI). 
+
+**Note: This diagram reflects the intention to deploy the project on AWS Server, although it currently runs on a Django Server on localhost.**
+
 ### 2.2 Implementation View  
 
-### 2.3. Data Model 
+<img alt="Diagrama de Componentes drawio (11)" src="https://github.com/user-attachments/assets/032eee04-f311-4c23-a476-118e8c4cfada" />
+
+
+**Brief description**
+Initially, the component diagram consisted of only one component responsible for executing all actions related to reading, creating, deleting, and updating the different models, as well as managing data creation, interpretation, and graph generation. We decided to split it into two components to better represent our system structure: one for the frontend and another for the backend.
+
+### 2.3 Data Model 
+
+![GeneralImageDataModel](https://github.com/user-attachments/assets/8c690854-4985-4592-aeb3-1be7f9c1d2c4)
+![FirstPartImageDataModel](https://github.com/user-attachments/assets/c2087982-e9eb-4202-92f1-edd6b3fe72ad)
+![SecondPartImageDataModel](https://github.com/user-attachments/assets/186bfbee-8ea5-4788-9cdc-de32fd4c4a88)
+
+**Brief description**
+The model defines the main entities of the system, their attributes, and the relationships between them. In simple words, it is designed to support the composition between materials, suppliers, quotes, phases, and projects. This diagram is also thought for relations with clients and workers. (Might be used in the future of the project)
 
 ## 3. Repository 
 
