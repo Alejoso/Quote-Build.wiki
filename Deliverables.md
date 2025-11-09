@@ -574,12 +574,18 @@ The model defines the main entities of the system, their attributes, and the rel
 
 ## 4. Video
 
-## 5. Project Management 
+## 5. Project Management
 
-### 5.1 Backlog 
+### 5.1 Backlog
+https://github.com/users/Alejoso/projects/3/views/1
+
 
 ### 5.2 Weekly Meetings
+https://github.com/Alejoso/Quote-Build/wiki/Weeklies
 
-### 5.3 Retrospective 
+### 5.3 Retrospective
+[Record Sprint Retrospective after the Sprint Review. Answer the questions: What should we continue to do
+(best practices)? What should we start doing (process improvements)? What should we stop doing (process
+problems and bottlenecks)?]
 
 </details>
