@@ -534,6 +534,63 @@ problems and bottlenecks)?]
 
 ## 1. Project Requirements
 
+<head></head>
+Requirement Identifier | Requirement Description | Developed (Yes/No) | Sprint
+-- | -- | -- | --
+FR1 | Add a new material to a quote | Yes | Sprint 1
+FR2 | Delete a material from a quote | Yes | Sprint 1
+FR3 | Create a new quote | Yes | Sprint 1
+FR4 | Create a new phase | Yes | Sprint 1
+FR5 | Create a new project | Yes | Sprint 1
+FR6 | Fetch all the current materials that are in the database | Yes | Sprint 1
+FR7 | Fetch all the projects | Yes | Sprint 1
+FR8 | Fetch each project phase | Yes | Sprint 1
+FR9 | Fetch each material in a respective quote | Yes | Sprint 1
+FR10 | Calculate the total price of a quote | Yes | Sprint 1
+FR11 | Calculate the total price of a phase | Yes | Sprint 1
+FR12 | Calculate the total price of a project | Yes | Sprint 1
+FR13 | Create graphs on the phases' statistics | Yes | Sprint 2
+FR14 | Be able to look the project statistics | Yes | Sprint 2
+FR15 | Be able to look the phases statistics of the project | Yes | Sprint 2
+FR16 | Delete a quote | Yes | Sprint 2
+FR17 | Delete a phase | Yes | Sprint 2
+FR18 | Fetch completed projects | Yes | Sprint 3
+FR19 | Fetch projects in progress | Yes | Sprint 3
+FR20 | Be able to edit quotes | Yes | Sprint 2
+FR21 | Be able to edit phases | Yes | Sprint 2
+FR22 | Assign start and end dates to phases | Yes | Sprint 2
+FR23 | Calculate the time a phase took | Yes | Sprint 2
+FR24 | Calculate the total time a project took | Yes | Sprint 2
+FR25 | Be able to filter materials | Yes | Sprint 3
+FR26 | Be able to filter projects | Yes | Sprint 2
+FR27 | Fetch materials that correspond to the current phase | Yes | Sprint 4
+FR28 | Create data persistence when creating a new project | Yes | Sprint 2
+FR29 | Add a new provider | Yes | Sprint 3
+FR30 | Add a new material | Yes | Sprint 3
+FR31 | Edit a provider | Yes | Sprint 3
+FR32 | Edit a material | Yes | Sprint 3
+FR33 | Fetch all providers | Yes | Sprint 3
+FR34 | Fetch materials related to a specific provider | Yes | Sprint 3
+FR35 | Edit materials in a quote | Yes | Sprint 2
+FR36 | Create graphs on material cost of each provider | Yes | Sprint 3
+HotFix | Create an interval for planning or not planning phase | Yes | Sprint 2
+HotFix | Change Quote status from draft to complete | Yes | Sprint 2
+HotFix | PhaseInterval marked as is_planning must have end date | Yes | Sprint 3
+HotFix | When calculating the executed total time of a phase with opened interval | Yes | Sprint 3
+HotFix | Update total cost from a Quote when editing it | Yes | Sprint 2
+HotFix | Add attribute state (completed / not completed) for project | Yes | Sprint 3
+HotFix | Set titles to the graphs axis | Yes | Sprint 3
+HotFix | Navbar Refactor | Yes | Sprint 3
+HotFix | Enable inline editing of a material’s price in the Quote view | Yes | Sprint 4
+HotFix | Ensure “View Materials” shows full material details consistent with the Quote view | Yes | Sprint 4
+HotFix | Add an asterisk (*) to all required fields | Yes | Sprint 4
+HotFix | Clarify checkbox label for “First Phase / Quotation” | Yes | Sprint 4
+HotFix | Add breadcrumb navigation | Yes | Sprint 4
+HotFix | Paginate material lists | Yes | Sprint 4
+HotFix | Add quick access to material analytics | Yes | Sprint 4
+
+
+
 ## 2. System design
 
 ### 2.1 Deployment View
