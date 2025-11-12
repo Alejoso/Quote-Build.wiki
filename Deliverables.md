@@ -587,7 +587,7 @@ HotFix | Add an asterisk (*) to all required fields | Yes | Sprint 4
 HotFix | Clarify checkbox label for “First Phase / Quotation” | Yes | Sprint 4
 HotFix | Add breadcrumb navigation | Yes | Sprint 4
 HotFix | Paginate material lists | Yes | Sprint 4
-HotFix | Add quick access to material analytics | Yes | Sprint 4
+HotFix | Add quick access to material analytics | Yes | Sprin
 
 
 
