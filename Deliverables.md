@@ -624,21 +624,23 @@ Initially, the component diagram consisted of only one component responsible for
 **Brief description**
 The model defines the main entities of the system, their attributes, and the relationships between them. In simple words, it is designed to support the composition between materials, suppliers, quotes, phases, and projects. This diagram is also thought for relations with clients and workers. (Might be used in the future of the project)
 
-## 3. Repository 
+## 3. Usability analysis
 
-## 4. Video
+## 4. Repository 
+
+## 5. Video
 https://youtu.be/Ryw3-Y8L4xg
 
-## 5. Project Management
+## 6. Project Management
 
-### 5.1 Backlog
+### 6.1 Backlog
 https://github.com/users/Alejoso/projects/3/views/1
 
 
-### 5.2 Weekly Meetings
+### 6.2 Weekly Meetings
 https://github.com/Alejoso/Quote-Build/wiki/Weeklies
 
-### 5.3 Retrospective
+### 6.3 Retrospective
 [Record Sprint Retrospective after the Sprint Review. Answer the questions: What should we continue to do
 (best practices)? What should we start doing (process improvements)? What should we stop doing (process
 problems and bottlenecks)?]
