@@ -530,7 +530,7 @@ problems and bottlenecks)?]
 <details>
 <summary>Deliverable 4: PMV + Documentation </summary>
 
-# Deliverable 4: PMV + Documentation
+# Deliverable 4: MVP + Documentation
 
 ## 1. Project Requirements
 
@@ -633,6 +633,7 @@ The model defines the main entities of the system, their attributes, and the rel
 | Add an asterisk to the mandatory fields. | Add asterisk on the mandatory fields | Yes |
 
 ## 4. Repository 
+https://github.com/Alejoso/Quote-Build
 
 ## 5. Video
 https://youtu.be/Ryw3-Y8L4xg
