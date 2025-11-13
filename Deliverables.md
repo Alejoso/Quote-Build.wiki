@@ -629,7 +629,7 @@ The model defines the main entities of the system, their attributes, and the rel
 | Comment / Observation | Possible improvement action | Improvement implementation (Yes / No) |
 |------------------------|-----------------------------|---------------------------------------|
 | Edit the price of a material directly in the quotation view. | Apply an edit function on the quotation view, so the user could edit materials directly without the necessity of going to a different page | Yes |
-| The materials in the “View Materials” section are incomplete; they don’t show all the data as they do in the quotation view. | Fetch the supplier-table materials instead of the material table  | No |
+| The materials in the “View Materials” section are incomplete; they don’t show all the data as they do in the quotation view. | Fetch the supplier-materials table instead of the material table  | No |
 | Add an asterisk to the mandatory fields. | Add asterisk on the mandatory fields | Yes |
 
 ## 4. Repository 
