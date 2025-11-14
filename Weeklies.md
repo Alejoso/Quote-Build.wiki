@@ -1636,3 +1636,99 @@ Some difficulties with the deployment and the communication of the components of
 I'll be working on my assigned hotfix and the deliverable.
 
 </details>
+
+# Weekly 16 2025 11 06
+
+## Team members
+
+<details>
+
+--- 
+<summary> Simon Sloan Garcia 💪</summary>
+
+- What work did you complete last week?
+
+Last week I worked on  Hotfix Clarify checkbox label for “First Phase / Quotation” and Hotfix Add an asterisk (*) to all required fields. And support my team on some tasks we had. 
+- What difficulties did you face last week?
+<br/>
+None 
+<br/>
+- What have you planned for this week?
+<br/>
+Record the functionality (Create/Edit Quotes) for the deliverable 4 and prepare exposition for final version of Quote&Build as MVP. 
+
+</details>
+
+---
+
+<details>
+<summary> Alejandro Tirado 🎯</summary>
+
+- What work did you complete last week?
+
+
+
+- What difficulties did you face last week? 
+
+
+
+- What have you planned for this week? 
+
+
+</details>
+
+---
+
+<details>
+<summary> Juan Esteban Trujillo 🏆</summary>
+
+- What work did you complete last week?
+
+
+
+- What difficulties did you face last week?
+
+
+
+- What have you planned for this week?
+
+
+
+</details>
+
+---
+
+<details>
+<summary> Jeronimo Campuzano ⚔️</summary>
+
+- What work did you complete last week?
+
+
+
+- What difficulties did you face last week?
+
+
+
+- What have you planned for this week?
+
+
+</details>
+
+
+---
+
+<details>
+<summary> Andres Perez ⭐</summary>
+
+- What work did you complete last week?
+
+
+- What difficulties did you face last week?
+
+
+
+- What have you planned for this week?
+
+
+
+</details>
