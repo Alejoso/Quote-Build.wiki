@@ -1538,7 +1538,7 @@ This week I'll be trying to understand better the deployment of the application,
 
 </details>
 
-# Weekly 17 2025 11 14
+# Weekly 16 2025 11 06
 
 ## Team members
 
@@ -1637,7 +1637,7 @@ I'll be working on my assigned hotfix and the deliverable.
 
 </details>
 
-# Weekly 16 2025 11 06
+# Weekly 17 2025 11 14
 
 ## Team members
 
