@@ -1538,7 +1538,7 @@ This week I'll be trying to understand better the deployment of the application,
 
 </details>
 
-# Weekly 16 2025 11 06
+# Weekly 17 2025 11 14
 
 ## Team members
 
