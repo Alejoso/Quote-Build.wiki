@@ -47,7 +47,7 @@ In the next sprint, we plan to complete the remaining requirements. Additionally
 Together as a team, we supported individual requirements and make mini teams that collaborate on the same view. A key focus was refactoring the app to make it clearer and more organized, this helped simplify the workflow and made development smoother overall.
 
 
-Retrospective 3
+## Retrospective 3
 
 What did we do?
 
@@ -68,3 +68,24 @@ What did we do correctly?
 
 We successfully improved our workflow and addressed the communication and planning issues mentioned in the previous retrospective. The team managed to better organize tasks, leading to a smoother development process and higher quality results.
 Furthermore, the implementation of UI/UX improvements and provider-related functionalities demonstrated better technical coordination and collaboration within the team, marking clear progress from the previous sprint.
+
+
+
+## Retrospective 4
+
+What did we do?
+
+In this sprint, we focused mainly on deploying the application to AWS and containerizing the system. We worked on configuring the infrastructure so that both the frontend and backend could run correctly in a cloud environment. In addition to deployment tasks, we also implemented several minor hotfixes based on the feedback and reviews we received throughout the course.
+
+
+What difficulties did we have?
+
+We faced several challenges during the deployment process. The main difficulty was getting the frontend to correctly communicate with the backend API once everything was running in containers and deployed to AWS. This involved debugging configuration issues, environment variables, and network settings. Despite these obstacles, we were able to solve the connection problems and get the system working as expected.
+
+What do we plan to do in the next sprint?
+
+Although the course has officially ended, if we were to continue with another sprint, our focus would be on strengthening the application beyond the basic functionality. Specifically, we would work on improving security, adding authentication, refining UX details, and adapting the core idea of the app to solve more specific business problems. This would allow the system to evolve from a course project into a more robust and real-world solution.
+
+What did we do correctly?
+
+We organized ourselves efficiently by splitting into smaller groups to work on deployment tasks and hotfixes in parallel. Afterward, we met as a full team to share our progress, discuss the issues we encountered, and transfer knowledge. This collaborative approach helped everyone gain a better understanding of the deployment process and ensured that the whole team stayed aligned.
