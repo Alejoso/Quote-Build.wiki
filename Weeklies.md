@@ -1666,7 +1666,7 @@ Record the functionality (Create/Edit Quotes) for the deliverable 4 and prepare 
 
 - What work did you complete last week?
 
-
+This week we finished deploying the project in its fully functional form. I made the video for the last deliverable and a hotfix. Finally, we presented the project to the teacher. 
 
 - What difficulties did you face last week? 
 
@@ -1674,6 +1674,7 @@ None
 
 - What have you planned for this week? 
 
+This week, we don't have anything planned because it is the end of the course. 
 
 </details>
 
