@@ -1670,7 +1670,7 @@ Record the functionality (Create/Edit Quotes) for the deliverable 4 and prepare 
 
 - What difficulties did you face last week? 
 
-
+None
 
 - What have you planned for this week? 
 
