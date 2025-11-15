@@ -1703,13 +1703,17 @@ None
 
 - What work did you complete last week?
 
-
+We deploy the app, we record the video for the derivable and finish hotfixes
 
 - What difficulties did you face last week?
 
+none.
 
 
 - What have you planned for this week?
+
+Be prepared for inventiva.
+
 
 
 </details>
