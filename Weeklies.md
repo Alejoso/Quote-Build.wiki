@@ -1727,16 +1727,16 @@ Be prepared for inventiva.
 
 - What work did you complete last week?
 
-We deploy the app, we record the video for the derivable and finish hotfixes
+We deployed the app, finished developing the hotfixes, and we recorded the video for the deliverable.
 
 - What difficulties did you face last week?
 
-none.
+None.
 
 
 - What have you planned for this week?
 
-Be prepared for inventiva.
+Start preparing for Inventiva.
 
 
 </details>
