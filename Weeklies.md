@@ -1685,15 +1685,15 @@ This week, we don't have anything planned because it is the end of the course.
 
 - What work did you complete last week?
 
-
+We deploy the app, work on some hotfixes and done the deliverable 4
 
 - What difficulties did you face last week?
 
-
+None
 
 - What have you planned for this week?
 
-
+Be prepared for inventiva.
 
 </details>
 
